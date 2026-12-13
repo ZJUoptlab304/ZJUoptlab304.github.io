@@ -1,21 +1,24 @@
 {% assign publication_groups = site.data.publications.groups %}
 {% for group in publication_groups %}
-<details{% if forloop.first %} open{% endif %}>
-  <summary><h2>{{ group.year }}年</h2></summary>
+<details data-group="{{ group.year }}"{% if forloop.first %} open{% endif %}>
+  <summary><h2>{{ group.year }} 年</h2><span data-count>{{ group.items.size }}</span></summary>
   <ul>
     {% for publication in group.items %}
-    <li>
+    <li data-entry>
       <article class="publication-card" id="{{ publication.key }}">
-        <h3 class="publication-title">{{ publication.title }}</h3>
+        {% for alias in publication.aliases %}<span id="{{ alias | escape }}"></span>{% endfor %}
+        {% assign doi = publication.links | where: "label", "DOI" | first %}
+        {% assign primary = doi | default: publication.links.first %}
+        <h3 class="publication-title">{% if primary %}<a href="{{ primary.url | escape }}">{{ publication.title | escape }}</a>{% else %}{{ publication.title | escape }}{% endif %}</h3>
         {% if publication.authors.size > 0 %}
         <p class="publication-authors">
           {% for author in publication.authors %}{% if forloop.index > 1 %}, {% endif %}{% if author.owner %}<span class="publication-author-owner">{{ author.name }}</span>{% else %}{{ author.name }}{% endif %}{% endfor %}
         </p>
         {% endif %}
-        {% if publication.venue != "" %}<p class="publication-venue">{{ publication.venue }}</p>{% endif %}
+        {% if publication.venue != "" %}<p class="publication-venue">{{ publication.venue | escape_once }}</p>{% endif %}
         <div class="publication-actions">
           {% if publication.award != "" %}<span class="publication-award">{{ publication.award }}</span>{% endif %}
-          {% for link in publication.links %}<a class="publication-link" href="{{ link.url }}">{{ link.label }}</a>{% endfor %}
+          {% for link in publication.links %}<a class="publication-link" href="{{ link.url | escape }}">{{ link.label }}</a>{% endfor %}
           <button class="publication-bibtex-toggle" type="button" aria-expanded="false" aria-controls="bibtex-{{ publication.key }}" data-bibtex-toggle>
             <span aria-hidden="true">📖</span> BibTeX
           </button>
@@ -24,7 +27,7 @@
           <div class="publication-bibtex__header">
             <span>BibTeX</span>
             <button class="publication-bibtex__copy" type="button" data-bibtex-copy aria-label="复制 BibTeX">
-              <span aria-hidden="true">⧉</span><span data-copy-label>复制</span>
+              <span aria-hidden="true">⧉</span><span role="status" data-copy-label>复制</span>
             </button>
           </div>
           <pre><code>{{ publication.bibtex | escape }}</code></pre>

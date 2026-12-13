@@ -1,0 +1,2 @@
+{% assign preview = site.data.previews[include.src] %}
+<img src="{{ preview.src | default: include.src | relative_url }}" alt="{{ include.alt | escape }}"{% if preview %} width="{{ preview.width }}" height="{{ preview.height }}"{% endif %}{% if include.class %} class="{{ include.class }}"{% endif %} loading="{{ include.loading | default: 'lazy' }}" decoding="async">

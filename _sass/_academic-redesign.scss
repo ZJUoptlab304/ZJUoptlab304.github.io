@@ -482,28 +482,6 @@ html[data-theme] .home-intro__highlights li {
   border-radius: 0;
 }
 
-.featured-paper__placeholder {
-  display: flex;
-  position: absolute;
-  inset: 0;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.35rem;
-  color: $academic-muted;
-  font-size: 0.68rem;
-}
-
-.featured-paper__placeholder svg {
-  width: 31px;
-  height: 31px;
-  fill: none;
-  stroke: $academic-gold;
-  stroke-width: 1.5;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
 .featured-paper__body {
   align-self: center;
   min-width: 0;
@@ -645,8 +623,7 @@ html[data-theme] .featured-paper h3 a {
 }
 
 html[data-theme] .author-research li,
-html[data-theme] .featured-paper p,
-html[data-theme] .featured-paper__placeholder {
+html[data-theme] .featured-paper p {
   color: var(--site-muted);
 }
 
@@ -854,7 +831,7 @@ html[data-theme] .publications-updated {
   color: var(--site-muted);
 }
 
-/* PRISM-inspired publication list, intentionally without search or filters. */
+/* Publications by year */
 .publications-list details {
   margin: 0 0 2rem;
   overflow: visible;
@@ -902,7 +879,6 @@ html[data-theme] .publications-updated {
 .publications-list details li:hover {
   border-color: rgba($academic-gold, 0.55);
   box-shadow: 0 8px 22px rgba(31, 41, 55, 0.055);
-  transform: translateY(-1px);
 }
 
 .publications-list details li strong {
@@ -911,7 +887,7 @@ html[data-theme] .publications-updated {
   font-weight: 700;
 }
 
-.publications-list details li a {
+.publications-list details li a.publication-link {
   display: inline-flex;
   align-items: center;
   min-height: 30px;
@@ -927,7 +903,7 @@ html[data-theme] .publications-updated {
   text-decoration: none;
 }
 
-.publications-list details li a:hover {
+.publications-list details li a.publication-link:hover {
   color: $academic-gold-dark;
   border-color: rgba($academic-gold, 0.6);
 }
@@ -1702,8 +1678,8 @@ html[data-theme="light"] {
   --site-accent-dark: #b8914d;
   --site-shadow: 0 8px 24px rgba(15, 23, 42, 0.055);
   --site-motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --site-motion-fast: 220ms;
-  --site-motion-page: 480ms;
+  --site-motion-fast: 180ms;
+  --site-motion-page: 200ms;
 }
 
 html[data-theme] body {
@@ -1745,7 +1721,7 @@ html[data-theme] .section-title {
 @keyframes academic-page-enter {
   from {
     opacity: 0;
-    transform: translateY(12px);
+    transform: translateY(4px);
   }
 
   to {
@@ -1766,13 +1742,20 @@ html[data-theme] .section-title {
   }
 }
 
-#main > .sidebar {
-  animation: academic-page-enter var(--site-motion-page) var(--site-motion-ease) both;
+/* The legacy theme fades the masthead, main wrapper and footer separately with
+   long delays. Disable those repeated animations and animate the actual page
+   content once, immediately, so navigation never pauses on a blank frame. */
+.masthead,
+#main,
+.page__footer {
+  animation: none;
+  -webkit-animation: none;
 }
 
+#main > .sidebar,
 #main > .page,
 #main > .archive {
-  animation: academic-page-enter var(--site-motion-page) var(--site-motion-ease) 60ms both;
+  animation: academic-page-enter var(--site-motion-page) var(--site-motion-ease) both;
 }
 
 .masthead__menu .greedy-nav {
@@ -2159,56 +2142,6 @@ html[data-theme] .page__footer {
   }
 }
 
-/* Persistent navigation item */
-.featured-nav-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 44px;
-  padding: 0.55rem 0.68rem;
-  color: var(--site-ink) !important;
-  border-radius: 9px;
-  font-size: 0.84rem;
-  font-weight: 500;
-  line-height: 1.35;
-  text-decoration: none !important;
-  white-space: nowrap;
-  position: relative;
-  transition:
-    color var(--site-motion-fast) var(--site-motion-ease),
-    background-color var(--site-motion-fast) var(--site-motion-ease),
-    box-shadow var(--site-motion-fast) var(--site-motion-ease),
-    transform var(--site-motion-fast) var(--site-motion-ease);
-}
-
-.featured-nav-link::after {
-  position: absolute;
-  right: 0.7rem;
-  bottom: 0.32rem;
-  left: 0.7rem;
-  height: 2px;
-  background: linear-gradient(90deg, var(--site-accent), color-mix(in srgb, var(--site-accent) 20%, transparent));
-  border-radius: 999px;
-  content: "";
-  transform: scaleX(0);
-  transform-origin: left center;
-  transition: transform 300ms var(--site-motion-ease);
-}
-
-.featured-nav-link:hover,
-.featured-nav-link:focus-visible,
-.featured-nav-link.is-active {
-  color: var(--site-accent-dark) !important;
-  background: transparent;
-  transform: translateY(-1px);
-}
-
-.featured-nav-link:hover::after,
-.featured-nav-link:focus-visible::after,
-.featured-nav-link.is-active::after {
-  transform: scaleX(1);
-}
-
 /* Icon-only author contacts with hover and keyboard tooltips */
 .author__urls-wrapper > button {
   display: none !important;
@@ -2349,6 +2282,10 @@ html[data-theme] .page__footer {
 
   /* On the homepage the grid column owns the full content height, while the
      profile inside it sticks independently. */
+  .page--home #main::after {
+    display: none;
+  }
+
   .page--home #main > .sidebar {
     position: static;
     top: auto;
@@ -2422,7 +2359,7 @@ html[data-theme] .publications-list .publication-author-owner {
   color: var(--site-accent-dark);
 }
 
-html[data-theme] .publications-list details li a {
+html[data-theme] .publications-list details li a.publication-link {
   color: var(--site-ink);
   background: var(--site-soft);
   border-color: var(--site-border);
@@ -2466,11 +2403,97 @@ html[data-theme] .publications-list .publication-bibtex pre {
   color: var(--site-muted);
 }
 
+/* Keep every primary navigation item available on narrow screens. The list
+   scrolls horizontally instead of collapsing into the greedy-nav hamburger. */
+.masthead__menu .greedy-nav {
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.masthead__menu .greedy-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.masthead__menu .greedy-nav > button,
+.masthead__menu .greedy-nav .hidden-links {
+  display: none !important;
+}
+
+.masthead__menu .greedy-nav .visible-links {
+  display: flex;
+  flex: 0 0 100%;
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+  width: 100%;
+  min-width: 100%;
+  margin: 0;
+  overflow: visible;
+}
+
+.masthead__menu .greedy-nav .visible-links > li {
+  display: block;
+  flex: 0 0 auto;
+}
+
+@media screen and (max-width: 900px) {
+  body {
+    padding-top: 118px;
+  }
+
+  .masthead {
+    height: 118px;
+  }
+
+  .masthead__inner-wrap {
+    width: 100%;
+    padding: 0.55rem 1rem;
+  }
+
+  .masthead__menu {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.28rem 0.6rem;
+  }
+
+  .site-title {
+    grid-column: 1;
+    min-width: 0;
+    max-width: none;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .masthead__menu .greedy-nav {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .greedy-nav a {
+    margin-right: 0.1rem;
+    margin-left: 0.1rem;
+    padding-right: 0.58rem;
+    padding-left: 0.58rem;
+  }
+}
+
 @media screen and (max-width: 600px) {
-  .featured-nav-link {
-    padding-right: 0.45rem;
-    padding-left: 0.45rem;
-    font-size: 0.75rem;
+  .masthead__menu .greedy-nav .visible-links {
+    justify-content: space-between;
+  }
+
+  .greedy-nav a {
+    margin-right: 0;
+    margin-left: 0;
+    padding-right: 0.25rem;
+    padding-left: 0.25rem;
+    font-size: 0.7rem;
   }
 
   .author-contact__tooltip {
@@ -2487,5 +2510,204 @@ html[data-theme] .publications-list .publication-bibtex pre {
     max-height: 20rem;
     padding: 0.75rem;
     font-size: 0.7rem;
+  }
+}
+
+/* The footer script already reserves its own height. */
+body.lab-view {
+  padding-bottom: 0;
+}
+
+.lab-view #main {
+  padding-bottom: 1.5rem;
+}
+
+.lab-view .page__footer {
+  margin-top: 1.5rem;
+}
+
+.lab-view [hidden] {
+  display: none !important;
+}
+
+[data-gallery] {
+  display: block;
+  cursor: zoom-in;
+  text-decoration: none !important;
+}
+
+.home-news {
+  margin-top: 2.2rem;
+}
+
+.home-news .home-featured__heading {
+  margin-bottom: 0.5rem;
+}
+
+html[data-theme] .home-news .news-row {
+  display: grid;
+  grid-template-columns: 9rem 1fr;
+  align-items: baseline;
+  gap: 0.7rem;
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--site-border);
+  color: var(--site-ink);
+  font-size: 0.86rem;
+  line-height: 1.6;
+  text-decoration: none;
+}
+
+.news-row span:first-child,
+.directory-meta,
+.directory-count {
+  color: var(--site-muted);
+  font-size: 0.82rem;
+}
+
+.manual-copy {
+  margin: 1rem 0 0;
+  max-height: 12rem;
+  white-space: pre-wrap;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+
+.directory-meta,
+.directory-tools,
+.directory-tabs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.directory-meta {
+  justify-content: space-between;
+  margin: 0 0 0.9rem;
+}
+
+.directory-tools {
+  margin: 0.9rem 0 1.5rem;
+}
+
+.directory-tools input,
+.directory-tools select,
+.directory-tools button {
+  width: auto;
+  min-height: 2.35rem;
+  margin: 0;
+  padding: 0.45rem 0.8rem;
+  background-color: var(--site-surface);
+  color: var(--site-ink);
+  border: 1px solid var(--site-border);
+  border-radius: 8px;
+  box-shadow: none;
+  font: inherit;
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.directory-tools input[type="search"] {
+  box-sizing: border-box;
+  flex: 1 1 16rem;
+  min-width: 0;
+}
+
+.directory-tools input:focus,
+.directory-tools select:focus {
+  border-color: var(--site-accent-dark);
+  outline: 2px solid rgba($academic-gold, 0.22);
+}
+
+.directory-tools button,
+.directory-tools select {
+  cursor: pointer;
+}
+
+.directory-tools button:hover {
+  border-color: var(--site-accent);
+}
+
+.directory-tools button[aria-pressed="true"] {
+  color: white;
+  background: var(--site-ink);
+  border-color: var(--site-ink);
+}
+
+.directory-tabs {
+  width: 100%;
+  margin-top: 0.3rem;
+}
+
+.directory-tabs button {
+  min-height: 2rem;
+  padding: 0.34rem 0.8rem;
+}
+
+.directory-tabs span {
+  margin-left: 0.25rem;
+  opacity: 0.8;
+}
+
+.directory-count {
+  min-width: 5rem;
+  text-align: right;
+}
+
+.directory [data-count] {
+  padding: 0.08rem 0.55rem;
+  font: 600 0.76rem/1.65 $sans-serif;
+  color: #855d22;
+  background: #fbf5eb;
+  border-radius: 1rem;
+}
+
+html[data-theme] .archive .publication-title a,
+html[data-theme] .member-info .email a {
+  display: inline;
+  font: inherit;
+  color: inherit;
+  text-decoration: none;
+  background: transparent;
+  padding: 0;
+}
+
+html[data-theme] .archive .publication-title a:hover,
+html[data-theme] .member-info .email a:hover,
+html[data-theme] .home-news .news-row:hover {
+  color: #936521;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.archive .publications-list details {
+  margin-bottom: 1.15rem;
+}
+
+.team-directory .subsection-title {
+  margin: 1.7rem 0 1rem;
+}
+
+.team-directory .member-grid {
+  margin: 1rem 0 1.75rem;
+  gap: 1rem;
+}
+
+.team-directory .member-card {
+  padding: 1.1rem;
+}
+
+.team-directory .member-photo {
+  margin-bottom: 0.65rem;
+}
+
+.team-directory .cohort .member-grid {
+  padding: 0 1rem;
+  margin-bottom: 1rem;
+}
+
+@media screen and (min-width: 925px) {
+  .team-directory .member-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }

@@ -9,6 +9,9 @@
   <div class="author__avatar">
     {% if author.avatar contains "://" %}
     	<img src="{{ author.avatar }}" alt="{{ author.name }}">
+    {% elsif page.lab_view == "home" %}
+      {% assign portrait = author.avatar | prepend: "/images/" %}
+      {% include preview.html src=portrait alt=author.name class="author__avatar" loading="eager" %}
     {% else %}
     	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}">
     {% endif %}

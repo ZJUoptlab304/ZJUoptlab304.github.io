@@ -1,109 +1,75 @@
 (function () {
   'use strict';
 
-  var toggles = Array.prototype.slice.call(document.querySelectorAll('[data-bibtex-toggle]'));
-
-  function copyText(text, onSuccess) {
-    function fallbackCopy() {
-      var textarea = document.createElement('textarea');
-      textarea.value = text;
-      textarea.setAttribute('readonly', '');
-      textarea.style.position = 'fixed';
-      textarea.style.opacity = '0';
-      document.body.appendChild(textarea);
-      textarea.select();
-      try {
-        document.execCommand('copy');
-        onSuccess();
-      } finally {
-        document.body.removeChild(textarea);
-      }
-    }
-
+  async function copyText(text) {
     if (navigator.clipboard && window.isSecureContext) {
-      navigator.clipboard.writeText(text).then(onSuccess).catch(fallbackCopy);
-      return;
+      try {
+        await navigator.clipboard.writeText(text);
+        return true;
+      } catch (error) { /* Try the browser's legacy copy command. */ }
     }
-
-    fallbackCopy();
+    const focus = document.activeElement;
+    const field = document.createElement('textarea');
+    field.value = text;
+    field.readOnly = true;
+    field.style.cssText = 'position:fixed;top:0;opacity:0';
+    document.body.appendChild(field);
+    try {
+      field.select();
+      return document.execCommand('copy');
+    } catch (error) {
+      return false;
+    } finally {
+      field.remove();
+      if (focus) focus.focus({ preventScroll: true });
+    }
   }
 
-  function close(toggle) {
-    var panel = document.getElementById(toggle.getAttribute('aria-controls'));
-    toggle.setAttribute('aria-expanded', 'false');
-    if (panel) panel.hidden = true;
+  function setExpanded(toggle, expanded) {
+    const panel = document.getElementById(toggle.getAttribute('aria-controls'));
+    toggle.setAttribute('aria-expanded', String(expanded));
+    panel.hidden = !expanded;
   }
 
-  function closeAll(except) {
-    toggles.forEach(function (toggle) {
-      if (toggle !== except) close(toggle);
-    });
-  }
-
-  toggles.forEach(function (toggle) {
-    toggle.addEventListener('click', function () {
-      var scrollLeft = window.pageXOffset;
-      var scrollTop = window.pageYOffset;
-      var panel = document.getElementById(toggle.getAttribute('aria-controls'));
-      if (!panel) return;
-      var willOpen = toggle.getAttribute('aria-expanded') !== 'true';
-      closeAll(toggle);
-      toggle.setAttribute('aria-expanded', String(willOpen));
-      panel.hidden = !willOpen;
-
-      // Expanding a panel changes the grid height. Preserve the viewport so the
-      // sticky profile column does not appear to jump beside the publication.
-      window.requestAnimationFrame(function () {
-        window.scrollTo(scrollLeft, scrollTop);
-        window.requestAnimationFrame(function () {
-          window.scrollTo(scrollLeft, scrollTop);
-        });
-      });
-    });
+  // Independent panels keep the current paper in place when comparing citations.
+  document.querySelectorAll('[data-bibtex-toggle]').forEach(toggle => {
+    toggle.addEventListener('click', () => setExpanded(toggle, toggle.getAttribute('aria-expanded') !== 'true'));
   });
 
-  document.querySelectorAll('[data-bibtex-copy]').forEach(function (button) {
-    button.addEventListener('click', function () {
-      var panel = button.closest('[data-bibtex-panel]');
-      var code = panel && panel.querySelector('code');
-      if (!code) return;
-      var text = code.textContent;
-      var label = button.querySelector('[data-copy-label]');
-
-      function showCopied() {
-        if (label) label.textContent = '已复制';
-        window.setTimeout(function () {
-          if (label) label.textContent = '复制';
-        }, 1600);
+  document.querySelectorAll('[data-bibtex-copy], [data-featured-bibtex-copy]').forEach(button => {
+    const paper = button.closest('article');
+    const featured = button.closest('.featured-bibtex-copy');
+    const source = paper.querySelector('[data-featured-bibtex-source], [data-bibtex-panel] code');
+    const label = paper.querySelector('[data-featured-copy-feedback], [data-copy-label]');
+    let timer;
+    button.addEventListener('click', async () => {
+      const ok = await copyText(source.textContent.trim());
+      clearTimeout(timer);
+      if (featured) {
+        featured.classList.add('is-copied');
+        source.hidden = ok;
       }
-
-      copyText(text, showCopied);
+      label.textContent = ok ? '已复制' : '请手动复制';
+      if (!ok) {
+        const range = document.createRange();
+        range.selectNodeContents(source);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+      }
+      timer = setTimeout(() => {
+        if (featured) featured.classList.remove('is-copied');
+        label.textContent = featured ? '' : '复制';
+      }, ok ? 1600 : 3500);
     });
   });
 
-  document.querySelectorAll('[data-featured-bibtex-copy]').forEach(function (button) {
-    button.addEventListener('click', function () {
-      var paper = button.closest('.featured-paper');
-      var source = paper && paper.querySelector('[data-featured-bibtex-source]');
-      var wrapper = button.closest('.featured-bibtex-copy');
-      var feedback = wrapper && wrapper.querySelector('[data-featured-copy-feedback]');
-      if (!source || !wrapper || !feedback) return;
-
-      copyText(source.textContent, function () {
-        window.clearTimeout(wrapper._copyFeedbackTimer);
-        feedback.textContent = 'Copied';
-        wrapper.classList.add('is-copied');
-        wrapper._copyFeedbackTimer = window.setTimeout(function () {
-          wrapper.classList.remove('is-copied');
-          window.setTimeout(function () {
-            if (!wrapper.classList.contains('is-copied')) feedback.textContent = '';
-          }, 180);
-        }, 1600);
-      });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || event.target.matches('input, select')) return;
+    document.querySelectorAll('[data-bibtex-toggle][aria-expanded="true"]').forEach(toggle => {
+      if (toggle.closest('article').contains(document.activeElement)) toggle.focus({ preventScroll: true });
+      setExpanded(toggle, false);
     });
-  });
-
-  document.addEventListener('keydown', function (event) {
-    if (event.key === 'Escape') closeAll();
+    document.querySelectorAll('[data-featured-bibtex-source]').forEach(node => { node.hidden = true; });
   });
 }());

@@ -2,19 +2,16 @@
 permalink: /
 title: "汪凯巍课题组简介"
 lang: zh
+lab_view: home
+featured:
+  - { key: pub2024_011, venue: IEEE TIP, image: cobev.jpg }
+  - { key: pub2024_002, venue: ECCV, image: temporal-mapping.jpg }
+  - { key: pub2025_004, venue: IEEE TCI, image: depth-of-field.jpg }
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
-
-{% for group in site.data.publications.groups %}
-  {% for publication in group.items %}
-    {% if publication.key == "pub2024_011" %}{% assign featured_cobev = publication %}{% endif %}
-    {% if publication.key == "pub2024_002" %}{% assign featured_temporal = publication %}{% endif %}
-    {% if publication.key == "pub2025_004" %}{% assign featured_dcdi = publication %}{% endif %}
-  {% endfor %}
-{% endfor %}
 
 <div class="home-intro">
   <p class="home-intro__eyebrow">浙江大学光电科学与工程学院</p>
@@ -36,67 +33,51 @@ redirect_from:
   </div>
 
   <div class="home-featured__list">
-    <article class="featured-paper">
-      <div class="featured-paper__thumb">
-        <img src="{{ '/images/publications/featured/cobev.jpg' | relative_url }}" alt="Cobev 论文缩略图" onerror="this.hidden=true">
-        <span class="featured-paper__placeholder" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M7 35V13h34v22H7Z"/><path d="m10 31 9-9 6 6 5-5 8 8M14 18h.01"/></svg><span>论文缩略图</span></span>
-      </div>
-      <div class="featured-paper__body">
-        <div class="featured-paper__meta"><span>IEEE TIP</span><span>2024</span></div>
-        <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=B6xWNvgAAAAJ&amp;cstart=20&amp;pagesize=80&amp;citft=1&amp;citft=2&amp;citft=3&amp;email_for_op=guoxf304%40gmail.com&amp;citation_for_view=B6xWNvgAAAAJ:YohjEiUPhakC">Cobev: Elevating roadside 3d object detection with depth and height complementarity</a></h3>
-        <p>H. Shi, C. Pang, J. Zhang, K. Yang, et al., <strong>K. Wang</strong></p>
-        <div class="publication-actions featured-paper__actions">
-          <a class="publication-link" href="https://doi.org/10.1109/TIP.2024.3463409">DOI</a>
-          <a class="publication-link" href="https://github.com/MasterHow/CoBEV">GitHub</a>
-          <span class="featured-bibtex-copy">
-            <button class="featured-bibtex-copy__button" type="button" data-featured-bibtex-copy><span aria-hidden="true">📖</span> BibTeX</button>
-            <span class="featured-bibtex-copy__feedback" data-featured-copy-feedback role="status" aria-live="polite"></span>
-          </span>
+    {% assign papers = "" | split: "," %}
+    {% for group in site.data.publications.groups %}{% assign papers = papers | concat: group.items %}{% endfor %}
+    {% for pick in page.featured %}
+      {% assign paper = papers | where: "key", pick.key | first %}
+      {% unless paper %}{% continue %}{% endunless %}
+      {% assign doi = paper.links | where: "label", "DOI" | first %}
+      {% assign target = doi | default: paper.links.first %}
+      {% assign cover = pick.image | prepend: "/images/publications/featured/" %}
+      <article class="featured-paper">
+        <a class="featured-paper__thumb" href="{{ cover | relative_url }}" data-gallery aria-label="放大查看 {{ paper.title | escape }}">
+          {% include preview.html src=cover alt=paper.title %}
+        </a>
+        <div class="featured-paper__body">
+          <div class="featured-paper__meta"><span>{{ pick.venue }}</span><span>{{ paper.year }}</span></div>
+          <h3><a href="{{ target.url | escape }}">{{ paper.title | escape }}</a></h3>
+          <p>{% for author in paper.authors %}{% unless forloop.first %}, {% endunless %}{% if author.owner %}<strong>{{ author.name | escape }}</strong>{% else %}{{ author.name | escape }}{% endif %}{% endfor %}</p>
+          <div class="publication-actions featured-paper__actions">
+            {% for link in paper.links %}
+              {% if link.label == "DOI" or link.label == "GitHub" %}<a class="publication-link" href="{{ link.url | escape }}">{{ link.label }}</a>{% endif %}
+            {% endfor %}
+            <span class="featured-bibtex-copy">
+              <button class="featured-bibtex-copy__button" type="button" data-featured-bibtex-copy aria-label="复制 BibTeX"><span aria-hidden="true">📖</span> BibTeX</button>
+              <span class="featured-bibtex-copy__feedback" data-featured-copy-feedback role="status"></span>
+            </span>
+          </div>
+          <pre class="manual-copy" data-featured-bibtex-source hidden>{{ paper.bibtex | escape }}</pre>
         </div>
-      </div>
-      <span data-featured-bibtex-source hidden>{{ featured_cobev.bibtex | escape }}</span>
-    </article>
-
-    <article class="featured-paper">
-      <div class="featured-paper__thumb">
-        <img src="{{ '/images/publications/featured/temporal-mapping.jpg' | relative_url }}" alt="Temporal-mapping photography for event cameras 论文缩略图" onerror="this.hidden=true">
-        <span class="featured-paper__placeholder" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M7 35V13h34v22H7Z"/><path d="m10 31 9-9 6 6 5-5 8 8M14 18h.01"/></svg><span>论文缩略图</span></span>
-      </div>
-      <div class="featured-paper__body">
-        <div class="featured-paper__meta"><span>ECCV</span><span>2024</span></div>
-        <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=B6xWNvgAAAAJ&amp;cstart=20&amp;pagesize=80&amp;citft=1&amp;citft=2&amp;citft=3&amp;email_for_op=guoxf304%40gmail.com&amp;citation_for_view=B6xWNvgAAAAJ:8d8msizDQcsC">Temporal-mapping photography for event cameras</a></h3>
-        <p>Y. Bao, L. Sun, Y. Ma, <strong>K. Wang</strong></p>
-        <div class="publication-actions featured-paper__actions">
-          <a class="publication-link" href="https://doi.org/10.1007/978-3-031-73001-6_4">DOI</a>
-          <a class="publication-link" href="https://github.com/YuHanBaozju/EvTemMap">GitHub</a>
-          <span class="featured-bibtex-copy">
-            <button class="featured-bibtex-copy__button" type="button" data-featured-bibtex-copy><span aria-hidden="true">📖</span> BibTeX</button>
-            <span class="featured-bibtex-copy__feedback" data-featured-copy-feedback role="status" aria-live="polite"></span>
-          </span>
-        </div>
-      </div>
-      <span data-featured-bibtex-source hidden>{{ featured_temporal.bibtex | escape }}</span>
-    </article>
-
-    <article class="featured-paper">
-      <div class="featured-paper__thumb">
-        <img src="{{ '/images/publications/featured/depth-of-field.jpg' | relative_url }}" alt="Towards single-lens controllable depth-of-field imaging 论文缩略图" onerror="this.hidden=true">
-        <span class="featured-paper__placeholder" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M7 35V13h34v22H7Z"/><path d="m10 31 9-9 6 6 5-5 8 8M14 18h.01"/></svg><span>论文缩略图</span></span>
-      </div>
-      <div class="featured-paper__body">
-        <div class="featured-paper__meta"><span>IEEE TCI</span><span>2025</span></div>
-        <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=B6xWNvgAAAAJ&amp;cstart=20&amp;pagesize=80&amp;sortby=pubdate&amp;citft=1&amp;citft=2&amp;citft=3&amp;email_for_op=guoxf304%40gmail.com&amp;citation_for_view=B6xWNvgAAAAJ:KbBQZpvPDL4C">Towards single-lens controllable depth-of-field imaging via depth-aware point spread functions</a></h3>
-        <p>X. Qian, Q. Jiang, Y. Gao, et al., <strong>K. Wang</strong></p>
-        <div class="publication-actions featured-paper__actions">
-          <a class="publication-link" href="https://doi.org/10.1109/TCI.2025.3544019">DOI</a>
-          <a class="publication-link" href="https://github.com/XiaolongQian/DCDI">GitHub</a>
-          <span class="featured-bibtex-copy">
-            <button class="featured-bibtex-copy__button" type="button" data-featured-bibtex-copy><span aria-hidden="true">📖</span> BibTeX</button>
-            <span class="featured-bibtex-copy__feedback" data-featured-copy-feedback role="status" aria-live="polite"></span>
-          </span>
-        </div>
-      </div>
-      <span data-featured-bibtex-source hidden>{{ featured_dcdi.bibtex | escape }}</span>
-    </article>
+      </article>
+    {% endfor %}
   </div>
+</section>
+
+<section class="home-news" aria-labelledby="home-news-title">
+  <div class="home-featured__heading">
+    <h2 id="home-news-title">近期动态</h2>
+    <a href="{{ '/year-archive/' | relative_url }}">科研动态 <span aria-hidden="true">→</span></a>
+  </div>
+  {% for event in site.data.lab_life.events limit:2 %}
+    <a class="news-row" href="{{ '/team-life/' | relative_url }}#event-{{ event.date.zh | slugify: 'ascii' }}">
+      <span>{{ event.date.zh }}</span><span>{{ event.summary.zh | default: event.description.zh | truncate: 38 | escape }}</span>
+    </a>
+  {% endfor %}
+  {% for post in site.posts limit:1 %}
+    <a class="news-row" href="{{ post.url | relative_url }}">
+      <span>{{ post.date | date: "%Y年%-m月%-d日" }}</span><span>{{ post.title | escape }}</span>
+    </a>
+  {% endfor %}
 </section>

@@ -1,0 +1,487 @@
+{
+  "/images/teacher/wangkaiwei.jpg": {
+    "src": "/images/previews/teacher/wangkaiwei.jpg.webp",
+    "width": 500,
+    "height": 700
+  },
+  "/images/students/huweijian_2025.jpg": {
+    "src": "/images/previews/students/huweijian_2025.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/sumingyang.jpg": {
+    "src": "/images/previews/students/sumingyang.jpg.webp",
+    "width": 240,
+    "height": 235
+  },
+  "/images/students/huanghaoyu2.jpg": {
+    "src": "/images/previews/students/huanghaoyu2.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/yizhonghua2.gif": {
+    "src": "/images/previews/students/yizhonghua2.gif.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/baoyuhan2.jpg": {
+    "src": "/images/previews/students/baoyuhan2.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/gaoyao.jpg": {
+    "src": "/images/previews/students/gaoyao.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/wangluming.jpg": {
+    "src": "/images/previews/students/wangluming.jpg.webp",
+    "width": 240,
+    "height": 232
+  },
+  "/images/students/liwenyong.jpg": {
+    "src": "/images/previews/students/liwenyong.jpg.webp",
+    "width": 205,
+    "height": 205
+  },
+  "/images/students/qianxiaolong.jpg": {
+    "src": "/images/previews/students/qianxiaolong.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/guoxiangfei.jpg": {
+    "src": "/images/previews/students/guoxiangfei.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/zhaijiajun.jpg": {
+    "src": "/images/previews/students/zhaijiajun.jpg.webp",
+    "width": 240,
+    "height": 219
+  },
+  "/images/students/xieshuhang2.jpg": {
+    "src": "/images/previews/students/xieshuhang2.jpg.webp",
+    "width": 240,
+    "height": 336
+  },
+  "/images/students/daile.jpg": {
+    "src": "/images/previews/students/daile.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/yanshaochen.jpg": {
+    "src": "/images/previews/students/yanshaochen.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/yangzixin.jpg": {
+    "src": "/images/previews/students/yangzixin.jpg.webp",
+    "width": 240,
+    "height": 241
+  },
+  "/images/students/yuzongxi.jpg": {
+    "src": "/images/previews/students/yuzongxi.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/zhoujiashi.jpg": {
+    "src": "/images/previews/students/zhoujiashi.jpg.webp",
+    "width": 240,
+    "height": 294
+  },
+  "/images/students/zhengzhenyao.jpg": {
+    "src": "/images/previews/students/zhengzhenyao.jpg.webp",
+    "width": 240,
+    "height": 199
+  },
+  "/images/students/quewentao.jpg": {
+    "src": "/images/previews/students/quewentao.jpg.webp",
+    "width": 240,
+    "height": 320
+  },
+  "/images/students/wangxian.jpg": {
+    "src": "/images/previews/students/wangxian.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/shaochenxi.jpg": {
+    "src": "/images/previews/students/shaochenxi.jpg.webp",
+    "width": 240,
+    "height": 360
+  },
+  "/images/students/zhuhuixing.jpg": {
+    "src": "/images/previews/students/zhuhuixing.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/wangxin.jpg": {
+    "src": "/images/previews/students/wangxin.jpg.webp",
+    "width": 240,
+    "height": 320
+  },
+  "/images/students/xiangzhaohan.jpg": {
+    "src": "/images/previews/students/xiangzhaohan.jpg.webp",
+    "width": 240,
+    "height": 320
+  },
+  "/images/students/maoyongqi.jpg": {
+    "src": "/images/previews/students/maoyongqi.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/wuyangyang.jpg": {
+    "src": "/images/previews/students/wuyangyang.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/zhaoxiangdong.jpg": {
+    "src": "/images/previews/students/zhaoxiangdong.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/zhangyu.jpg": {
+    "src": "/images/previews/students/zhangyu.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/linshufei.jpg": {
+    "src": "/images/previews/students/linshufei.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/longningbo.jpg": {
+    "src": "/images/previews/students/longningbo.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/baibingyue.jpg": {
+    "src": "/images/previews/students/baibingyue.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/yangkailun.jpg": {
+    "src": "/images/previews/students/yangkailun.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/chengruiqi.jpg": {
+    "src": "/images/previews/students/chengruiqi.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/huweijian.jpg": {
+    "src": "/images/previews/students/huweijian.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/chenhao.jpg": {
+    "src": "/images/previews/students/chenhao.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/feilei.jpg": {
+    "src": "/images/previews/students/feilei.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/wangzhifeng.jpg": {
+    "src": "/images/previews/students/wangzhifeng.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/huangzhiming.jpg": {
+    "src": "/images/previews/students/huangzhiming.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/fengyihe.jpg": {
+    "src": "/images/previews/students/fengyihe.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/huxinxin.jpg": {
+    "src": "/images/previews/students/huxinxin.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/lihuabing.jpg": {
+    "src": "/images/previews/students/lihuabing.jpg.webp",
+    "width": 240,
+    "height": 242
+  },
+  "/images/students/liyanbin.jpg": {
+    "src": "/images/previews/students/liyanbin.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/sundongming.jpg": {
+    "src": "/images/previews/students/sundongming.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/wangjuan.jpg": {
+    "src": "/images/previews/students/wangjuan.jpg.webp",
+    "width": 201,
+    "height": 201
+  },
+  "/images/students/zhulinxuan.jpg": {
+    "src": "/images/previews/students/zhulinxuan.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/xiangkaite.jpg": {
+    "src": "/images/previews/students/xiangkaite.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/xiejing.jpg": {
+    "src": "/images/previews/students/xiejing.jpg.webp",
+    "width": 144,
+    "height": 144
+  },
+  "/images/students/fangyicheng.jpg": {
+    "src": "/images/previews/students/fangyicheng.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/shenjiafeng.jpg": {
+    "src": "/images/previews/students/shenjiafeng.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/jizihao.jpg": {
+    "src": "/images/previews/students/jizihao.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/sunlei.jpg": {
+    "src": "/images/previews/students/sunlei.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/liumuqing.jpg": {
+    "src": "/images/previews/students/liumuqing.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/huzijian.jpg": {
+    "src": "/images/previews/students/huzijian.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/zhoukeyang.jpg": {
+    "src": "/images/previews/students/zhoukeyang.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/zhangkexin.jpg": {
+    "src": "/images/previews/students/zhangkexin.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/liguozhong.jpg": {
+    "src": "/images/previews/students/liguozhong.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/yanran.jpg": {
+    "src": "/images/previews/students/yanran.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/lizengqiang.jpg": {
+    "src": "/images/previews/students/lizengqiang.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/sunpeng.jpg": {
+    "src": "/images/previews/students/sunpeng.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/chenjiaan.jpg": {
+    "src": "/images/previews/students/chenjiaan.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/xiefengfan.jpg": {
+    "src": "/images/previews/students/xiefengfan.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/xuxincai.jpg": {
+    "src": "/images/previews/students/xuxincai.jpg.webp",
+    "width": 240,
+    "height": 259
+  },
+  "/images/students/shize.jpg": {
+    "src": "/images/previews/students/shize.jpg.webp",
+    "width": 240,
+    "height": 251
+  },
+  "/images/students/liuhaibin.jpg": {
+    "src": "/images/previews/students/liuhaibin.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/luxingyu.jpg": {
+    "src": "/images/previews/students/luxingyu.jpg.webp",
+    "width": 240,
+    "height": 257
+  },
+  "/images/students/gaoshaohua.jpg": {
+    "src": "/images/previews/students/gaoshaohua.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/wangze.jpg": {
+    "src": "/images/previews/students/wangze.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/shihao.jpg": {
+    "src": "/images/previews/students/shihao.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/yinxiaoting.jpg": {
+    "src": "/images/previews/students/yinxiaoting.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/jiangqi2.jpg": {
+    "src": "/images/previews/students/jiangqi2.jpg.webp",
+    "width": 240,
+    "height": 241
+  },
+  "/images/students/guliyang2.jpg": {
+    "src": "/images/previews/students/guliyang2.jpg.webp",
+    "width": 240,
+    "height": 245
+  },
+  "/images/students/mayuqin.jpg": {
+    "src": "/images/previews/students/mayuqin.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/guoshangwei.jpg": {
+    "src": "/images/previews/students/guoshangwei.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/yeyaozu.jpg": {
+    "src": "/images/previews/students/yeyaozu.jpg.webp",
+    "width": 240,
+    "height": 240
+  },
+  "/images/students/zhangyufan.jpg": {
+    "src": "/images/previews/students/zhangyufan.jpg.webp",
+    "width": 240,
+    "height": 236
+  },
+  "/images/team-life/20260626-合影.jpg": {
+    "src": "/images/previews/team-life/20260626-合影.jpg.webp",
+    "width": 1620,
+    "height": 1215
+  },
+  "/images/team-life/20260626-sh.jpg": {
+    "src": "/images/previews/team-life/20260626-sh.jpg.webp",
+    "width": 540,
+    "height": 720
+  },
+  "/images/team-life/20260626-jq.jpg": {
+    "src": "/images/previews/team-life/20260626-jq.jpg.webp",
+    "width": 540,
+    "height": 720
+  },
+  "/images/team-life/20260626-yxt.jpg": {
+    "src": "/images/previews/team-life/20260626-yxt.jpg.webp",
+    "width": 540,
+    "height": 720
+  },
+  "/images/team-life/20260425-合影.jpg": {
+    "src": "/images/previews/team-life/20260425-合影.jpg.webp",
+    "width": 1620,
+    "height": 1080
+  },
+  "/images/team-life/20260425-1.JPG": {
+    "src": "/images/previews/team-life/20260425-1.JPG.webp",
+    "width": 540,
+    "height": 360
+  },
+  "/images/team-life/20260425-2.JPG": {
+    "src": "/images/previews/team-life/20260425-2.JPG.webp",
+    "width": 540,
+    "height": 360
+  },
+  "/images/team-life/20260425-3.JPG": {
+    "src": "/images/previews/team-life/20260425-3.JPG.webp",
+    "width": 540,
+    "height": 360
+  },
+  "/images/team-life/20260426-4.JPG": {
+    "src": "/images/previews/team-life/20260426-4.JPG.webp",
+    "width": 540,
+    "height": 360
+  },
+  "/images/team-life/20260425-5.JPG": {
+    "src": "/images/previews/team-life/20260425-5.JPG.webp",
+    "width": 540,
+    "height": 405
+  },
+  "/images/team-life/20260425-6.jpg": {
+    "src": "/images/previews/team-life/20260425-6.jpg.webp",
+    "width": 540,
+    "height": 360
+  },
+  "/images/team-life/2025-06-07.jpg": {
+    "src": "/images/previews/team-life/2025-06-07.jpg.webp",
+    "width": 1620,
+    "height": 1180
+  },
+  "/images/team-life/2025-04团建.jpg": {
+    "src": "/images/previews/team-life/2025-04团建.jpg.webp",
+    "width": 800,
+    "height": 533
+  },
+  "/images/team-life/2025-04-千岛湖01.jpg": {
+    "src": "/images/previews/team-life/2025-04-千岛湖01.jpg.webp",
+    "width": 800,
+    "height": 533
+  },
+  "/images/team-life/2025-04-千岛湖02.jpg": {
+    "src": "/images/previews/team-life/2025-04-千岛湖02.jpg.webp",
+    "width": 800,
+    "height": 533
+  },
+  "/images/team-life/2025-04-千岛湖03.jpg": {
+    "src": "/images/previews/team-life/2025-04-千岛湖03.jpg.webp",
+    "width": 800,
+    "height": 533
+  },
+  "/images/team-life/2024-06.jpg": {
+    "src": "/images/previews/team-life/2024-06.jpg.webp",
+    "width": 1024,
+    "height": 768
+  },
+  "/images/team-life/2024-04.jpg": {
+    "src": "/images/previews/team-life/2024-04.jpg.webp",
+    "width": 1024,
+    "height": 768
+  },
+  "/images/publications/featured/cobev.jpg": {
+    "src": "/images/previews/publications/featured/cobev.jpg.webp",
+    "width": 360,
+    "height": 360
+  },
+  "/images/publications/featured/depth-of-field.jpg": {
+    "src": "/images/previews/publications/featured/depth-of-field.jpg.webp",
+    "width": 360,
+    "height": 360
+  },
+  "/images/publications/featured/temporal-mapping.jpg": {
+    "src": "/images/previews/publications/featured/temporal-mapping.jpg.webp",
+    "width": 360,
+    "height": 360
+  }
+}

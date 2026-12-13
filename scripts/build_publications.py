@@ -14,6 +14,7 @@ import argparse
 import json
 import re
 import sys
+from datetime import date
 from pathlib import Path
 
 
@@ -24,6 +25,7 @@ DEFAULT_OUTPUT = ROOT / "_data" / "publications.json"
 LINK_FIELDS = (
     ("doi", "DOI"),
     ("pdf", "PDF"),
+    ("eprint", "arXiv"),
     ("code", "Code"),
     ("url", "Website"),
 )
@@ -173,6 +175,8 @@ def format_bibtex(entry: dict[str, object]) -> str:
     fields = dict(entry["fields"])
     for name, value in fields.items():
         if value:
+            if name in {"title", "journal", "booktitle"}:
+                value = value.replace("&", r"\&")
             lines.append(f"  {name} = {{{value}}},")
     lines.append("}")
     return "\n".join(lines)
@@ -211,20 +215,38 @@ def entry_to_publication(entry: dict[str, object], order: int) -> dict[str, obje
             or fields.get("booktitle")
             or fields.get("publisher", "")
         )
-        details = [fields.get(name, "") for name in ("volume", "number", "pages")]
-        details = [item for item in details if item]
-        if details:
-            venue = f"{venue}. {'; '.join(details)}"
+        if fields.get("publisher") == "arXiv":
+            venue = f"预印本 · {fields.get('number', 'arXiv')}"
+        else:
+            volume = fields.get("volume", "")
+            if fields.get("number"):
+                volume += f"({fields['number']})"
+            venue = ", ".join(part for part in (venue, volume, fields.get("pages")) if part)
+
+    # Group early online publications by release date without changing the
+    # issue year exported in the citation.
+    if fields.get("online"):
+        online = date.fromisoformat(fields["online"])
+        venue += f" ({year}) · {online.isoformat()} 在线发表"
+        year = online.year
 
     links: list[dict[str, str]] = []
     seen_urls: set[str] = set()
-    doi = fields.get("doi", "")
     for field, label in LINK_FIELDS:
         url = fields.get(field, "")
         if not url:
             continue
         if field == "doi" and not url.startswith(("http://", "https://")):
             url = f"https://doi.org/{url}"
+        if field == "eprint":
+            if fields.get("archiveprefix", "").lower() != "arxiv":
+                continue
+            url = f"https://arxiv.org/abs/{url}"
+        if field == "code" and url.startswith("https://github.com/"):
+            label = "GitHub"
+        if url.startswith(("http://arxiv.org/", "https://arxiv.org/")):
+            label = "arXiv"
+            url = url.replace("http://", "https://", 1)
         if url not in seen_urls:
             links.append({"label": label, "url": url})
             seen_urls.add(url)
@@ -242,6 +264,7 @@ def entry_to_publication(entry: dict[str, object], order: int) -> dict[str, obje
 
     return {
         "key": key,
+        **({"aliases": [alias.strip() for alias in fields["ids"].split(",")]} if fields.get("ids") else {}),
         "type": entry_type,
         "title": title,
         "year": year,
@@ -258,11 +281,12 @@ def build_data(entries: list[dict[str, object]]) -> dict[str, object]:
     seen_keys: set[str] = set()
     publications = []
     for order, entry in enumerate(entries):
-        key = str(entry["key"])
-        if key in seen_keys:
-            raise ValueError(f"Duplicate BibTeX key: {key}")
-        seen_keys.add(key)
-        publications.append(entry_to_publication(entry, order))
+        publication = entry_to_publication(entry, order)
+        for key in [publication["key"], *publication.get("aliases", [])]:
+            if not key or key in seen_keys:
+                raise ValueError(f"Invalid or duplicate BibTeX key: {key}")
+            seen_keys.add(key)
+        publications.append(publication)
 
     publications.sort(key=lambda item: (-int(item["year"]), int(item["order"])))
     groups: list[dict[str, object]] = []

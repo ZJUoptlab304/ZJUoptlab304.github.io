@@ -1,15 +1,19 @@
 <div class="timeline">
   {% for event in site.data.lab_life.events %}
-    <div class="timeline-item">
+    <section class="timeline-item" id="event-{{ event.date.zh | slugify: 'ascii' }}">
       <div class="timeline-content">
-        <h3 class="timeline-date">{{ event.date.zh }}</h3>
+        <h2 class="timeline-date">{{ event.date.zh }}</h2>
         <p class="timeline-description"><span class="celebration-emoji">{{ event.emoji }}</span>{{ event.description.zh }}</p>
         {% for gallery in event.galleries %}
           <div class="image-gallery {{ gallery.class }}">
-            {% for image in gallery.images %}<div class="image-item"><img src="{{ image.src }}" alt="{{ image.alt.zh }}"></div>{% endfor %}
+            {% for image in gallery.images %}
+              <a class="image-item" href="{{ image.src | relative_url }}" data-gallery aria-label="放大查看{{ image.alt.zh | escape }}">
+                {% include preview.html src=image.src alt=image.alt.zh %}
+              </a>
+            {% endfor %}
           </div>
         {% endfor %}
       </div>
-    </div>
+    </section>
   {% endfor %}
 </div>

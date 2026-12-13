@@ -4,6 +4,348 @@
       "year": 2026,
       "items": [
         {
+          "key": "gao_minimalist_2027",
+          "type": "article",
+          "title": "Minimalist biomimetic computational panoramic imaging",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "Shaohua Gao",
+              "owner": false
+            },
+            {
+              "name": "Qi Jiang",
+              "owner": false
+            },
+            {
+              "name": "Ning Pan",
+              "owner": false
+            },
+            {
+              "name": "Yao Gao",
+              "owner": false
+            },
+            {
+              "name": "Zhonghua Yi",
+              "owner": false
+            },
+            {
+              "name": "Ze Wang",
+              "owner": false
+            },
+            {
+              "name": "Xiaolong Qian",
+              "owner": false
+            },
+            {
+              "name": "Biaofeng Zeng",
+              "owner": false
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            },
+            {
+              "name": "Jian Bai",
+              "owner": false
+            }
+          ],
+          "venue": "Optics & Laser Technology, 208, 117230 (2027) · 2026-12-07 在线发表",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1016/j.optlastec.2026.117230"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2611.36949"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/zju-jiangqi/PIENet"
+            }
+          ],
+          "bibtex": "@article{gao_minimalist_2027,\n  title = {Minimalist biomimetic computational panoramic imaging},\n  author = {Shaohua Gao and Qi Jiang and Ning Pan and Yao Gao and Zhonghua Yi and Ze Wang and Xiaolong Qian and Biaofeng Zeng and Kailun Yang and Kaiwei Wang and Jian Bai},\n  year = {2027},\n  online = {2026-12-07},\n  journal = {Optics \\& Laser Technology},\n  volume = {208},\n  pages = {117230},\n  doi = {10.1016/j.optlastec.2026.117230},\n  eprint = {2611.36949},\n  archiveprefix = {arXiv},\n  code = {https://github.com/zju-jiangqi/PIENet},\n}"
+        },
+        {
+          "key": "sun_lensdesigner_2026",
+          "type": "inproceedings",
+          "title": "LensDesigner: A Self-Improving Agent for Optical Lens Design",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "Lei Sun",
+              "owner": false
+            },
+            {
+              "name": "Haoran Liang",
+              "owner": false
+            },
+            {
+              "name": "Dannong Xu",
+              "owner": false
+            },
+            {
+              "name": "Yao Gao",
+              "owner": false
+            },
+            {
+              "name": "Yuyu Geng",
+              "owner": false
+            },
+            {
+              "name": "Jinjin Gu",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            },
+            {
+              "name": "Danda Pani Paudel",
+              "owner": false
+            },
+            {
+              "name": "Luc Van Gool",
+              "owner": false
+            }
+          ],
+          "venue": "Advances in Neural Information Processing Systems (NeurIPS 2026)",
+          "award": "",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2609.30450"
+            },
+            {
+              "label": "Website",
+              "url": "https://danielxu0208.github.io/LensDesigner/"
+            }
+          ],
+          "bibtex": "@inproceedings{sun_lensdesigner_2026,\n  title = {LensDesigner: A Self-Improving Agent for Optical Lens Design},\n  author = {Lei Sun and Haoran Liang and Dannong Xu and Yao Gao and Yuyu Geng and Jinjin Gu and Kaiwei Wang and Danda Pani Paudel and Luc Van Gool},\n  year = {2026},\n  booktitle = {Advances in Neural Information Processing Systems (NeurIPS 2026)},\n  url = {https://danielxu0208.github.io/LensDesigner/},\n  eprint = {2609.30450},\n  archiveprefix = {arXiv},\n}"
+        },
+        {
+          "key": "yi_label-free_2026",
+          "type": "inproceedings",
+          "title": "Label-Free Target-Domain Adaptation for Unconstrained Event-Image Feature Matching via Dual-Stage Distillation",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "Zhonghua Yi",
+              "owner": false
+            },
+            {
+              "name": "Hao Shi",
+              "owner": false
+            },
+            {
+              "name": "Qi Jiang",
+              "owner": false
+            },
+            {
+              "name": "Yufan Zhang",
+              "owner": false
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            }
+          ],
+          "venue": "Proceedings of the 34th ACM International Conference on Multimedia (ACM MM), 13649–13657",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1145/3767308.3836054"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2607.10082"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/ZhonghuaYi/nexus2-official"
+            }
+          ],
+          "bibtex": "@inproceedings{yi_label-free_2026,\n  title = {Label-Free Target-Domain Adaptation for Unconstrained Event-Image Feature Matching via Dual-Stage Distillation},\n  author = {Zhonghua Yi and Hao Shi and Qi Jiang and Yufan Zhang and Kailun Yang and Kaiwei Wang},\n  year = {2026},\n  booktitle = {Proceedings of the 34th ACM International Conference on Multimedia (ACM MM)},\n  pages = {13649–13657},\n  doi = {10.1145/3767308.3836054},\n  eprint = {2607.10082},\n  archiveprefix = {arXiv},\n  code = {https://github.com/ZhonghuaYi/nexus2-official},\n}"
+        },
+        {
+          "key": "yi_dependable_2026",
+          "type": "article",
+          "title": "Towards Dependable Optical Flow: Benchmarks for Real-World Spatiotemporal Corruptions",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "Zhonghua Yi",
+              "owner": false
+            },
+            {
+              "name": "Hao Shi",
+              "owner": false
+            },
+            {
+              "name": "Qi Jiang",
+              "owner": false
+            },
+            {
+              "name": "Yao Gao",
+              "owner": false
+            },
+            {
+              "name": "Ze Wang",
+              "owner": false
+            },
+            {
+              "name": "Yufan Zhang",
+              "owner": false
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            }
+          ],
+          "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1109/TCSVT.2026.3744189"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2411.14865"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/ZhonghuaYi/optical_flow_robustness_benchmark"
+            },
+            {
+              "label": "Website",
+              "url": "https://ieeexplore.ieee.org/abstract/document/11739649"
+            }
+          ],
+          "bibtex": "@article{yi_dependable_2026,\n  title = {Towards Dependable Optical Flow: Benchmarks for Real-World Spatiotemporal Corruptions},\n  author = {Zhonghua Yi and Hao Shi and Qi Jiang and Yao Gao and Ze Wang and Yufan Zhang and Kailun Yang and Kaiwei Wang},\n  year = {2026},\n  journal = {IEEE Transactions on Circuits and Systems for Video Technology},\n  doi = {10.1109/TCSVT.2026.3744189},\n  url = {https://ieeexplore.ieee.org/abstract/document/11739649},\n  eprint = {2411.14865},\n  archiveprefix = {arXiv},\n  code = {https://github.com/ZhonghuaYi/optical_flow_robustness_benchmark},\n}"
+        },
+        {
+          "key": "yu_large-fov_2026",
+          "type": "article",
+          "title": "Large-FOV RGBD imaging via structured PSF coding in a bio-inspired monocentric system",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "Zongxi Yu",
+              "owner": false
+            },
+            {
+              "name": "Xiaolong Qian",
+              "owner": false
+            },
+            {
+              "name": "Shaohua Gao",
+              "owner": false
+            },
+            {
+              "name": "Qi Jiang",
+              "owner": false
+            },
+            {
+              "name": "Yao Gao",
+              "owner": false
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            }
+          ],
+          "venue": "Optics Express, 34(20), 37642–37659",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1364/OE.592387"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2510.25314"
+            },
+            {
+              "label": "Website",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42839452/"
+            }
+          ],
+          "bibtex": "@article{yu_large-fov_2026,\n  title = {Large-FOV RGBD imaging via structured PSF coding in a bio-inspired monocentric system},\n  author = {Zongxi Yu and Xiaolong Qian and Shaohua Gao and Qi Jiang and Yao Gao and Kailun Yang and Kaiwei Wang},\n  year = {2026},\n  journal = {Optics Express},\n  volume = {34},\n  number = {20},\n  pages = {37642–37659},\n  doi = {10.1364/OE.592387},\n  url = {https://pubmed.ncbi.nlm.nih.gov/42839452/},\n  eprint = {2510.25314},\n  archiveprefix = {arXiv},\n}"
+        },
+        {
+          "key": "qian_lensbridge_2026",
+          "type": "misc",
+          "title": "LensBridge: Frequency-Guided Compound Degradation Adaptation for Lens Aberration Correction and Veiling Glare Removal",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "Xiaolong Qian",
+              "owner": false
+            },
+            {
+              "name": "Zhonghua Yi",
+              "owner": false
+            },
+            {
+              "name": "Qi Jiang",
+              "owner": false
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Shuhang Xie",
+              "owner": false
+            },
+            {
+              "name": "Shaohua Gao",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            }
+          ],
+          "venue": "预印本 · arXiv:2610.00318",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.48550/arXiv.2610.00318"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2610.00318"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/XiaolongQian/LensBridge"
+            }
+          ],
+          "bibtex": "@misc{qian_lensbridge_2026,\n  title = {LensBridge: Frequency-Guided Compound Degradation Adaptation for Lens Aberration Correction and Veiling Glare Removal},\n  author = {Xiaolong Qian and Zhonghua Yi and Qi Jiang and Kailun Yang and Shuhang Xie and Shaohua Gao and Kaiwei Wang},\n  year = {2026},\n  publisher = {arXiv},\n  number = {arXiv:2610.00318},\n  doi = {10.48550/arXiv.2610.00318},\n  eprint = {2610.00318},\n  archiveprefix = {arXiv},\n  code = {https://github.com/XiaolongQian/LensBridge},\n}"
+        },
+        {
           "key": "mao_panogs-slam_2026",
           "type": "misc",
           "title": "PanoGS-SLAM: Panoramic 3D Gaussian Splatting SLAM",
@@ -34,7 +376,7 @@
               "owner": true
             }
           ],
-          "venue": "arXiv. arXiv:2609.17387",
+          "venue": "预印本 · arXiv:2609.17387",
           "award": "",
           "links": [
             {
@@ -42,8 +384,8 @@
               "url": "https://doi.org/10.48550/arXiv.2609.17387"
             },
             {
-              "label": "Website",
-              "url": "http://arxiv.org/abs/2609.17387"
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2609.17387"
             }
           ],
           "bibtex": "@misc{mao_panogs-slam_2026,\n  title = {PanoGS-SLAM: Panoramic 3D Gaussian Splatting SLAM},\n  author = {Mao, Yongqi and Shi, Hao and Zhang, Yufan and Yi, Zhonghua and Guo, Xiangfei and Wang, Kaiwei},\n  year = {2026},\n  publisher = {arXiv},\n  number = {arXiv:2609.17387},\n  doi = {10.48550/arXiv.2609.17387},\n  url = {http://arxiv.org/abs/2609.17387},\n}"
@@ -91,7 +433,7 @@
               "owner": false
             }
           ],
-          "venue": "Computer Vision – ECCV 2026. 17041; 617–636",
+          "venue": "Computer Vision – ECCV 2026, 17041, 617–636",
           "award": "",
           "links": [
             {
@@ -99,11 +441,19 @@
               "url": "https://doi.org/10.1007/978-3-032-37429-5_35"
             },
             {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2511.17492"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/LiWeitu/EvDiff"
+            },
+            {
               "label": "Website",
               "url": "https://link.springer.com/10.1007/978-3-032-37429-5_35"
             }
           ],
-          "bibtex": "@incollection{favaro_evdiff_2026,\n  title = {EvDiff: Event-Based Video Reconstruction Using One-Step Diffusion Models},\n  author = {Li, Weilun and Sun, Lei and Gao, Ruixi and Jiang, Qi and Ma, Yuqin and Wang, Kaiwei and Yang, Ming-Hsuan and Van Gool, Luc and Paudel, Danda Pani},\n  year = {2026},\n  booktitle = {Computer Vision – ECCV 2026},\n  volume = {17041},\n  pages = {617–636},\n  doi = {10.1007/978-3-032-37429-5_35},\n  url = {https://link.springer.com/10.1007/978-3-032-37429-5_35},\n}"
+          "bibtex": "@incollection{favaro_evdiff_2026,\n  title = {EvDiff: Event-Based Video Reconstruction Using One-Step Diffusion Models},\n  author = {Li, Weilun and Sun, Lei and Gao, Ruixi and Jiang, Qi and Ma, Yuqin and Wang, Kaiwei and Yang, Ming-Hsuan and Van Gool, Luc and Paudel, Danda Pani},\n  year = {2026},\n  booktitle = {Computer Vision – ECCV 2026},\n  volume = {17041},\n  pages = {617–636},\n  doi = {10.1007/978-3-032-37429-5_35},\n  url = {https://link.springer.com/10.1007/978-3-032-37429-5_35},\n  eprint = {2511.17492},\n  archiveprefix = {arXiv},\n  code = {https://github.com/LiWeitu/EvDiff},\n}"
         },
         {
           "key": "favaro_cube-splat_2026",
@@ -140,7 +490,7 @@
               "owner": true
             }
           ],
-          "venue": "Computer Vision – ECCV 2026. 17053; 213–231",
+          "venue": "Computer Vision – ECCV 2026, 17053, 213–231",
           "award": "",
           "links": [
             {
@@ -148,11 +498,19 @@
               "url": "https://doi.org/10.1007/978-3-032-37255-0_12"
             },
             {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2609.21347"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/guoxf304/CubeSplat"
+            },
+            {
               "label": "Website",
               "url": "https://link.springer.com/10.1007/978-3-032-37255-0_12"
             }
           ],
-          "bibtex": "@incollection{favaro_cube-splat_2026,\n  title = {Cube-Splat: High-Fidelity 360° Gaussian Splatting SLAM via Cubemap Factorization and Adjoint-Consistent Optimization},\n  author = {Guo, Xiangfei and Shi, Hao and Zhang, Yufan and Yi, Zhonghua and Mao, Yongqi and Yin, Xiaoting and Wang, Kaiwei},\n  year = {2026},\n  booktitle = {Computer Vision – ECCV 2026},\n  volume = {17053},\n  pages = {213–231},\n  doi = {10.1007/978-3-032-37255-0_12},\n  url = {https://link.springer.com/10.1007/978-3-032-37255-0_12},\n}"
+          "bibtex": "@incollection{favaro_cube-splat_2026,\n  title = {Cube-Splat: High-Fidelity 360° Gaussian Splatting SLAM via Cubemap Factorization and Adjoint-Consistent Optimization},\n  author = {Guo, Xiangfei and Shi, Hao and Zhang, Yufan and Yi, Zhonghua and Mao, Yongqi and Yin, Xiaoting and Wang, Kaiwei},\n  year = {2026},\n  booktitle = {Computer Vision – ECCV 2026},\n  volume = {17053},\n  pages = {213–231},\n  doi = {10.1007/978-3-032-37255-0_12},\n  url = {https://link.springer.com/10.1007/978-3-032-37255-0_12},\n  eprint = {2609.21347},\n  archiveprefix = {arXiv},\n  code = {https://github.com/guoxf304/CubeSplat},\n}"
         },
         {
           "key": "favaro_e-vla_2026",
@@ -181,7 +539,7 @@
               "owner": true
             }
           ],
-          "venue": "Computer Vision – ECCV 2026. 17025; 274–292",
+          "venue": "Computer Vision – ECCV 2026, 17025, 274–292",
           "award": "",
           "links": [
             {
@@ -189,11 +547,56 @@
               "url": "https://doi.org/10.1007/978-3-032-37461-5_15"
             },
             {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2604.04834"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/JJayzee/E-VLA"
+            },
+            {
               "label": "Website",
               "url": "https://link.springer.com/10.1007/978-3-032-37461-5_15"
             }
           ],
-          "bibtex": "@incollection{favaro_e-vla_2026,\n  title = {E-VLA: Event-Augmented Vision-Language-Action Model for Dark and Blurred Scenes},\n  author = {Zhai, Jiajun and Shi, Hao and Guo, Shangwei and Yang, Kailun and Wang, Kaiwei},\n  year = {2026},\n  booktitle = {Computer Vision – ECCV 2026},\n  volume = {17025},\n  pages = {274–292},\n  doi = {10.1007/978-3-032-37461-5_15},\n  url = {https://link.springer.com/10.1007/978-3-032-37461-5_15},\n}"
+          "bibtex": "@incollection{favaro_e-vla_2026,\n  title = {E-VLA: Event-Augmented Vision-Language-Action Model for Dark and Blurred Scenes},\n  author = {Zhai, Jiajun and Shi, Hao and Guo, Shangwei and Yang, Kailun and Wang, Kaiwei},\n  year = {2026},\n  booktitle = {Computer Vision – ECCV 2026},\n  volume = {17025},\n  pages = {274–292},\n  doi = {10.1007/978-3-032-37461-5_15},\n  url = {https://link.springer.com/10.1007/978-3-032-37461-5_15},\n  eprint = {2604.04834},\n  archiveprefix = {arXiv},\n  code = {https://github.com/JJayzee/E-VLA},\n}"
+        },
+        {
+          "key": "zhang_bpcrnet_2026",
+          "type": "article",
+          "title": "BPCRNet: Bidirectional polarization-color rectification network for high-fidelity polarization image demosaicking",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "Chengwei Zhang",
+              "owner": false
+            },
+            {
+              "name": "Yating Chen",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            },
+            {
+              "name": "Liangcai Cao",
+              "owner": false
+            }
+          ],
+          "venue": "Optics and Lasers in Engineering, 204, 109852",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1016/j.optlaseng.2026.109852"
+            },
+            {
+              "label": "Website",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0143816626002563"
+            }
+          ],
+          "bibtex": "@article{zhang_bpcrnet_2026,\n  title = {BPCRNet: Bidirectional polarization-color rectification network for high-fidelity polarization image demosaicking},\n  author = {Chengwei Zhang and Yating Chen and Kaiwei Wang and Liangcai Cao},\n  year = {2026},\n  journal = {Optics and Lasers in Engineering},\n  volume = {204},\n  pages = {109852},\n  doi = {10.1016/j.optlaseng.2026.109852},\n  url = {https://www.sciencedirect.com/science/article/pii/S0143816626002563},\n}"
         },
         {
           "key": "mao_manifold4d_2026",
@@ -226,7 +629,7 @@
               "owner": false
             }
           ],
-          "venue": "arXiv. arXiv:2608.28174",
+          "venue": "预印本 · arXiv:2608.28174",
           "award": "",
           "links": [
             {
@@ -234,11 +637,64 @@
               "url": "https://doi.org/10.48550/arXiv.2608.28174"
             },
             {
-              "label": "Website",
-              "url": "http://arxiv.org/abs/2608.28174"
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2608.28174"
             }
           ],
           "bibtex": "@misc{mao_manifold4d_2026,\n  title = {Manifold4D: Denoising on Point Cloud Rendered Manifolds for Video Re-shooting},\n  author = {Mao, Yongqi and Dai, Zijia and Liu, Zhishuo and Xu, Wei and Wang, Kaiwei and Meng, Guotao},\n  year = {2026},\n  publisher = {arXiv},\n  number = {arXiv:2608.28174},\n  doi = {10.48550/arXiv.2608.28174},\n  url = {http://arxiv.org/abs/2608.28174},\n}"
+        },
+        {
+          "key": "fu_deformation_2026",
+          "type": "article",
+          "title": "Deformation behavior of plastic-metal hybrid components for optical image stabilization: from injection molding to thermal processing",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "Hongpeng Fu",
+              "owner": false
+            },
+            {
+              "name": "Nanyang Zhao",
+              "owner": false
+            },
+            {
+              "name": "Haoyan Xu",
+              "owner": false
+            },
+            {
+              "name": "Jing Zhou",
+              "owner": false
+            },
+            {
+              "name": "Qiong Wu",
+              "owner": false
+            },
+            {
+              "name": "Wenwei Qiu",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            },
+            {
+              "name": "Zhongbin Xu",
+              "owner": false
+            }
+          ],
+          "venue": "The International Journal of Advanced Manufacturing Technology, 146(1–2), 781–798",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1007/s00170-026-18843-7"
+            },
+            {
+              "label": "Website",
+              "url": "https://link.springer.com/article/10.1007/s00170-026-18843-7"
+            }
+          ],
+          "bibtex": "@article{fu_deformation_2026,\n  title = {Deformation behavior of plastic-metal hybrid components for optical image stabilization: from injection molding to thermal processing},\n  author = {Hongpeng Fu and Nanyang Zhao and Haoyan Xu and Jing Zhou and Qiong Wu and Wenwei Qiu and Kaiwei Wang and Zhongbin Xu},\n  year = {2026},\n  journal = {The International Journal of Advanced Manufacturing Technology},\n  volume = {146},\n  number = {1–2},\n  pages = {781–798},\n  doi = {10.1007/s00170-026-18843-7},\n  url = {https://link.springer.com/article/10.1007/s00170-026-18843-7},\n}"
         },
         {
           "key": "sun_event-based_2026",
@@ -279,7 +735,7 @@
               "owner": false
             }
           ],
-          "venue": "arXiv. arXiv:2608.24223",
+          "venue": "预印本 · arXiv:2608.24223",
           "award": "",
           "links": [
             {
@@ -287,11 +743,11 @@
               "url": "https://doi.org/10.48550/arXiv.2608.24223"
             },
             {
-              "label": "Website",
-              "url": "http://arxiv.org/abs/2608.24223"
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2608.24223"
             }
           ],
-          "bibtex": "@misc{sun_event-based_2026,\n  title = {Event-Based Motion Estimation via Oriented Distance Fields},\n  author = {Sun, Lei and Ma, Yuqin and Li, Weilun and Liang, Haoran and Yang, Runyi and Wang, Kaiwei and Paudel, Danda Pani and Gool, Luc Van},\n  year = {2026},\n  publisher = {arXiv},\n  number = {arXiv:2608.24223},\n  doi = {10.48550/arXiv.2608.24223},\n  url = {http://arxiv.org/abs/2608.24223},\n}"
+          "bibtex": "@misc{sun_event-based_2026,\n  title = {Event-Based Motion Estimation via Oriented Distance Fields},\n  author = {Lei Sun and Yuqin Ma and Weilun Li and Haoran Liang and Runyi Yang and Kaiwei Wang and Danda Pani Paudel and Luc Van Gool},\n  year = {2026},\n  publisher = {arXiv},\n  number = {arXiv:2608.24223},\n  doi = {10.48550/arXiv.2608.24223},\n  url = {http://arxiv.org/abs/2608.24223},\n}"
         },
         {
           "key": "bao_real-time_2026",
@@ -312,7 +768,7 @@
               "owner": true
             }
           ],
-          "venue": "arXiv. arXiv:2607.25281",
+          "venue": "预印本 · arXiv:2607.25281",
           "award": "",
           "links": [
             {
@@ -320,8 +776,8 @@
               "url": "https://doi.org/10.48550/arXiv.2607.25281"
             },
             {
-              "label": "Website",
-              "url": "http://arxiv.org/abs/2607.25281"
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2607.25281"
             }
           ],
           "bibtex": "@misc{bao_real-time_2026,\n  title = {Real-Time Megapixel Kilohertz Neuromorphic Shack-Hartmann Wavefront Sensor},\n  author = {Bao, Yuhan and Shao, Chenxin and Wang, Kaiwei},\n  year = {2026},\n  publisher = {arXiv},\n  number = {arXiv:2607.25281},\n  doi = {10.48550/arXiv.2607.25281},\n  url = {http://arxiv.org/abs/2607.25281},\n}"
@@ -377,7 +833,7 @@
               "owner": true
             }
           ],
-          "venue": "2026 IEEE International Conference on Computational Photography (ICCP). 1–11",
+          "venue": "2026 IEEE International Conference on Computational Photography (ICCP), 1–11",
           "award": "",
           "links": [
             {
@@ -385,220 +841,40 @@
               "url": "https://doi.org/10.1109/ICCP69532.2026.11668889"
             },
             {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2511.17126"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/zju-jiangqi/FoundCAC"
+            },
+            {
               "label": "Website",
               "url": "https://ieeexplore.ieee.org/abstract/document/11668889"
             }
           ],
-          "bibtex": "@inproceedings{qian_towards_2026,\n  title = {Towards Blind Lens Aberration Correction via Large LensLib Pre-training and Discrete Degradation Priors},\n  author = {Qian, Xiaolong and Jiang, Qi and Gao, Yao and Sun, Lei and Yang, Kailun and Wang, Xian and Yi, Zhonghua and Li, Wenyong and Yang, Ming-Hsuan and Van Gool, Luc and Wang, Kaiwei},\n  year = {2026},\n  booktitle = {2026 IEEE International Conference on Computational Photography (ICCP)},\n  pages = {1–11},\n  doi = {10.1109/ICCP69532.2026.11668889},\n  url = {https://ieeexplore.ieee.org/abstract/document/11668889},\n}"
+          "bibtex": "@inproceedings{qian_towards_2026,\n  title = {Towards Blind Lens Aberration Correction via Large LensLib Pre-training and Discrete Degradation Priors},\n  author = {Qian, Xiaolong and Jiang, Qi and Gao, Yao and Sun, Lei and Yang, Kailun and Wang, Xian and Yi, Zhonghua and Li, Wenyong and Yang, Ming-Hsuan and Van Gool, Luc and Wang, Kaiwei},\n  year = {2026},\n  booktitle = {2026 IEEE International Conference on Computational Photography (ICCP)},\n  pages = {1–11},\n  doi = {10.1109/ICCP69532.2026.11668889},\n  url = {https://ieeexplore.ieee.org/abstract/document/11668889},\n  eprint = {2511.17126},\n  archiveprefix = {arXiv},\n  code = {https://github.com/zju-jiangqi/FoundCAC},\n}"
         },
         {
-          "key": "yi_label-free_2026",
-          "type": "misc",
-          "title": "Label-Free Target-Domain Adaptation for Unconstrained Event-Image Feature Matching via Dual-Stage Distillation",
-          "year": 2026,
-          "authors": [
-            {
-              "name": "Zhonghua Yi",
-              "owner": false
-            },
-            {
-              "name": "Hao Shi",
-              "owner": false
-            },
-            {
-              "name": "Qi Jiang",
-              "owner": false
-            },
-            {
-              "name": "Yufan Zhang",
-              "owner": false
-            },
-            {
-              "name": "Kailun Yang",
-              "owner": false
-            },
-            {
-              "name": "Kaiwei Wang",
-              "owner": true
-            }
-          ],
-          "venue": "arXiv. arXiv:2607.10082",
-          "award": "",
-          "links": [
-            {
-              "label": "DOI",
-              "url": "https://doi.org/10.48550/arXiv.2607.10082"
-            },
-            {
-              "label": "Website",
-              "url": "http://arxiv.org/abs/2607.10082"
-            }
-          ],
-          "bibtex": "@misc{yi_label-free_2026,\n  title = {Label-Free Target-Domain Adaptation for Unconstrained Event-Image Feature Matching via Dual-Stage Distillation},\n  author = {Yi, Zhonghua and Shi, Hao and Jiang, Qi and Zhang, Yufan and Yang, Kailun and Wang, Kaiwei},\n  year = {2026},\n  publisher = {arXiv},\n  number = {arXiv:2607.10082},\n  doi = {10.48550/arXiv.2607.10082},\n  url = {http://arxiv.org/abs/2607.10082},\n}"
-        },
-        {
-          "key": "bao_asynchronous_2026",
+          "key": "pan_compact_2026",
           "type": "article",
-          "title": "Asynchronous temporal mapping for high-dynamic-range video and hardware-level privacy with event cameras",
+          "title": "Design of a compact, long-focal-length, and high-resolution panoramic annular lens system based on spatial folding and relay imaging",
           "year": 2026,
           "authors": [
             {
-              "name": "Yuhan Bao",
+              "name": "Ning Pan",
               "owner": false
             },
             {
-              "name": "Hao Shi",
+              "name": "Ruoyan Wei",
               "owner": false
             },
             {
-              "name": "Jiajun Zhai",
+              "name": "Yang Cao",
               "owner": false
             },
             {
-              "name": "Kaiwei Wang",
-              "owner": true
-            }
-          ],
-          "venue": "Communications Engineering. 5; 1; 136",
-          "award": "",
-          "links": [
-            {
-              "label": "DOI",
-              "url": "https://doi.org/10.1038/s44172-026-00687-4"
-            },
-            {
-              "label": "Website",
-              "url": "https://www.nature.com/articles/s44172-026-00687-4"
-            }
-          ],
-          "bibtex": "@article{bao_asynchronous_2026,\n  title = {Asynchronous temporal mapping for high-dynamic-range video and hardware-level privacy with event cameras},\n  author = {Bao, Yuhan and Shi, Hao and Zhai, Jiajun and Wang, Kaiwei},\n  year = {2026},\n  journal = {Communications Engineering},\n  volume = {5},\n  number = {1},\n  pages = {136},\n  doi = {10.1038/s44172-026-00687-4},\n  url = {https://www.nature.com/articles/s44172-026-00687-4},\n}"
-        },
-        {
-          "key": "wang_egoev-handpose_2026",
-          "type": "misc",
-          "title": "EgoEV-HandPose: Egocentric 3D Hand Pose Estimation and Gesture Recognition with Stereo Event Cameras",
-          "year": 2026,
-          "authors": [
-            {
-              "name": "Luming Wang",
-              "owner": false
-            },
-            {
-              "name": "Hao Shi",
-              "owner": false
-            },
-            {
-              "name": "Jiajun Zhai",
-              "owner": false
-            },
-            {
-              "name": "Kailun Yang",
-              "owner": false
-            },
-            {
-              "name": "Kaiwei Wang",
-              "owner": true
-            }
-          ],
-          "venue": "arXiv. arXiv:2605.12297",
-          "award": "",
-          "links": [
-            {
-              "label": "DOI",
-              "url": "https://doi.org/10.48550/arXiv.2605.12297"
-            },
-            {
-              "label": "Website",
-              "url": "http://arxiv.org/abs/2605.12297"
-            }
-          ],
-          "bibtex": "@misc{wang_egoev-handpose_2026,\n  title = {EgoEV-HandPose: Egocentric 3D Hand Pose Estimation and Gesture Recognition with Stereo Event Cameras},\n  author = {Wang, Luming and Shi, Hao and Zhai, Jiajun and Yang, Kailun and Wang, Kaiwei},\n  year = {2026},\n  publisher = {arXiv},\n  number = {arXiv:2605.12297},\n  doi = {10.48550/arXiv.2605.12297},\n  url = {http://arxiv.org/abs/2605.12297},\n}"
-        },
-        {
-          "key": "qian_towards_2026-1",
-          "type": "misc",
-          "title": "Towards Universal Computational Aberration Correction in Photographic Cameras: A Comprehensive Benchmark Analysis",
-          "year": 2026,
-          "authors": [
-            {
-              "name": "Xiaolong Qian",
-              "owner": false
-            },
-            {
-              "name": "Qi Jiang",
-              "owner": false
-            },
-            {
-              "name": "Yao Gao",
-              "owner": false
-            },
-            {
-              "name": "Lei Sun",
-              "owner": false
-            },
-            {
-              "name": "Zhonghua Yi",
-              "owner": false
-            },
-            {
-              "name": "Kailun Yang",
-              "owner": false
-            },
-            {
-              "name": "Luc Van Gool",
-              "owner": false
-            },
-            {
-              "name": "Kaiwei Wang",
-              "owner": true
-            }
-          ],
-          "venue": "arXiv. arXiv:2603.12083",
-          "award": "",
-          "links": [
-            {
-              "label": "DOI",
-              "url": "https://doi.org/10.48550/arXiv.2603.12083"
-            },
-            {
-              "label": "Website",
-              "url": "http://arxiv.org/abs/2603.12083"
-            }
-          ],
-          "bibtex": "@misc{qian_towards_2026-1,\n  title = {Towards Universal Computational Aberration Correction in Photographic Cameras: A Comprehensive Benchmark Analysis},\n  author = {Qian, Xiaolong and Jiang, Qi and Gao, Yao and Sun, Lei and Yi, Zhonghua and Yang, Kailun and Gool, Luc Van and Wang, Kaiwei},\n  year = {2026},\n  publisher = {arXiv},\n  number = {arXiv:2603.12083},\n  doi = {10.48550/arXiv.2603.12083},\n  url = {http://arxiv.org/abs/2603.12083},\n}"
-        },
-        {
-          "key": "geng_optiagent_2026",
-          "type": "misc",
-          "title": "OPTIAGENT: A Physics-Driven Agentic Framework for Automated Optical Design",
-          "year": 2026,
-          "authors": [
-            {
-              "name": "Yuyu Geng",
-              "owner": false
-            },
-            {
-              "name": "Lei Sun",
-              "owner": false
-            },
-            {
-              "name": "Yao Gao",
-              "owner": false
-            },
-            {
-              "name": "Xinxin Hu",
-              "owner": false
-            },
-            {
-              "name": "Zhonghua Yi",
-              "owner": false
-            },
-            {
-              "name": "Xiaolong Qian",
-              "owner": false
-            },
-            {
-              "name": "Weijian Hu",
+              "name": "Wenchuang Yu",
               "owner": false
             },
             {
@@ -610,75 +886,26 @@
               "owner": true
             }
           ],
-          "venue": "arXiv. arXiv:2602.23761",
+          "venue": "Applied Optics, 65(17), 5943–5950",
           "award": "",
           "links": [
             {
               "label": "DOI",
-              "url": "https://doi.org/10.48550/arXiv.2602.23761"
+              "url": "https://doi.org/10.1364/AO.601395"
             },
             {
               "label": "Website",
-              "url": "http://arxiv.org/abs/2602.23761"
+              "url": "https://opg.optica.org/ao/abstract.cfm?uri=ao-65-17-5943"
             }
           ],
-          "bibtex": "@misc{geng_optiagent_2026,\n  title = {OPTIAGENT: A Physics-Driven Agentic Framework for Automated Optical Design},\n  author = {Geng, Yuyu and Sun, Lei and Gao, Yao and Hu, Xinxin and Yi, Zhonghua and Qian, Xiaolong and Hu, Weijian and Bai, Jian and Wang, Kaiwei},\n  year = {2026},\n  publisher = {arXiv},\n  number = {arXiv:2602.23761},\n  doi = {10.48550/arXiv.2602.23761},\n  url = {http://arxiv.org/abs/2602.23761},\n}"
+          "bibtex": "@article{pan_compact_2026,\n  title = {Design of a compact, long-focal-length, and high-resolution panoramic annular lens system based on spatial folding and relay imaging},\n  author = {Ning Pan and Ruoyan Wei and Yang Cao and Wenchuang Yu and Jian Bai and Kaiwei Wang},\n  year = {2026},\n  journal = {Applied Optics},\n  volume = {65},\n  number = {17},\n  pages = {5943–5950},\n  doi = {10.1364/AO.601395},\n  url = {https://opg.optica.org/ao/abstract.cfm?uri=ao-65-17-5943},\n}"
         },
         {
-          "key": "zhang_p2u-slam_2026",
-          "type": "misc",
-          "title": "P2U-SLAM: A Monocular Wide-FoV SLAM System Based on Point Uncertainty and Pose Uncertainty",
-          "year": 2026,
-          "authors": [
-            {
-              "name": "Yufan Zhang",
-              "owner": false
-            },
-            {
-              "name": "Kailun Yang",
-              "owner": false
-            },
-            {
-              "name": "Ze Wang",
-              "owner": false
-            },
-            {
-              "name": "Kaiwei Wang",
-              "owner": true
-            }
-          ],
-          "venue": "arXiv. arXiv:2409.10143",
-          "award": "",
-          "links": [
-            {
-              "label": "DOI",
-              "url": "https://doi.org/10.48550/arXiv.2409.10143"
-            },
-            {
-              "label": "Website",
-              "url": "http://arxiv.org/abs/2409.10143"
-            }
-          ],
-          "bibtex": "@misc{zhang_p2u-slam_2026,\n  title = {P2U-SLAM: A Monocular Wide-FoV SLAM System Based on Point Uncertainty and Pose Uncertainty},\n  author = {Zhang, Yufan and Yang, Kailun and Wang, Ze and Wang, Kaiwei},\n  year = {2026},\n  publisher = {arXiv},\n  number = {arXiv:2409.10143},\n  doi = {10.48550/arXiv.2409.10143},\n  url = {http://arxiv.org/abs/2409.10143},\n}"
-        },
-        {
-          "key": "yu_large-fov_2026",
+          "key": "jiang_omnilens_2026",
           "type": "article",
-          "title": "Large-FOV RGBD Imaging via Structured PSF Coding in a Bio-inspired Monocentric System",
+          "title": "OmniLens: Towards universal lens aberration correction via LensLib-to-specific domain adaptation",
           "year": 2026,
           "authors": [
-            {
-              "name": "Zongxi Yu",
-              "owner": false
-            },
-            {
-              "name": "Xiaolong Qian",
-              "owner": false
-            },
-            {
-              "name": "Shaohua Gao",
-              "owner": false
-            },
             {
               "name": "Qi Jiang",
               "owner": false
@@ -688,32 +915,15 @@
               "owner": false
             },
             {
-              "name": "Kailun Yang",
+              "name": "Shaohua Gao",
               "owner": false
             },
             {
-              "name": "Kaiwei Wang",
-              "owner": true
-            }
-          ],
-          "venue": "Optics Express",
-          "award": "",
-          "links": [
+              "name": "Zhonghua Yi",
+              "owner": false
+            },
             {
-              "label": "DOI",
-              "url": "https://doi.org/10.1364/OE.592387"
-            }
-          ],
-          "bibtex": "@article{yu_large-fov_2026,\n  title = {Large-FOV RGBD Imaging via Structured PSF Coding in a Bio-inspired Monocentric System},\n  author = {Yu, Zongxi and Qian, Xiaolong and Gao, Shaohua and Jiang, Qi and Gao, Yao and Yang, Kailun and Wang, Kaiwei},\n  year = {2026},\n  journal = {Optics Express},\n  doi = {10.1364/OE.592387},\n}"
-        },
-        {
-          "key": "yin_e-sem3dgs_2026",
-          "type": "article",
-          "title": "E-Sem3DGS: Monocular Human and Scene Reconstruction via Event-Aided Semantic 3DGS",
-          "year": 2026,
-          "authors": [
-            {
-              "name": "Xiaoting Yin",
+              "name": "Xiaolong Qian",
               "owner": false
             },
             {
@@ -725,430 +935,41 @@
               "owner": false
             },
             {
-              "name": "Jiajun Zhai",
-              "owner": false
-            },
-            {
-              "name": "Shangwei Guo",
+              "name": "Lei Sun",
               "owner": false
             },
             {
               "name": "Kaiwei Wang",
               "owner": true
+            },
+            {
+              "name": "Jian Bai",
+              "owner": false
             }
           ],
-          "venue": "Sensors. 26; 1; 188",
+          "venue": "Optics & Laser Technology, 198, 114858",
           "award": "",
           "links": [
             {
               "label": "DOI",
-              "url": "https://doi.org/10.3390/s26010188"
-            },
-            {
-              "label": "Website",
-              "url": "https://www.mdpi.com/1424-8220/26/1/188"
-            }
-          ],
-          "bibtex": "@article{yin_e-sem3dgs_2026,\n  title = {E-Sem3DGS: Monocular Human and Scene Reconstruction via Event-Aided Semantic 3DGS},\n  author = {Yin, Xiaoting and Shi, Hao and Yang, Kailun and Zhai, Jiajun and Guo, Shangwei and Wang, Kaiwei},\n  year = {2026},\n  journal = {Sensors},\n  volume = {26},\n  number = {1},\n  pages = {188},\n  doi = {10.3390/s26010188},\n  url = {https://www.mdpi.com/1424-8220/26/1/188},\n}"
-        }
-      ]
-    },
-    {
-      "year": 2025,
-      "items": [
-        {
-          "key": "pub2025_001",
-          "type": "misc",
-          "title": "One-Step Event-Driven High-Speed Autofocus.",
-          "year": 2025,
-          "authors": [
-            {
-              "name": "Bao Y",
-              "owner": false
-            },
-            {
-              "name": "Gao S",
-              "owner": false
-            },
-            {
-              "name": "Li W",
-              "owner": false
-            },
-            {
-              "name": "Wang K",
-              "owner": true
-            }
-          ],
-          "venue": "In Proceedings of the Computer Vision and Pattern Recognition Conference 2025 (pp. 6222-6230).",
-          "award": "",
-          "links": [
-            {
-              "label": "CVF",
-              "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Bao_One-Step_Event-Driven_High-Speed_Autofocus_CVPR_2025_paper.pdf"
-            }
-          ],
-          "bibtex": "@misc{pub2025_001,\n  title = {One-Step Event-Driven High-Speed Autofocus.},\n  author = {Bao Y and Gao S and Li W and Wang K},\n  year = {2025},\n  venue = {In Proceedings of the Computer Vision and Pattern Recognition Conference 2025 (pp. 6222-6230).},\n  links = {CVF::https://openaccess.thecvf.com/content/CVPR2025/papers/Bao_One-Step_Event-Driven_High-Speed_Autofocus_CVPR_2025_paper.pdf},\n}"
-        },
-        {
-          "key": "pub2025_002",
-          "type": "misc",
-          "title": "Exploring Quasi-Global Solutions to Compound Lens Based Computational Imaging Systems.",
-          "year": 2025,
-          "authors": [
-            {
-              "name": "Gao Y",
-              "owner": false
-            },
-            {
-              "name": "Jiang Q",
-              "owner": false
-            },
-            {
-              "name": "Gao S",
-              "owner": false
-            },
-            {
-              "name": "Sun L",
-              "owner": false
-            },
-            {
-              "name": "Yang K",
-              "owner": false
-            },
-            {
-              "name": "Wang K",
-              "owner": true
-            }
-          ],
-          "venue": "IEEE Transactions on Computational Imaging. 2025 Feb 25.",
-          "award": "",
-          "links": [
-            {
-              "label": "IEEEXplore",
-              "url": "https://ieeexplore.ieee.org/abstract/document/10902466/"
-            },
-            {
-              "label": "ResearchGate",
-              "url": "https://www.researchgate.net/profile/Kailun-Yang/publication/389338725_Exploring_Quasi-Global_Solutions_to_Compound_Lens_Based_Computational_Imaging_Systems/links/67c2e3f4207c0c20fa9c0399/Exploring-Quasi-Global-Solutions-to-Compound-Lens-Based-Computational-Imaging-Systems.pdf"
-            }
-          ],
-          "bibtex": "@misc{pub2025_002,\n  title = {Exploring Quasi-Global Solutions to Compound Lens Based Computational Imaging Systems.},\n  author = {Gao Y and Jiang Q and Gao S and Sun L and Yang K and Wang K},\n  year = {2025},\n  venue = {IEEE Transactions on Computational Imaging. 2025 Feb 25.},\n  links = {IEEEXplore::https://ieeexplore.ieee.org/abstract/document/10902466/ || ResearchGate::https://www.researchgate.net/profile/Kailun-Yang/publication/389338725_Exploring_Quasi-Global_Solutions_to_Compound_Lens_Based_Computational_Imaging_Systems/links/67c2e3f4207c0c20fa9c0399/Exploring-Quasi-Global-Solutions-to-Compound-Lens-Based-Computational-Imaging-Systems.pdf},\n}"
-        },
-        {
-          "key": "pub2025_003",
-          "type": "misc",
-          "title": "EI-Nexus: Towards Unmediated and Flexible Inter-Modality Local Feature Extraction and Matching for Event-Image Data.",
-          "year": 2025,
-          "authors": [
-            {
-              "name": "Yi Z",
-              "owner": false
-            },
-            {
-              "name": "Sh H",
-              "owner": false
-            },
-            {
-              "name": "Jiang Q",
-              "owner": false
-            },
-            {
-              "name": "Yang K",
-              "owner": false
-            },
-            {
-              "name": "Wang Z",
-              "owner": false
-            },
-            {
-              "name": "Gu D",
-              "owner": false
-            },
-            {
-              "name": "Zhang Y",
-              "owner": false
-            },
-            {
-              "name": "Wang K",
-              "owner": true
-            }
-          ],
-          "venue": "In 2025 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2025 Feb 26 (pp. 1979-1988). IEEE.",
-          "award": "Oral",
-          "links": [
-            {
-              "label": "IEEEXplore",
-              "url": "https://ieeexplore.ieee.org/abstract/document/10944000/"
-            }
-          ],
-          "bibtex": "@misc{pub2025_003,\n  title = {EI-Nexus: Towards Unmediated and Flexible Inter-Modality Local Feature Extraction and Matching for Event-Image Data.},\n  author = {Yi Z and Sh H and Jiang Q and Yang K and Wang Z and Gu D and Zhang Y and Wang K},\n  year = {2025},\n  venue = {In 2025 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2025 Feb 26 (pp. 1979-1988). IEEE.},\n  award = {Oral},\n  links = {IEEEXplore::https://ieeexplore.ieee.org/abstract/document/10944000/},\n}"
-        },
-        {
-          "key": "pub2025_004",
-          "type": "misc",
-          "title": "Towards Single-Lens Controllable Depth-of-Field Imaging via Depth-Aware Point Spread Functions.",
-          "year": 2025,
-          "authors": [
-            {
-              "name": "Qian X",
-              "owner": false
-            },
-            {
-              "name": "Jiang Q",
-              "owner": false
-            },
-            {
-              "name": "Gao Y",
-              "owner": false
-            },
-            {
-              "name": "Gao S",
-              "owner": false
-            },
-            {
-              "name": "Yi Z",
-              "owner": false
-            },
-            {
-              "name": "Sun L",
-              "owner": false
-            },
-            {
-              "name": "Wei K",
-              "owner": false
-            },
-            {
-              "name": "Li H",
-              "owner": false
-            },
-            {
-              "name": "Yang K",
-              "owner": false
-            },
-            {
-              "name": "Wang K",
-              "owner": true
-            },
-            {
-              "name": "Bai J",
-              "owner": false
-            }
-          ],
-          "venue": "IEEE Transactions on Computational Imaging. 2025 Feb 28.",
-          "award": "",
-          "links": [
-            {
-              "label": "DOI",
-              "url": "https://doi.org/10.1109/TCI.2025.3544019"
-            },
-            {
-              "label": "IEEEXplore",
-              "url": "https://ieeexplore.ieee.org/abstract/document/10908056/"
+              "url": "https://doi.org/10.1016/j.optlastec.2026.114858"
             },
             {
               "label": "GitHub",
-              "url": "https://github.com/XiaolongQian/DCDI"
-            }
-          ],
-          "bibtex": "@misc{pub2025_004,\n  title = {Towards Single-Lens Controllable Depth-of-Field Imaging via Depth-Aware Point Spread Functions.},\n  author = {Qian X and Jiang Q and Gao Y and Gao S and Yi Z and Sun L and Wei K and Li H and Yang K and Wang K and Bai J},\n  year = {2025},\n  venue = {IEEE Transactions on Computational Imaging. 2025 Feb 28.},\n  doi = {10.1109/TCI.2025.3544019},\n  links = {DOI::https://doi.org/10.1109/TCI.2025.3544019 || IEEEXplore::https://ieeexplore.ieee.org/abstract/document/10908056/ || GitHub::https://github.com/XiaolongQian/DCDI},\n}"
-        },
-        {
-          "key": "pub2025_005",
-          "type": "misc",
-          "title": "E-3DGS: 3D Gaussian Splatting with Exposure and Motion Events.",
-          "year": 2025,
-          "authors": [
-            {
-              "name": "Yin X",
-              "owner": false
-            },
-            {
-              "name": "Shi H",
-              "owner": false
-            },
-            {
-              "name": "Bao Y",
-              "owner": false
-            },
-            {
-              "name": "Bing Z",
-              "owner": false
-            },
-            {
-              "name": "Liao Y",
-              "owner": false
-            },
-            {
-              "name": "Yang K",
-              "owner": false
-            },
-            {
-              "name": "Wang K",
-              "owner": true
-            }
-          ],
-          "venue": "Applied Optics. 2025 May 2;64(14):3897-908.",
-          "award": "",
-          "links": [
-            {
-              "label": "Optica",
-              "url": "https://opg.optica.org/viewmedia.cfm?uri=ao-64-14-3897&seq=0"
-            }
-          ],
-          "bibtex": "@misc{pub2025_005,\n  title = {E-3DGS: 3D Gaussian Splatting with Exposure and Motion Events.},\n  author = {Yin X and Shi H and Bao Y and Bing Z and Liao Y and Yang K and Wang K},\n  year = {2025},\n  venue = {Applied Optics. 2025 May 2;64(14):3897-908.},\n  links = {Optica::https://opg.optica.org/viewmedia.cfm?uri=ao-64-14-3897&seq=0},\n}"
-        },
-        {
-          "key": "pub2025_006",
-          "type": "misc",
-          "title": "Towards Anytime Optical Flow Estimation with Event Cameras.",
-          "year": 2025,
-          "authors": [
-            {
-              "name": "Ye Y",
-              "owner": false
-            },
-            {
-              "name": "Shi H",
-              "owner": false
-            },
-            {
-              "name": "Yang K",
-              "owner": false
-            },
-            {
-              "name": "Wang Z",
-              "owner": false
-            },
-            {
-              "name": "Yin X",
-              "owner": false
-            },
-            {
-              "name": "Sun L",
-              "owner": false
-            },
-            {
-              "name": "Wang Y",
-              "owner": false
-            },
-            {
-              "name": "Wang K",
-              "owner": true
-            }
-          ],
-          "venue": "Sensors. 2025 May 17;25(10):3158.",
-          "award": "",
-          "links": [
-            {
-              "label": "MDPI",
-              "url": "https://www.mdpi.com/1424-8220/25/10/3158"
-            }
-          ],
-          "bibtex": "@misc{pub2025_006,\n  title = {Towards Anytime Optical Flow Estimation with Event Cameras.},\n  author = {Ye Y and Shi H and Yang K and Wang Z and Yin X and Sun L and Wang Y and Wang K},\n  year = {2025},\n  venue = {Sensors. 2025 May 17;25(10):3158.},\n  links = {MDPI::https://www.mdpi.com/1424-8220/25/10/3158},\n}"
-        },
-        {
-          "key": "pub2025_007",
-          "type": "misc",
-          "title": "Offboard Occupancy Refinement with Hybrid Propagation for Autonomous Driving.",
-          "year": 2025,
-          "authors": [
-            {
-              "name": "Shi H",
-              "owner": false
-            },
-            {
-              "name": "Wang S",
-              "owner": false
-            },
-            {
-              "name": "Zhang J",
-              "owner": false
-            },
-            {
-              "name": "Yin X",
-              "owner": false
-            },
-            {
-              "name": "Wang G",
-              "owner": false
-            },
-            {
-              "name": "Zhu J",
-              "owner": false
-            },
-            {
-              "name": "Yang K",
-              "owner": false
-            },
-            {
-              "name": "Wang K",
-              "owner": true
-            }
-          ],
-          "venue": "IEEE Transactions on Intelligent Transportation Systems. 2025 Jun 2.",
-          "award": "",
-          "links": [
-            {
-              "label": "IEEEXplore",
-              "url": "https://ieeexplore.ieee.org/abstract/document/11021533/"
-            },
-            {
-              "label": "ArXiv",
-              "url": "https://arxiv.org/pdf/2403.08504"
-            }
-          ],
-          "bibtex": "@misc{pub2025_007,\n  title = {Offboard Occupancy Refinement with Hybrid Propagation for Autonomous Driving.},\n  author = {Shi H and Wang S and Zhang J and Yin X and Wang G and Zhu J and Yang K and Wang K},\n  year = {2025},\n  venue = {IEEE Transactions on Intelligent Transportation Systems. 2025 Jun 2.},\n  links = {IEEEXplore::https://ieeexplore.ieee.org/abstract/document/11021533/ || ArXiv::https://arxiv.org/pdf/2403.08504},\n}"
-        },
-        {
-          "key": "guo_event-aided_2025",
-          "type": "misc",
-          "title": "Event-aided Semantic Scene Completion",
-          "year": 2025,
-          "authors": [
-            {
-              "name": "Shangwei Guo",
-              "owner": false
-            },
-            {
-              "name": "Hao Shi",
-              "owner": false
-            },
-            {
-              "name": "Song Wang",
-              "owner": false
-            },
-            {
-              "name": "Xiaoting Yin",
-              "owner": false
-            },
-            {
-              "name": "Kailun Yang",
-              "owner": false
-            },
-            {
-              "name": "Kaiwei Wang",
-              "owner": true
-            }
-          ],
-          "venue": "arXiv. arXiv:2502.02334",
-          "award": "",
-          "links": [
-            {
-              "label": "DOI",
-              "url": "https://doi.org/10.48550/arXiv.2502.02334"
+              "url": "https://github.com/zju-jiangqi/OmniLens"
             },
             {
               "label": "Website",
-              "url": "http://arxiv.org/abs/2502.02334"
+              "url": "https://www.sciencedirect.com/science/article/pii/S0030399226002094"
             }
           ],
-          "bibtex": "@misc{guo_event-aided_2025,\n  title = {Event-aided Semantic Scene Completion},\n  author = {Guo, Shangwei and Shi, Hao and Wang, Song and Yin, Xiaoting and Yang, Kailun and Wang, Kaiwei},\n  year = {2025},\n  publisher = {arXiv},\n  number = {arXiv:2502.02334},\n  doi = {10.48550/arXiv.2502.02334},\n  url = {http://arxiv.org/abs/2502.02334},\n}"
+          "bibtex": "@article{jiang_omnilens_2026,\n  title = {OmniLens: Towards universal lens aberration correction via LensLib-to-specific domain adaptation},\n  author = {Qi Jiang and Yao Gao and Shaohua Gao and Zhonghua Yi and Xiaolong Qian and Hao Shi and Kailun Yang and Lei Sun and Kaiwei Wang and Jian Bai},\n  year = {2026},\n  journal = {Optics \\& Laser Technology},\n  volume = {198},\n  pages = {114858},\n  doi = {10.1016/j.optlastec.2026.114858},\n  url = {https://www.sciencedirect.com/science/article/pii/S0030399226002094},\n  code = {https://github.com/zju-jiangqi/OmniLens},\n}"
         },
         {
           "key": "qian_learning_nodate",
-          "type": "article",
+          "type": "inproceedings",
           "title": "Learning Latent Transmission and Glare Maps for Lens Veiling Glare Removal",
-          "year": 2025,
+          "year": 2026,
           "authors": [
             {
               "name": "Xiaolong Qian",
@@ -1195,16 +1016,86 @@
               "owner": true
             }
           ],
-          "venue": "",
+          "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 33995–34005",
+          "award": "Highlight",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2511.17353"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/XiaolongQian/DeVeiler"
+            },
+            {
+              "label": "Website",
+              "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Qian_Learning_Latent_Transmission_and_Glare_Maps_for_Lens_Veiling_Glare_CVPR_2026_paper.html"
+            }
+          ],
+          "bibtex": "@inproceedings{qian_learning_nodate,\n  title = {Learning Latent Transmission and Glare Maps for Lens Veiling Glare Removal},\n  author = {Xiaolong Qian and Qi Jiang and Lei Sun and Zongxi Yu and Kailun Yang and Peixuan Wu and Jiacheng Zhou and Yao Gao and Yaoguang Ma and Ming-Hsuan Yang and Kaiwei Wang},\n  year = {2026},\n  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  pages = {33995–34005},\n  award = {Highlight},\n  url = {https://openaccess.thecvf.com/content/CVPR2026/html/Qian_Learning_Latent_Transmission_and_Glare_Maps_for_Lens_Veiling_Glare_CVPR_2026_paper.html},\n  eprint = {2511.17353},\n  archiveprefix = {arXiv},\n  code = {https://github.com/XiaolongQian/DeVeiler},\n}"
+        },
+        {
+          "key": "qian_towards_2026-1",
+          "type": "inproceedings",
+          "title": "Towards Universal Computational Aberration Correction in Photographic Cameras: A Comprehensive Benchmark Analysis",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "Xiaolong Qian",
+              "owner": false
+            },
+            {
+              "name": "Qi Jiang",
+              "owner": false
+            },
+            {
+              "name": "Yao Gao",
+              "owner": false
+            },
+            {
+              "name": "Lei Sun",
+              "owner": false
+            },
+            {
+              "name": "Zhonghua Yi",
+              "owner": false
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Luc Van Gool",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            }
+          ],
+          "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 26772–26782",
           "award": "",
-          "links": [],
-          "bibtex": "@article{qian_learning_nodate,\n  title = {Learning Latent Transmission and Glare Maps for Lens Veiling Glare Removal},\n  author = {Qian, Xiaolong and Jiang, Qi and Sun, Lei and Yu, Zongxi and Yang, Kailun and Wu, Peixuan and Zhou, Jiacheng and Gao, Yao and Ma, Yaoguang and Yang, Ming-Hsuan and Wang, Kaiwei},\n  year = {2025},\n}"
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2603.12083"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/XiaolongQian/UniCAC"
+            },
+            {
+              "label": "Website",
+              "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Qian_Towards_Universal_Computational_Aberration_Correction_in_Photographic_Cameras_A_Comprehensive_CVPR_2026_paper.html"
+            }
+          ],
+          "bibtex": "@inproceedings{qian_towards_2026-1,\n  title = {Towards Universal Computational Aberration Correction in Photographic Cameras: A Comprehensive Benchmark Analysis},\n  author = {Xiaolong Qian and Qi Jiang and Yao Gao and Lei Sun and Zhonghua Yi and Kailun Yang and Luc Van Gool and Kaiwei Wang},\n  year = {2026},\n  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  pages = {26772–26782},\n  url = {https://openaccess.thecvf.com/content/CVPR2026/html/Qian_Towards_Universal_Computational_Aberration_Correction_in_Photographic_Cameras_A_Comprehensive_CVPR_2026_paper.html},\n  eprint = {2603.12083},\n  archiveprefix = {arXiv},\n  code = {https://github.com/XiaolongQian/UniCAC},\n}"
         },
         {
           "key": "shi_oneocc_nodate",
-          "type": "article",
+          "type": "inproceedings",
           "title": "OneOcc: Semantic Occupancy Prediction for Legged Robots with a Single Panoramic Camera",
-          "year": 2025,
+          "year": 2026,
           "authors": [
             {
               "name": "Hao Shi",
@@ -1243,23 +1134,44 @@
               "owner": true
             }
           ],
-          "venue": "",
+          "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 14229–14240",
           "award": "",
-          "links": [],
-          "bibtex": "@article{shi_oneocc_nodate,\n  title = {OneOcc: Semantic Occupancy Prediction for Legged Robots with a Single Panoramic Camera},\n  author = {Shi, Hao and Wang, Ze and Guo, Shangwei and Duan, Mengfei and Wang, Song and Chen, Teng and Yang, Kailun and Wang, Lin and Wang, Kaiwei},\n  year = {2025},\n}"
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2511.03571"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/MasterHow/OneOcc"
+            },
+            {
+              "label": "Website",
+              "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Shi_OneOcc_Semantic_Occupancy_Prediction_for_Legged_Robots_with_a_Single_CVPR_2026_paper.html"
+            }
+          ],
+          "bibtex": "@inproceedings{shi_oneocc_nodate,\n  title = {OneOcc: Semantic Occupancy Prediction for Legged Robots with a Single Panoramic Camera},\n  author = {Hao Shi and Ze Wang and Shangwei Guo and Mengfei Duan and Song Wang and Teng Chen and Kailun Yang and Lin Wang and Kaiwei Wang},\n  year = {2026},\n  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  pages = {14229–14240},\n  url = {https://openaccess.thecvf.com/content/CVPR2026/html/Shi_OneOcc_Semantic_Occupancy_Prediction_for_Legged_Robots_with_a_Single_CVPR_2026_paper.html},\n  eprint = {2511.03571},\n  archiveprefix = {arXiv},\n  code = {https://github.com/MasterHow/OneOcc},\n}"
         },
         {
-          "key": "xie_minimalist_2025",
-          "type": "article",
-          "title": "Minimalist solid catadioptric telephoto and design method",
-          "year": 2025,
+          "key": "sun_ntire_blind_2026",
+          "type": "inproceedings",
+          "title": "NTIRE 2026 The First Challenge on Blind Computational Aberration Correction: Methods and Results",
+          "year": 2026,
           "authors": [
             {
-              "name": "Shuhang Xie",
+              "name": "Lei Sun",
               "owner": false
             },
             {
-              "name": "Shaohua Gao",
+              "name": "Xiaolong Qian",
+              "owner": false
+            },
+            {
+              "name": "Qi Jiang",
+              "owner": false
+            },
+            {
+              "name": "Xian Wang",
               "owner": false
             },
             {
@@ -1267,27 +1179,674 @@
               "owner": false
             },
             {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            },
+            {
+              "name": "Radu Timofte",
+              "owner": false
+            },
+            {
+              "name": "Danda Pani Paudel",
+              "owner": false
+            },
+            {
+              "name": "Luc Van Gool",
+              "owner": false
+            },
+            {
+              "name": "Minjian Zhang",
+              "owner": false
+            },
+            {
+              "name": "Liwen Zhang",
+              "owner": false
+            },
+            {
+              "name": "Zhipei Lei",
+              "owner": false
+            },
+            {
+              "name": "Kailing Tang",
+              "owner": false
+            },
+            {
+              "name": "Zhe Xu",
+              "owner": false
+            },
+            {
+              "name": "Xiang Li",
+              "owner": false
+            },
+            {
+              "name": "Dingyong Gou",
+              "owner": false
+            },
+            {
+              "name": "Yanlin Wu",
+              "owner": false
+            },
+            {
+              "name": "Cong Li",
+              "owner": false
+            },
+            {
+              "name": "Xiaohui Cui",
+              "owner": false
+            },
+            {
+              "name": "Jianying Chan",
+              "owner": false
+            },
+            {
+              "name": "Wenhao Miao",
+              "owner": false
+            },
+            {
+              "name": "Yaoxin Jiang",
+              "owner": false
+            },
+            {
+              "name": "Guoyi Xu",
+              "owner": false
+            },
+            {
+              "name": "Jiajia Liu",
+              "owner": false
+            },
+            {
+              "name": "Yaokun Shi",
+              "owner": false
+            },
+            {
+              "name": "Jiachen Tu",
+              "owner": false
+            },
+            {
+              "name": "Hao Yang",
+              "owner": false
+            },
+            {
+              "name": "Ruikun Zhang",
+              "owner": false
+            },
+            {
+              "name": "Liyuan Pan",
+              "owner": false
+            },
+            {
+              "name": "Hiroto Shirono",
+              "owner": false
+            },
+            {
+              "name": "Kosuke Shigematsu",
+              "owner": false
+            },
+            {
+              "name": "Asuka Shin",
+              "owner": false
+            },
+            {
+              "name": "Zixuan Zhou",
+              "owner": false
+            },
+            {
+              "name": "Jingya Yang",
+              "owner": false
+            },
+            {
+              "name": "Chunmiao Li",
+              "owner": false
+            },
+            {
+              "name": "Jun Wang",
+              "owner": false
+            },
+            {
+              "name": "Yimeng Yan",
+              "owner": false
+            },
+            {
+              "name": "Ji Zhang",
+              "owner": false
+            },
+            {
+              "name": "Jihye Park",
+              "owner": false
+            },
+            {
+              "name": "Yoonjin Im",
+              "owner": false
+            },
+            {
+              "name": "Chun Hyung-Ju",
+              "owner": false
+            },
+            {
+              "name": "Hyunhee Park",
+              "owner": false
+            },
+            {
+              "name": "MinKyu Park",
+              "owner": false
+            },
+            {
+              "name": "Wei Zhou",
+              "owner": false
+            }
+          ],
+          "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, NTIRE",
+          "award": "",
+          "links": [
+            {
+              "label": "PDF",
+              "url": "https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Sun_NTIRE_2026_The_First_Challenge_on_Blind_Computational_Aberration_Correction_CVPRW_2026_paper.pdf"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/XianWang-Hz/NTIRE26-BlindCAC-Summary"
+            }
+          ],
+          "bibtex": "@inproceedings{sun_ntire_blind_2026,\n  title = {NTIRE 2026 The First Challenge on Blind Computational Aberration Correction: Methods and Results},\n  author = {Lei Sun and Xiaolong Qian and Qi Jiang and Xian Wang and Yao Gao and Kailun Yang and Kaiwei Wang and Radu Timofte and Danda Pani Paudel and Luc Van Gool and Minjian Zhang and Liwen Zhang and Zhipei Lei and Kailing Tang and Zhe Xu and Xiang Li and Dingyong Gou and Yanlin Wu and Cong Li and Xiaohui Cui and Jianying Chan and Wenhao Miao and Yaoxin Jiang and Guoyi Xu and Jiajia Liu and Yaokun Shi and Jiachen Tu and Hao Yang and Ruikun Zhang and Liyuan Pan and Hiroto Shirono and Kosuke Shigematsu and Asuka Shin and Zixuan Zhou and Jingya Yang and Chunmiao Li and Jun Wang and Yimeng Yan and Ji Zhang and Jihye Park and Yoonjin Im and Chun Hyung-Ju and Hyunhee Park and MinKyu Park and Wei Zhou},\n  year = {2026},\n  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, NTIRE},\n  pdf = {https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Sun_NTIRE_2026_The_First_Challenge_on_Blind_Computational_Aberration_Correction_CVPRW_2026_paper.pdf},\n  code = {https://github.com/XianWang-Hz/NTIRE26-BlindCAC-Summary},\n}"
+        },
+        {
+          "key": "bao_asynchronous_2026",
+          "type": "article",
+          "title": "Asynchronous temporal mapping for high-dynamic-range video and hardware-level privacy with event cameras",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "Yuhan Bao",
+              "owner": false
+            },
+            {
+              "name": "Hao Shi",
+              "owner": false
+            },
+            {
+              "name": "Jiajun Zhai",
+              "owner": false
+            },
+            {
               "name": "Kaiwei Wang",
               "owner": true
             }
           ],
-          "venue": "Applied Optics. 64; 33; 9896–9904",
+          "venue": "Communications Engineering, 5(1), 136",
           "award": "",
           "links": [
             {
               "label": "DOI",
-              "url": "https://doi.org/10.1364/AO.575213"
+              "url": "https://doi.org/10.1038/s44172-026-00687-4"
             },
             {
               "label": "Website",
-              "url": "https://opg.optica.org/ao/abstract.cfm?uri=ao-64-33-9896"
+              "url": "https://www.nature.com/articles/s44172-026-00687-4"
             }
           ],
-          "bibtex": "@article{xie_minimalist_2025,\n  title = {Minimalist solid catadioptric telephoto and design method},\n  author = {Xie, Shuhang and Gao, Shaohua and Gao, Yao and Wang, Kaiwei},\n  year = {2025},\n  journal = {Applied Optics},\n  volume = {64},\n  number = {33},\n  pages = {9896–9904},\n  doi = {10.1364/AO.575213},\n  url = {https://opg.optica.org/ao/abstract.cfm?uri=ao-64-33-9896},\n}"
+          "bibtex": "@article{bao_asynchronous_2026,\n  title = {Asynchronous temporal mapping for high-dynamic-range video and hardware-level privacy with event cameras},\n  author = {Bao, Yuhan and Shi, Hao and Zhai, Jiajun and Wang, Kaiwei},\n  year = {2026},\n  journal = {Communications Engineering},\n  volume = {5},\n  number = {1},\n  pages = {136},\n  doi = {10.1038/s44172-026-00687-4},\n  url = {https://www.nature.com/articles/s44172-026-00687-4},\n}"
+        },
+        {
+          "key": "guo_event-aided_2025",
+          "type": "inproceedings",
+          "title": "Event-Aided Semantic Scene Completion",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "Shangwei Guo",
+              "owner": false
+            },
+            {
+              "name": "Hao Shi",
+              "owner": false
+            },
+            {
+              "name": "Song Wang",
+              "owner": false
+            },
+            {
+              "name": "Xiaoting Yin",
+              "owner": false
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            }
+          ],
+          "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1109/ICASSP55912.2026.11461530"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2502.02334"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/Pandapan01/EvSSC"
+            },
+            {
+              "label": "Website",
+              "url": "https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=13538"
+            }
+          ],
+          "bibtex": "@inproceedings{guo_event-aided_2025,\n  title = {Event-Aided Semantic Scene Completion},\n  author = {Shangwei Guo and Hao Shi and Song Wang and Xiaoting Yin and Kailun Yang and Kaiwei Wang},\n  year = {2026},\n  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},\n  doi = {10.1109/ICASSP55912.2026.11461530},\n  url = {https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=13538},\n  eprint = {2502.02334},\n  archiveprefix = {arXiv},\n  code = {https://github.com/Pandapan01/EvSSC},\n}"
+        },
+        {
+          "key": "zhang_p2u-slam_2026",
+          "type": "article",
+          "title": "P2U-SLAM: A Monocular Wide-FoV SLAM System Based on Point Uncertainty and Pose Uncertainty",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "Yufan Zhang",
+              "owner": false
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Ze Wang",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            }
+          ],
+          "venue": "IEEE Transactions on Intelligent Transportation Systems, 27(4), 4242–4254",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1109/TITS.2026.3651359"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2409.10143"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/BambValley/P2U-SLAM"
+            }
+          ],
+          "bibtex": "@article{zhang_p2u-slam_2026,\n  title = {P2U-SLAM: A Monocular Wide-FoV SLAM System Based on Point Uncertainty and Pose Uncertainty},\n  author = {Yufan Zhang and Kailun Yang and Ze Wang and Kaiwei Wang},\n  year = {2026},\n  journal = {IEEE Transactions on Intelligent Transportation Systems},\n  volume = {27},\n  number = {4},\n  pages = {4242–4254},\n  doi = {10.1109/TITS.2026.3651359},\n  eprint = {2409.10143},\n  archiveprefix = {arXiv},\n  code = {https://github.com/BambValley/P2U-SLAM},\n}"
+        },
+        {
+          "key": "wang_egoev-handpose_2026",
+          "type": "misc",
+          "title": "EgoEV-HandPose: Egocentric 3D Hand Pose Estimation and Gesture Recognition with Stereo Event Cameras",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "Luming Wang",
+              "owner": false
+            },
+            {
+              "name": "Hao Shi",
+              "owner": false
+            },
+            {
+              "name": "Jiajun Zhai",
+              "owner": false
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            }
+          ],
+          "venue": "预印本 · arXiv:2605.12297",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.48550/arXiv.2605.12297"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2605.12297"
+            }
+          ],
+          "bibtex": "@misc{wang_egoev-handpose_2026,\n  title = {EgoEV-HandPose: Egocentric 3D Hand Pose Estimation and Gesture Recognition with Stereo Event Cameras},\n  author = {Wang, Luming and Shi, Hao and Zhai, Jiajun and Yang, Kailun and Wang, Kaiwei},\n  year = {2026},\n  publisher = {arXiv},\n  number = {arXiv:2605.12297},\n  doi = {10.48550/arXiv.2605.12297},\n  url = {http://arxiv.org/abs/2605.12297},\n}"
+        },
+        {
+          "key": "geng_optiagent_2026",
+          "type": "misc",
+          "title": "OPTIAGENT: A Physics-Driven Agentic Framework for Automated Optical Design",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "Yuyu Geng",
+              "owner": false
+            },
+            {
+              "name": "Lei Sun",
+              "owner": false
+            },
+            {
+              "name": "Yao Gao",
+              "owner": false
+            },
+            {
+              "name": "Xinxin Hu",
+              "owner": false
+            },
+            {
+              "name": "Zhonghua Yi",
+              "owner": false
+            },
+            {
+              "name": "Xiaolong Qian",
+              "owner": false
+            },
+            {
+              "name": "Weijian Hu",
+              "owner": false
+            },
+            {
+              "name": "Jian Bai",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            }
+          ],
+          "venue": "预印本 · arXiv:2602.23761",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.48550/arXiv.2602.23761"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2602.23761"
+            }
+          ],
+          "bibtex": "@misc{geng_optiagent_2026,\n  title = {OPTIAGENT: A Physics-Driven Agentic Framework for Automated Optical Design},\n  author = {Geng, Yuyu and Sun, Lei and Gao, Yao and Hu, Xinxin and Yi, Zhonghua and Qian, Xiaolong and Hu, Weijian and Bai, Jian and Wang, Kaiwei},\n  year = {2026},\n  publisher = {arXiv},\n  number = {arXiv:2602.23761},\n  doi = {10.48550/arXiv.2602.23761},\n  url = {http://arxiv.org/abs/2602.23761},\n}"
+        },
+        {
+          "key": "li_alignment_2026",
+          "type": "misc",
+          "title": "Towards Real-world Lens Active Alignment with Unlabeled Data via Domain Adaptation",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "Wenyong Li",
+              "owner": false
+            },
+            {
+              "name": "Qi Jiang",
+              "owner": false
+            },
+            {
+              "name": "Weijian Hu",
+              "owner": false
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Zhanjun Zhang",
+              "owner": false
+            },
+            {
+              "name": "Wenjun Tian",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            },
+            {
+              "name": "Jian Bai",
+              "owner": false
+            }
+          ],
+          "venue": "预印本 · arXiv:2601.03718",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.48550/arXiv.2601.03718"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2601.03718"
+            }
+          ],
+          "bibtex": "@misc{li_alignment_2026,\n  title = {Towards Real-world Lens Active Alignment with Unlabeled Data via Domain Adaptation},\n  author = {Wenyong Li and Qi Jiang and Weijian Hu and Kailun Yang and Zhanjun Zhang and Wenjun Tian and Kaiwei Wang and Jian Bai},\n  year = {2026},\n  publisher = {arXiv},\n  number = {arXiv:2601.03718},\n  doi = {10.48550/arXiv.2601.03718},\n  eprint = {2601.03718},\n  archiveprefix = {arXiv},\n}"
+        },
+        {
+          "key": "yin_e-sem3dgs_2026",
+          "type": "article",
+          "title": "E-Sem3DGS: Monocular Human and Scene Reconstruction via Event-Aided Semantic 3DGS",
+          "year": 2026,
+          "authors": [
+            {
+              "name": "Xiaoting Yin",
+              "owner": false
+            },
+            {
+              "name": "Hao Shi",
+              "owner": false
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Jiajun Zhai",
+              "owner": false
+            },
+            {
+              "name": "Shangwei Guo",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            }
+          ],
+          "venue": "Sensors, 26(1), 188",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.3390/s26010188"
+            },
+            {
+              "label": "Website",
+              "url": "https://www.mdpi.com/1424-8220/26/1/188"
+            }
+          ],
+          "bibtex": "@article{yin_e-sem3dgs_2026,\n  title = {E-Sem3DGS: Monocular Human and Scene Reconstruction via Event-Aided Semantic 3DGS},\n  author = {Yin, Xiaoting and Shi, Hao and Yang, Kailun and Zhai, Jiajun and Guo, Shangwei and Wang, Kaiwei},\n  year = {2026},\n  journal = {Sensors},\n  volume = {26},\n  number = {1},\n  pages = {188},\n  doi = {10.3390/s26010188},\n  url = {https://www.mdpi.com/1424-8220/26/1/188},\n}"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "items": [
+        {
+          "key": "luo_omnitrackpp_2025",
+          "type": "misc",
+          "title": "OmniTrack++: Omnidirectional Multi-Object Tracking by Learning Large-FoV Trajectory Feedback",
+          "year": 2025,
+          "authors": [
+            {
+              "name": "Kai Luo",
+              "owner": false
+            },
+            {
+              "name": "Hao Shi",
+              "owner": false
+            },
+            {
+              "name": "Kunyu Peng",
+              "owner": false
+            },
+            {
+              "name": "Fei Teng",
+              "owner": false
+            },
+            {
+              "name": "Sheng Wu",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            }
+          ],
+          "venue": "预印本 · arXiv:2511.00510",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.48550/arXiv.2511.00510"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2511.00510"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/xifen523/OmniTrack"
+            }
+          ],
+          "bibtex": "@misc{luo_omnitrackpp_2025,\n  title = {OmniTrack++: Omnidirectional Multi-Object Tracking by Learning Large-FoV Trajectory Feedback},\n  author = {Kai Luo and Hao Shi and Kunyu Peng and Fei Teng and Sheng Wu and Kaiwei Wang and Kailun Yang},\n  year = {2025},\n  publisher = {arXiv},\n  number = {arXiv:2511.00510},\n  doi = {10.48550/arXiv.2511.00510},\n  eprint = {2511.00510},\n  archiveprefix = {arXiv},\n  code = {https://github.com/xifen523/OmniTrack},\n}"
+        },
+        {
+          "key": "sun_low_light_2025",
+          "type": "inproceedings",
+          "title": "Low-Light Image Enhancement Using Event-Based Illumination Estimation",
+          "year": 2025,
+          "authors": [
+            {
+              "name": "Lei Sun",
+              "owner": false
+            },
+            {
+              "name": "Yuhan Bao",
+              "owner": false
+            },
+            {
+              "name": "Jiajun Zhai",
+              "owner": false
+            },
+            {
+              "name": "Jingyun Liang",
+              "owner": false
+            },
+            {
+              "name": "Yulun Zhang",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            },
+            {
+              "name": "Danda Pani Paudel",
+              "owner": false
+            },
+            {
+              "name": "Luc Van Gool",
+              "owner": false
+            }
+          ],
+          "venue": "Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV), 6667–6677",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1109/ICCV51701.2025.00628"
+            },
+            {
+              "label": "PDF",
+              "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Sun_Low-Light_Image_Enhancement_Using_Event-Based_Illumination_Estimation_ICCV_2025_paper.pdf"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2504.09379"
+            }
+          ],
+          "bibtex": "@inproceedings{sun_low_light_2025,\n  title = {Low-Light Image Enhancement Using Event-Based Illumination Estimation},\n  author = {Lei Sun and Yuhan Bao and Jiajun Zhai and Jingyun Liang and Yulun Zhang and Kaiwei Wang and Danda Pani Paudel and Luc Van Gool},\n  year = {2025},\n  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},\n  pages = {6667–6677},\n  doi = {10.1109/ICCV51701.2025.00628},\n  pdf = {https://openaccess.thecvf.com/content/ICCV2025/papers/Sun_Low-Light_Image_Enhancement_Using_Event-Based_Illumination_Estimation_ICCV_2025_paper.pdf},\n  eprint = {2504.09379},\n  archiveprefix = {arXiv},\n}"
+        },
+        {
+          "key": "wang_egoevgesture_2025",
+          "type": "inproceedings",
+          "title": "EgoEvGesture: Gesture Recognition Based on Egocentric Event Camera",
+          "year": 2025,
+          "authors": [
+            {
+              "name": "Luming Wang",
+              "owner": false
+            },
+            {
+              "name": "Hao Shi",
+              "owner": false
+            },
+            {
+              "name": "Xiaoting Yin",
+              "owner": false
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            },
+            {
+              "name": "Jian Bai",
+              "owner": false
+            }
+          ],
+          "venue": "IEEE International Conference on Systems, Man, and Cybernetics (SMC), 6606–6613",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1109/SMC58881.2025.11343145"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2503.12419"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/ZJUWang01/EgoEv_Gesture"
+            }
+          ],
+          "bibtex": "@inproceedings{wang_egoevgesture_2025,\n  title = {EgoEvGesture: Gesture Recognition Based on Egocentric Event Camera},\n  author = {Luming Wang and Hao Shi and Xiaoting Yin and Kailun Yang and Kaiwei Wang and Jian Bai},\n  year = {2025},\n  booktitle = {IEEE International Conference on Systems, Man, and Cybernetics (SMC)},\n  pages = {6606–6613},\n  doi = {10.1109/SMC58881.2025.11343145},\n  eprint = {2503.12419},\n  archiveprefix = {arXiv},\n  code = {https://github.com/ZJUWang01/EgoEv_Gesture},\n}"
         },
         {
           "key": "wang_sf-tim_2025",
-          "type": "misc",
+          "type": "inproceedings",
           "title": "SF-TIM: A Simple Framework for Enhancing Quadrupedal Robot Jumping Agility by Combining Terrain Imagination and Measurement",
           "year": 2025,
           "authors": [
@@ -1332,19 +1891,1015 @@
               "owner": true
             }
           ],
-          "venue": "arXiv. arXiv:2408.00486",
+          "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 10676–10683",
           "award": "",
           "links": [
             {
               "label": "DOI",
-              "url": "https://doi.org/10.48550/arXiv.2408.00486"
+              "url": "https://doi.org/10.1109/IROS60139.2025.11247064"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2408.00486"
+            }
+          ],
+          "bibtex": "@inproceedings{wang_sf-tim_2025,\n  title = {SF-TIM: A Simple Framework for Enhancing Quadrupedal Robot Jumping Agility by Combining Terrain Imagination and Measurement},\n  author = {Ze Wang and Yang Li and Long Xu and Hao Shi and Zunwang Ma and Zhen Chu and Chao Li and Fei Gao and Kailun Yang and Kaiwei Wang},\n  year = {2025},\n  booktitle = {IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},\n  pages = {10676–10683},\n  doi = {10.1109/IROS60139.2025.11247064},\n  eprint = {2408.00486},\n  archiveprefix = {arXiv},\n}"
+        },
+        {
+          "key": "luo_omnidirectional_2025",
+          "type": "inproceedings",
+          "title": "Omnidirectional Multi-Object Tracking",
+          "year": 2025,
+          "authors": [
+            {
+              "name": "Kai Luo",
+              "owner": false
+            },
+            {
+              "name": "Hao Shi",
+              "owner": false
+            },
+            {
+              "name": "Sheng Wu",
+              "owner": false
+            },
+            {
+              "name": "Fei Teng",
+              "owner": false
+            },
+            {
+              "name": "Mengfei Duan",
+              "owner": false
+            },
+            {
+              "name": "Chang Huang",
+              "owner": false
+            },
+            {
+              "name": "Yuhang Wang",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            }
+          ],
+          "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 21959–21969",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1109/CVPR52734.2025.02045"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2503.04565"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/xifen523/OmniTrack"
             },
             {
               "label": "Website",
-              "url": "http://arxiv.org/abs/2408.00486"
+              "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Luo_Omnidirectional_Multi-Object_Tracking_CVPR_2025_paper.html"
             }
           ],
-          "bibtex": "@misc{wang_sf-tim_2025,\n  title = {SF-TIM: A Simple Framework for Enhancing Quadrupedal Robot Jumping Agility by Combining Terrain Imagination and Measurement},\n  author = {Wang, Ze and Li, Yang and Xu, Long and Shi, Hao and Ma, Zunwang and Chu, Zhen and Li, Chao and Gao, Fei and Yang, Kailun and Wang, Kaiwei},\n  year = {2025},\n  publisher = {arXiv},\n  number = {arXiv:2408.00486},\n  doi = {10.48550/arXiv.2408.00486},\n  url = {http://arxiv.org/abs/2408.00486},\n}"
+          "bibtex": "@inproceedings{luo_omnidirectional_2025,\n  title = {Omnidirectional Multi-Object Tracking},\n  author = {Kai Luo and Hao Shi and Sheng Wu and Fei Teng and Mengfei Duan and Chang Huang and Yuhang Wang and Kaiwei Wang and Kailun Yang},\n  year = {2025},\n  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  pages = {21959–21969},\n  doi = {10.1109/CVPR52734.2025.02045},\n  url = {https://openaccess.thecvf.com/content/CVPR2025/html/Luo_Omnidirectional_Multi-Object_Tracking_CVPR_2025_paper.html},\n  eprint = {2503.04565},\n  archiveprefix = {arXiv},\n  code = {https://github.com/xifen523/OmniTrack},\n}"
+        },
+        {
+          "key": "sun_ntire_event_2025",
+          "type": "inproceedings",
+          "title": "NTIRE 2025 Challenge on Event-Based Image Deblurring: Methods and Results",
+          "year": 2025,
+          "authors": [
+            {
+              "name": "Lei Sun",
+              "owner": false
+            },
+            {
+              "name": "Andrea Alfarano",
+              "owner": false
+            },
+            {
+              "name": "Peiqi Duan",
+              "owner": false
+            },
+            {
+              "name": "Shaolin Su",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            },
+            {
+              "name": "Boxin Shi",
+              "owner": false
+            },
+            {
+              "name": "Radu Timofte",
+              "owner": false
+            },
+            {
+              "name": "Danda Pani Paudel",
+              "owner": false
+            },
+            {
+              "name": "Luc Van Gool",
+              "owner": false
+            },
+            {
+              "name": "Qinglin Liu",
+              "owner": false
+            },
+            {
+              "name": "Wei Yu",
+              "owner": false
+            },
+            {
+              "name": "Xiaoqian Lv",
+              "owner": false
+            },
+            {
+              "name": "Lu Yang",
+              "owner": false
+            },
+            {
+              "name": "Shuigen Wang",
+              "owner": false
+            },
+            {
+              "name": "Shengping Zhang",
+              "owner": false
+            },
+            {
+              "name": "Xiangyang Ji",
+              "owner": false
+            },
+            {
+              "name": "Long Bao",
+              "owner": false
+            },
+            {
+              "name": "Yuqiang Yang",
+              "owner": false
+            },
+            {
+              "name": "Jinao Song",
+              "owner": false
+            },
+            {
+              "name": "Ziyi Wang",
+              "owner": false
+            },
+            {
+              "name": "Shuang Wen",
+              "owner": false
+            },
+            {
+              "name": "Heng Sun",
+              "owner": false
+            },
+            {
+              "name": "Kean Liu",
+              "owner": false
+            },
+            {
+              "name": "Mingchen Zhong",
+              "owner": false
+            },
+            {
+              "name": "Senyan Xu",
+              "owner": false
+            },
+            {
+              "name": "Zhijing Sun",
+              "owner": false
+            },
+            {
+              "name": "Jiaying Zhu",
+              "owner": false
+            },
+            {
+              "name": "Chengjie Ge",
+              "owner": false
+            },
+            {
+              "name": "Xingbo Wang",
+              "owner": false
+            },
+            {
+              "name": "Yidi Liu",
+              "owner": false
+            },
+            {
+              "name": "Xin Lu",
+              "owner": false
+            },
+            {
+              "name": "Xueyang Fu",
+              "owner": false
+            },
+            {
+              "name": "Zheng-Jun Zha",
+              "owner": false
+            },
+            {
+              "name": "Dawei Fan",
+              "owner": false
+            },
+            {
+              "name": "Dafeng Zhang",
+              "owner": false
+            },
+            {
+              "name": "Yong Yang",
+              "owner": false
+            },
+            {
+              "name": "Siru Zhang",
+              "owner": false
+            },
+            {
+              "name": "Qinghua Yang",
+              "owner": false
+            },
+            {
+              "name": "Hao Kang",
+              "owner": false
+            },
+            {
+              "name": "Huiyuan Fu",
+              "owner": false
+            },
+            {
+              "name": "Heng Zhang",
+              "owner": false
+            },
+            {
+              "name": "Hongyuan Yu",
+              "owner": false
+            },
+            {
+              "name": "Zhijuan Huang",
+              "owner": false
+            },
+            {
+              "name": "Shuoyan Wei",
+              "owner": false
+            },
+            {
+              "name": "Feng Li",
+              "owner": false
+            },
+            {
+              "name": "Runmin Cong",
+              "owner": false
+            },
+            {
+              "name": "Weiqi Luo",
+              "owner": false
+            },
+            {
+              "name": "Mingyun Lin",
+              "owner": false
+            },
+            {
+              "name": "Chenxu Jiang",
+              "owner": false
+            },
+            {
+              "name": "Hongyi Liu",
+              "owner": false
+            },
+            {
+              "name": "Lei Yu",
+              "owner": false
+            },
+            {
+              "name": "Weilun Li",
+              "owner": false
+            },
+            {
+              "name": "Jiajun Zhai",
+              "owner": false
+            },
+            {
+              "name": "Tingting Lin",
+              "owner": false
+            },
+            {
+              "name": "Shuang Ma",
+              "owner": false
+            },
+            {
+              "name": "Sai Zhou",
+              "owner": false
+            },
+            {
+              "name": "Zhanwen Liu",
+              "owner": false
+            },
+            {
+              "name": "Yang Wang",
+              "owner": false
+            },
+            {
+              "name": "Eiffel Chong",
+              "owner": false
+            },
+            {
+              "name": "Nuwan Bandara",
+              "owner": false
+            },
+            {
+              "name": "Thivya Kandappu",
+              "owner": false
+            },
+            {
+              "name": "Archan Misra",
+              "owner": false
+            },
+            {
+              "name": "Yihang Chen",
+              "owner": false
+            },
+            {
+              "name": "Zhan Li",
+              "owner": false
+            },
+            {
+              "name": "Weijun Yuan",
+              "owner": false
+            },
+            {
+              "name": "Wenzhuo Wang",
+              "owner": false
+            },
+            {
+              "name": "Boyang Yao",
+              "owner": false
+            },
+            {
+              "name": "Zhanglu Chen",
+              "owner": false
+            },
+            {
+              "name": "Yijing Sun",
+              "owner": false
+            },
+            {
+              "name": "Tianjiao Wan",
+              "owner": false
+            },
+            {
+              "name": "Zijian Gao",
+              "owner": false
+            },
+            {
+              "name": "Qisheng Xu",
+              "owner": false
+            },
+            {
+              "name": "Kele Xu",
+              "owner": false
+            },
+            {
+              "name": "Yukun Zhang",
+              "owner": false
+            },
+            {
+              "name": "Yu He",
+              "owner": false
+            },
+            {
+              "name": "Xiaoyan Xie",
+              "owner": false
+            },
+            {
+              "name": "Tao Fu",
+              "owner": false
+            },
+            {
+              "name": "Yashu Gautamkumar Patel",
+              "owner": false
+            },
+            {
+              "name": "Vihar Ramesh Jain",
+              "owner": false
+            },
+            {
+              "name": "Divesh Basina",
+              "owner": false
+            },
+            {
+              "name": "Rishik Ashili",
+              "owner": false
+            },
+            {
+              "name": "Manish Kumar Manjhi",
+              "owner": false
+            },
+            {
+              "name": "Sourav Kumar",
+              "owner": false
+            },
+            {
+              "name": "Prinon Benny",
+              "owner": false
+            },
+            {
+              "name": "Himanshu Ghunawat",
+              "owner": false
+            },
+            {
+              "name": "B Sri Sairam Gautam",
+              "owner": false
+            },
+            {
+              "name": "Anett Varghese",
+              "owner": false
+            },
+            {
+              "name": "Abhishek Yadav",
+              "owner": false
+            }
+          ],
+          "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, NTIRE, 1324–1341",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1109/CVPRW67362.2025.00124"
+            },
+            {
+              "label": "PDF",
+              "url": "https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Sun_NTIRE_2025_Challenge_on_Event-Based_Image_Deblurring_Methods_and_Results_CVPRW_2025_paper.pdf"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2504.12401"
+            }
+          ],
+          "bibtex": "@inproceedings{sun_ntire_event_2025,\n  title = {NTIRE 2025 Challenge on Event-Based Image Deblurring: Methods and Results},\n  author = {Lei Sun and Andrea Alfarano and Peiqi Duan and Shaolin Su and Kaiwei Wang and Boxin Shi and Radu Timofte and Danda Pani Paudel and Luc Van Gool and Qinglin Liu and Wei Yu and Xiaoqian Lv and Lu Yang and Shuigen Wang and Shengping Zhang and Xiangyang Ji and Long Bao and Yuqiang Yang and Jinao Song and Ziyi Wang and Shuang Wen and Heng Sun and Kean Liu and Mingchen Zhong and Senyan Xu and Zhijing Sun and Jiaying Zhu and Chengjie Ge and Xingbo Wang and Yidi Liu and Xin Lu and Xueyang Fu and Zheng-Jun Zha and Dawei Fan and Dafeng Zhang and Yong Yang and Siru Zhang and Qinghua Yang and Hao Kang and Huiyuan Fu and Heng Zhang and Hongyuan Yu and Zhijuan Huang and Shuoyan Wei and Feng Li and Runmin Cong and Weiqi Luo and Mingyun Lin and Chenxu Jiang and Hongyi Liu and Lei Yu and Weilun Li and Jiajun Zhai and Tingting Lin and Shuang Ma and Sai Zhou and Zhanwen Liu and Yang Wang and Eiffel Chong and Nuwan Bandara and Thivya Kandappu and Archan Misra and Yihang Chen and Zhan Li and Weijun Yuan and Wenzhuo Wang and Boyang Yao and Zhanglu Chen and Yijing Sun and Tianjiao Wan and Zijian Gao and Qisheng Xu and Kele Xu and Yukun Zhang and Yu He and Xiaoyan Xie and Tao Fu and Yashu Gautamkumar Patel and Vihar Ramesh Jain and Divesh Basina and Rishik Ashili and Manish Kumar Manjhi and Sourav Kumar and Prinon Benny and Himanshu Ghunawat and B Sri Sairam Gautam and Anett Varghese and Abhishek Yadav},\n  year = {2025},\n  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, NTIRE},\n  pages = {1324–1341},\n  doi = {10.1109/CVPRW67362.2025.00124},\n  pdf = {https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/papers/Sun_NTIRE_2025_Challenge_on_Event-Based_Image_Deblurring_Methods_and_Results_CVPRW_2025_paper.pdf},\n  eprint = {2504.12401},\n  archiveprefix = {arXiv},\n}"
+        },
+        {
+          "key": "wang_aerobatic_2025",
+          "type": "article",
+          "title": "Unlocking aerobatic potential of quadcopters: Autonomous freestyle flight generation and execution",
+          "year": 2025,
+          "authors": [
+            {
+              "name": "Mingyang Wang",
+              "owner": false
+            },
+            {
+              "name": "Qianhao Wang",
+              "owner": false
+            },
+            {
+              "name": "Ze Wang",
+              "owner": false
+            },
+            {
+              "name": "Yuman Gao",
+              "owner": false
+            },
+            {
+              "name": "Jingping Wang",
+              "owner": false
+            },
+            {
+              "name": "Can Cui",
+              "owner": false
+            },
+            {
+              "name": "Yuan Li",
+              "owner": false
+            },
+            {
+              "name": "Ziming Ding",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            },
+            {
+              "name": "Chao Xu",
+              "owner": false
+            },
+            {
+              "name": "Fei Gao",
+              "owner": false
+            }
+          ],
+          "venue": "Science Robotics, 10(101), eadp9905",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1126/scirobotics.adp9905"
+            },
+            {
+              "label": "Website",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40238922/"
+            }
+          ],
+          "bibtex": "@article{wang_aerobatic_2025,\n  title = {Unlocking aerobatic potential of quadcopters: Autonomous freestyle flight generation and execution},\n  author = {Mingyang Wang and Qianhao Wang and Ze Wang and Yuman Gao and Jingping Wang and Can Cui and Yuan Li and Ziming Ding and Kaiwei Wang and Chao Xu and Fei Gao},\n  year = {2025},\n  journal = {Science Robotics},\n  volume = {10},\n  number = {101},\n  pages = {eadp9905},\n  doi = {10.1126/scirobotics.adp9905},\n  url = {https://pubmed.ncbi.nlm.nih.gov/40238922/},\n}"
+        },
+        {
+          "key": "pub2025_001",
+          "type": "inproceedings",
+          "title": "One-Step Event-Driven High-Speed Autofocus",
+          "year": 2025,
+          "authors": [
+            {
+              "name": "Yuhan Bao",
+              "owner": false
+            },
+            {
+              "name": "Shaohua Gao",
+              "owner": false
+            },
+            {
+              "name": "Wenyong Li",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            }
+          ],
+          "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 6222–6230",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1109/CVPR52734.2025.00583"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2503.01214"
+            },
+            {
+              "label": "CVF",
+              "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Bao_One-Step_Event-Driven_High-Speed_Autofocus_CVPR_2025_paper.pdf"
+            }
+          ],
+          "bibtex": "@inproceedings{pub2025_001,\n  title = {One-Step Event-Driven High-Speed Autofocus},\n  author = {Yuhan Bao and Shaohua Gao and Wenyong Li and Kaiwei Wang},\n  year = {2025},\n  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n  pages = {6222–6230},\n  doi = {10.1109/CVPR52734.2025.00583},\n  eprint = {2503.01214},\n  archiveprefix = {arXiv},\n  links = {CVF::https://openaccess.thecvf.com/content/CVPR2025/papers/Bao_One-Step_Event-Driven_High-Speed_Autofocus_CVPR_2025_paper.pdf},\n}"
+        },
+        {
+          "key": "pub2025_002",
+          "type": "article",
+          "title": "Exploring Quasi-Global Solutions to Compound Lens Based Computational Imaging Systems",
+          "year": 2025,
+          "authors": [
+            {
+              "name": "Yao Gao",
+              "owner": false
+            },
+            {
+              "name": "Qi Jiang",
+              "owner": false
+            },
+            {
+              "name": "Shaohua Gao",
+              "owner": false
+            },
+            {
+              "name": "Lei Sun",
+              "owner": false
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            }
+          ],
+          "venue": "IEEE Transactions on Computational Imaging, 11, 333–348",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1109/TCI.2025.3545357"
+            },
+            {
+              "label": "IEEEXplore",
+              "url": "https://ieeexplore.ieee.org/abstract/document/10902466/"
+            },
+            {
+              "label": "ResearchGate",
+              "url": "https://www.researchgate.net/profile/Kailun-Yang/publication/389338725_Exploring_Quasi-Global_Solutions_to_Compound_Lens_Based_Computational_Imaging_Systems/links/67c2e3f4207c0c20fa9c0399/Exploring-Quasi-Global-Solutions-to-Compound-Lens-Based-Computational-Imaging-Systems.pdf"
+            }
+          ],
+          "bibtex": "@article{pub2025_002,\n  title = {Exploring Quasi-Global Solutions to Compound Lens Based Computational Imaging Systems},\n  author = {Yao Gao and Qi Jiang and Shaohua Gao and Lei Sun and Kailun Yang and Kaiwei Wang},\n  year = {2025},\n  journal = {IEEE Transactions on Computational Imaging},\n  volume = {11},\n  pages = {333–348},\n  doi = {10.1109/TCI.2025.3545357},\n  links = {IEEEXplore::https://ieeexplore.ieee.org/abstract/document/10902466/ || ResearchGate::https://www.researchgate.net/profile/Kailun-Yang/publication/389338725_Exploring_Quasi-Global_Solutions_to_Compound_Lens_Based_Computational_Imaging_Systems/links/67c2e3f4207c0c20fa9c0399/Exploring-Quasi-Global-Solutions-to-Compound-Lens-Based-Computational-Imaging-Systems.pdf},\n}"
+        },
+        {
+          "key": "pub2025_003",
+          "type": "inproceedings",
+          "title": "EI-Nexus: Towards Unmediated and Flexible Inter-Modality Local Feature Extraction and Matching for Event-Image Data",
+          "year": 2025,
+          "authors": [
+            {
+              "name": "Zhonghua Yi",
+              "owner": false
+            },
+            {
+              "name": "Hao Shi",
+              "owner": false
+            },
+            {
+              "name": "Qi Jiang",
+              "owner": false
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Ze Wang",
+              "owner": false
+            },
+            {
+              "name": "Diyang Gu",
+              "owner": false
+            },
+            {
+              "name": "Yufan Zhang",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            }
+          ],
+          "venue": "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 1979–1988",
+          "award": "Oral",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1109/WACV61041.2025.00199"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2410.21743"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/ZhonghuaYi/EI-Nexus_official"
+            },
+            {
+              "label": "IEEEXplore",
+              "url": "https://ieeexplore.ieee.org/abstract/document/10944000/"
+            }
+          ],
+          "bibtex": "@inproceedings{pub2025_003,\n  title = {EI-Nexus: Towards Unmediated and Flexible Inter-Modality Local Feature Extraction and Matching for Event-Image Data},\n  author = {Zhonghua Yi and Hao Shi and Qi Jiang and Kailun Yang and Ze Wang and Diyang Gu and Yufan Zhang and Kaiwei Wang},\n  year = {2025},\n  booktitle = {IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},\n  pages = {1979–1988},\n  doi = {10.1109/WACV61041.2025.00199},\n  eprint = {2410.21743},\n  archiveprefix = {arXiv},\n  code = {https://github.com/ZhonghuaYi/EI-Nexus_official},\n  award = {Oral},\n  links = {IEEEXplore::https://ieeexplore.ieee.org/abstract/document/10944000/},\n}"
+        },
+        {
+          "key": "pub2025_004",
+          "type": "article",
+          "title": "Towards Single-Lens Controllable Depth-of-Field Imaging via Depth-Aware Point Spread Functions",
+          "year": 2025,
+          "authors": [
+            {
+              "name": "Xiaolong Qian",
+              "owner": false
+            },
+            {
+              "name": "Qi Jiang",
+              "owner": false
+            },
+            {
+              "name": "Yao Gao",
+              "owner": false
+            },
+            {
+              "name": "Shaohua Gao",
+              "owner": false
+            },
+            {
+              "name": "Zhonghua Yi",
+              "owner": false
+            },
+            {
+              "name": "Lei Sun",
+              "owner": false
+            },
+            {
+              "name": "Kai Wei",
+              "owner": false
+            },
+            {
+              "name": "Haifeng Li",
+              "owner": false
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            },
+            {
+              "name": "Jian Bai",
+              "owner": false
+            }
+          ],
+          "venue": "IEEE Transactions on Computational Imaging, 11, 305–320",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1109/TCI.2025.3544019"
+            },
+            {
+              "label": "IEEEXplore",
+              "url": "https://ieeexplore.ieee.org/abstract/document/10908056/"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/XiaolongQian/DCDI"
+            }
+          ],
+          "bibtex": "@article{pub2025_004,\n  title = {Towards Single-Lens Controllable Depth-of-Field Imaging via Depth-Aware Point Spread Functions},\n  author = {Xiaolong Qian and Qi Jiang and Yao Gao and Shaohua Gao and Zhonghua Yi and Lei Sun and Kai Wei and Haifeng Li and Kailun Yang and Kaiwei Wang and Jian Bai},\n  year = {2025},\n  doi = {10.1109/TCI.2025.3544019},\n  journal = {IEEE Transactions on Computational Imaging},\n  volume = {11},\n  pages = {305–320},\n  links = {DOI::https://doi.org/10.1109/TCI.2025.3544019 || IEEEXplore::https://ieeexplore.ieee.org/abstract/document/10908056/ || GitHub::https://github.com/XiaolongQian/DCDI},\n}"
+        },
+        {
+          "key": "pub2025_005",
+          "type": "article",
+          "title": "E-3DGS: 3D Gaussian splatting with exposure and motion events",
+          "year": 2025,
+          "authors": [
+            {
+              "name": "Xiaoting Yin",
+              "owner": false
+            },
+            {
+              "name": "Hao Shi",
+              "owner": false
+            },
+            {
+              "name": "Yuhan Bao",
+              "owner": false
+            },
+            {
+              "name": "Zhenshan Bing",
+              "owner": false
+            },
+            {
+              "name": "Yiyi Liao",
+              "owner": false
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            }
+          ],
+          "venue": "Applied Optics, 64(14), 3897–3908",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1364/AO.557565"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2410.16995"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/MasterHow/E-3DGS"
+            },
+            {
+              "label": "Optica",
+              "url": "https://opg.optica.org/viewmedia.cfm?uri=ao-64-14-3897&seq=0"
+            }
+          ],
+          "bibtex": "@article{pub2025_005,\n  title = {E-3DGS: 3D Gaussian splatting with exposure and motion events},\n  author = {Xiaoting Yin and Hao Shi and Yuhan Bao and Zhenshan Bing and Yiyi Liao and Kailun Yang and Kaiwei Wang},\n  year = {2025},\n  journal = {Applied Optics},\n  volume = {64},\n  number = {14},\n  pages = {3897–3908},\n  doi = {10.1364/AO.557565},\n  eprint = {2410.16995},\n  archiveprefix = {arXiv},\n  code = {https://github.com/MasterHow/E-3DGS},\n  links = {Optica::https://opg.optica.org/viewmedia.cfm?uri=ao-64-14-3897&seq=0},\n}"
+        },
+        {
+          "key": "pub2025_006",
+          "type": "article",
+          "title": "Towards Anytime Optical Flow Estimation with Event Cameras",
+          "year": 2025,
+          "authors": [
+            {
+              "name": "Yaozu Ye",
+              "owner": false
+            },
+            {
+              "name": "Hao Shi",
+              "owner": false
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Ze Wang",
+              "owner": false
+            },
+            {
+              "name": "Xiaoting Yin",
+              "owner": false
+            },
+            {
+              "name": "Lei Sun",
+              "owner": false
+            },
+            {
+              "name": "Yaonan Wang",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            }
+          ],
+          "venue": "Sensors, 25(10), 3158",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.3390/s25103158"
+            },
+            {
+              "label": "MDPI",
+              "url": "https://www.mdpi.com/1424-8220/25/10/3158"
+            }
+          ],
+          "bibtex": "@article{pub2025_006,\n  title = {Towards Anytime Optical Flow Estimation with Event Cameras},\n  author = {Yaozu Ye and Hao Shi and Kailun Yang and Ze Wang and Xiaoting Yin and Lei Sun and Yaonan Wang and Kaiwei Wang},\n  year = {2025},\n  journal = {Sensors},\n  volume = {25},\n  number = {10},\n  pages = {3158},\n  doi = {10.3390/s25103158},\n  links = {MDPI::https://www.mdpi.com/1424-8220/25/10/3158},\n}"
+        },
+        {
+          "key": "pub2025_007",
+          "type": "article",
+          "title": "Offboard Occupancy Refinement with Hybrid Propagation for Autonomous Driving",
+          "year": 2025,
+          "authors": [
+            {
+              "name": "Hao Shi",
+              "owner": false
+            },
+            {
+              "name": "Song Wang",
+              "owner": false
+            },
+            {
+              "name": "Jiaming Zhang",
+              "owner": false
+            },
+            {
+              "name": "Xiaoting Yin",
+              "owner": false
+            },
+            {
+              "name": "Guangming Wang",
+              "owner": false
+            },
+            {
+              "name": "Jianke Zhu",
+              "owner": false
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            }
+          ],
+          "venue": "IEEE Transactions on Intelligent Transportation Systems, 26(10), 16001–16016",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1109/TITS.2025.3572200"
+            },
+            {
+              "label": "IEEEXplore",
+              "url": "https://ieeexplore.ieee.org/abstract/document/11021533/"
+            },
+            {
+              "label": "ArXiv",
+              "url": "https://arxiv.org/pdf/2403.08504"
+            }
+          ],
+          "bibtex": "@article{pub2025_007,\n  title = {Offboard Occupancy Refinement with Hybrid Propagation for Autonomous Driving},\n  author = {Hao Shi and Song Wang and Jiaming Zhang and Xiaoting Yin and Guangming Wang and Jianke Zhu and Kailun Yang and Kaiwei Wang},\n  year = {2025},\n  journal = {IEEE Transactions on Intelligent Transportation Systems},\n  volume = {26},\n  number = {10},\n  pages = {16001–16016},\n  doi = {10.1109/TITS.2025.3572200},\n  links = {IEEEXplore::https://ieeexplore.ieee.org/abstract/document/11021533/ || ArXiv::https://arxiv.org/pdf/2403.08504},\n}"
+        },
+        {
+          "key": "pub2024_001",
+          "type": "article",
+          "title": "Representing domain-mixing optical degradation for real-world Computational Aberration Correction via vector quantization",
+          "year": 2025,
+          "authors": [
+            {
+              "name": "Qi Jiang",
+              "owner": false
+            },
+            {
+              "name": "Zhonghua Yi",
+              "owner": false
+            },
+            {
+              "name": "Shaohua Gao",
+              "owner": false
+            },
+            {
+              "name": "Yao Gao",
+              "owner": false
+            },
+            {
+              "name": "Xiaolong Qian",
+              "owner": false
+            },
+            {
+              "name": "Hao Shi",
+              "owner": false
+            },
+            {
+              "name": "Lei Sun",
+              "owner": false
+            },
+            {
+              "name": "JinXing Niu",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            },
+            {
+              "name": "Kailun Yang",
+              "owner": false
+            },
+            {
+              "name": "Jian Bai",
+              "owner": false
+            }
+          ],
+          "venue": "Optics & Laser Technology, 183, 112080",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1016/j.optlastec.2024.112080"
+            },
+            {
+              "label": "ScienceDirect",
+              "url": "https://www.sciencedirect.com/science/article/pii/S003039922401538X"
+            }
+          ],
+          "bibtex": "@article{pub2024_001,\n  title = {Representing domain-mixing optical degradation for real-world Computational Aberration Correction via vector quantization},\n  author = {Qi Jiang and Zhonghua Yi and Shaohua Gao and Yao Gao and Xiaolong Qian and Hao Shi and Lei Sun and JinXing Niu and Kaiwei Wang and Kailun Yang and Jian Bai},\n  year = {2025},\n  doi = {10.1016/j.optlastec.2024.112080},\n  journal = {Optics \\& Laser Technology},\n  volume = {183},\n  pages = {112080},\n  links = {ScienceDirect::https://www.sciencedirect.com/science/article/pii/S003039922401538X},\n}"
+        },
+        {
+          "key": "xie_minimalist_2025",
+          "type": "article",
+          "title": "Minimalist solid catadioptric telephoto and design method",
+          "year": 2025,
+          "authors": [
+            {
+              "name": "Shuhang Xie",
+              "owner": false
+            },
+            {
+              "name": "Shaohua Gao",
+              "owner": false
+            },
+            {
+              "name": "Yao Gao",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            }
+          ],
+          "venue": "Applied Optics, 64(33), 9896–9904",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1364/AO.575213"
+            },
+            {
+              "label": "Website",
+              "url": "https://opg.optica.org/ao/abstract.cfm?uri=ao-64-33-9896"
+            }
+          ],
+          "bibtex": "@article{xie_minimalist_2025,\n  title = {Minimalist solid catadioptric telephoto and design method},\n  author = {Xie, Shuhang and Gao, Shaohua and Gao, Yao and Wang, Kaiwei},\n  year = {2025},\n  journal = {Applied Optics},\n  volume = {64},\n  number = {33},\n  pages = {9896–9904},\n  doi = {10.1364/AO.575213},\n  url = {https://opg.optica.org/ao/abstract.cfm?uri=ao-64-33-9896},\n}"
         },
         {
           "key": "gao_neuro-inspired_2025",
@@ -1393,7 +2948,7 @@
               "owner": true
             }
           ],
-          "venue": "arXiv. arXiv:2510.09979",
+          "venue": "预印本 · arXiv:2510.09979",
           "award": "",
           "links": [
             {
@@ -1401,8 +2956,8 @@
               "url": "https://doi.org/10.48550/arXiv.2510.09979"
             },
             {
-              "label": "Website",
-              "url": "http://arxiv.org/abs/2510.09979"
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2510.09979"
             }
           ],
           "bibtex": "@misc{gao_neuro-inspired_2025,\n  title = {Neuro-inspired automated lens design},\n  author = {Gao, Yao and Sun, Lei and Gao, Shaohua and Jiang, Qi and Yang, Kailun and Hu, Weijian and Qian, Xiaolong and Li, Wenyong and Gool, Luc Van and Wang, Kaiwei},\n  year = {2025},\n  publisher = {arXiv},\n  number = {arXiv:2510.09979},\n  doi = {10.48550/arXiv.2510.09979},\n  url = {http://arxiv.org/abs/2510.09979},\n}"
@@ -1442,7 +2997,7 @@
               "owner": true
             }
           ],
-          "venue": "arXiv. arXiv:2509.18566",
+          "venue": "预印本 · arXiv:2509.18566",
           "award": "",
           "links": [
             {
@@ -1450,8 +3005,8 @@
               "url": "https://doi.org/10.48550/arXiv.2509.18566"
             },
             {
-              "label": "Website",
-              "url": "http://arxiv.org/abs/2509.18566"
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2509.18566"
             }
           ],
           "bibtex": "@misc{yin_event-guided_2025,\n  title = {Event-guided 3D Gaussian Splatting for Dynamic Human and Scene Reconstruction},\n  author = {Yin, Xiaoting and Shi, Hao and Yang, Kailun and Zhai, Jiajun and Guo, Shangwei and Wang, Lin and Wang, Kaiwei},\n  year = {2025},\n  publisher = {arXiv},\n  number = {arXiv:2509.18566},\n  doi = {10.48550/arXiv.2509.18566},\n  url = {http://arxiv.org/abs/2509.18566},\n}"
@@ -1461,67 +3016,6 @@
     {
       "year": 2024,
       "items": [
-        {
-          "key": "pub2024_001",
-          "type": "misc",
-          "title": "Representing domain-mixing optical degradation for real-world Computational Aberration Correction via vector quantization.",
-          "year": 2024,
-          "authors": [
-            {
-              "name": "Jiang Q",
-              "owner": false
-            },
-            {
-              "name": "Yi Z",
-              "owner": false
-            },
-            {
-              "name": "Gao S",
-              "owner": false
-            },
-            {
-              "name": "Gao Y",
-              "owner": false
-            },
-            {
-              "name": "Qian X",
-              "owner": false
-            },
-            {
-              "name": "Shi H",
-              "owner": false
-            },
-            {
-              "name": "Sun L",
-              "owner": false
-            },
-            {
-              "name": "Niu J",
-              "owner": false
-            },
-            {
-              "name": "Wang K",
-              "owner": true
-            },
-            {
-              "name": "Yang K",
-              "owner": false
-            },
-            {
-              "name": "Bai J",
-              "owner": false
-            }
-          ],
-          "venue": "Optics & Laser Technology. 2025 May 1;183:112080.",
-          "award": "",
-          "links": [
-            {
-              "label": "ScienceDirect",
-              "url": "https://www.sciencedirect.com/science/article/pii/S003039922401538X"
-            }
-          ],
-          "bibtex": "@misc{pub2024_001,\n  title = {Representing domain-mixing optical degradation for real-world Computational Aberration Correction via vector quantization.},\n  author = {Jiang Q and Yi Z and Gao S and Gao Y and Qian X and Shi H and Sun L and Niu J and Wang K and Yang K and Bai J},\n  year = {2024},\n  venue = {Optics & Laser Technology. 2025 May 1;183:112080.},\n  links = {ScienceDirect::https://www.sciencedirect.com/science/article/pii/S003039922401538X},\n}"
-        },
         {
           "key": "pub2024_002",
           "type": "misc",
@@ -1569,60 +3063,64 @@
         },
         {
           "key": "pub2024_003",
-          "type": "misc",
-          "title": "A Unified Framework for Event-based Frame Interpolation with Ad-hoc Deblurring in the Wild.",
+          "type": "article",
+          "title": "A Unified Framework for Event-based Frame Interpolation with Ad-hoc Deblurring in the Wild",
           "year": 2024,
           "authors": [
             {
-              "name": "Sun L",
+              "name": "Lei Sun",
               "owner": false
             },
             {
-              "name": "Gehrig D",
+              "name": "Daniel Gehrig",
               "owner": false
             },
             {
-              "name": "Sakaridis C",
+              "name": "Christos Sakaridis",
               "owner": false
             },
             {
-              "name": "Gehrig M",
+              "name": "Mathias Gehrig",
               "owner": false
             },
             {
-              "name": "Liang J",
+              "name": "Jingyun Liang",
               "owner": false
             },
             {
-              "name": "Sun P",
+              "name": "Peng Sun",
               "owner": false
             },
             {
-              "name": "Xu Z",
+              "name": "Zhijie Xu",
               "owner": false
             },
             {
-              "name": "Wang K",
+              "name": "Kaiwei Wang",
               "owner": true
             },
             {
-              "name": "Van Gool L",
+              "name": "Luc Van Gool",
               "owner": false
             },
             {
-              "name": "Scaramuzza D",
+              "name": "Davide Scaramuzza",
               "owner": false
             }
           ],
-          "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence. 2024 Dec 11.",
+          "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 47(4), 2265–2279 (2025) · 2024-12-11 在线发表",
           "award": "",
           "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1109/TPAMI.2024.3510690"
+            },
             {
               "label": "IEEEXplore",
               "url": "https://ieeexplore.ieee.org/abstract/document/10794600"
             }
           ],
-          "bibtex": "@misc{pub2024_003,\n  title = {A Unified Framework for Event-based Frame Interpolation with Ad-hoc Deblurring in the Wild.},\n  author = {Sun L and Gehrig D and Sakaridis C and Gehrig M and Liang J and Sun P and Xu Z and Wang K and Van Gool L and Scaramuzza D},\n  year = {2024},\n  venue = {IEEE Transactions on Pattern Analysis and Machine Intelligence. 2024 Dec 11.},\n  links = {IEEEXplore::https://ieeexplore.ieee.org/abstract/document/10794600},\n}"
+          "bibtex": "@article{pub2024_003,\n  title = {A Unified Framework for Event-based Frame Interpolation with Ad-hoc Deblurring in the Wild},\n  author = {Lei Sun and Daniel Gehrig and Christos Sakaridis and Mathias Gehrig and Jingyun Liang and Peng Sun and Zhijie Xu and Kaiwei Wang and Luc Van Gool and Davide Scaramuzza},\n  year = {2025},\n  online = {2024-12-11},\n  journal = {IEEE Transactions on Pattern Analysis and Machine Intelligence},\n  volume = {47},\n  number = {4},\n  pages = {2265–2279},\n  doi = {10.1109/TPAMI.2024.3510690},\n  links = {IEEEXplore::https://ieeexplore.ieee.org/abstract/document/10794600},\n}"
         },
         {
           "key": "pub2024_004",
@@ -1659,82 +3157,91 @@
         },
         {
           "key": "pub2024_005",
-          "type": "misc",
-          "title": "RBD-EVIO: optimized event-based visual-inertial odometry for a large field of view with a rotated binary DART descriptor.",
+          "type": "article",
+          "title": "RBD-EVIO: optimized event-based visual-inertial odometry for a large field of view with a rotated binary DART descriptor",
           "year": 2024,
           "authors": [
             {
-              "name": "Zhang Y",
+              "name": "Yufan Zhang",
               "owner": false
             },
             {
-              "name": "Wang Z",
+              "name": "Ze Wang",
               "owner": false
             },
             {
-              "name": "Shi H",
+              "name": "Hao Shi",
               "owner": false
             },
             {
-              "name": "Yi Z",
+              "name": "Zhonghua Yi",
               "owner": false
             },
             {
-              "name": "Huang H",
+              "name": "Haoyu Huang",
               "owner": false
             },
             {
-              "name": "Ye Y",
+              "name": "Yaozu Ye",
               "owner": false
             },
             {
-              "name": "Wang K",
+              "name": "Kaiwei Wang",
               "owner": true
             }
           ],
-          "venue": "Applied Optics. 2024 Nov 22;63(34):8869-77.",
+          "venue": "Applied Optics, 63(34), 8869–8877",
           "award": "",
-          "links": [],
-          "bibtex": "@misc{pub2024_005,\n  title = {RBD-EVIO: optimized event-based visual-inertial odometry for a large field of view with a rotated binary DART descriptor.},\n  author = {Zhang Y and Wang Z and Shi H and Yi Z and Huang H and Ye Y and Wang K},\n  year = {2024},\n  venue = {Applied Optics. 2024 Nov 22;63(34):8869-77.},\n}"
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1364/AO.539209"
+            }
+          ],
+          "bibtex": "@article{pub2024_005,\n  title = {RBD-EVIO: optimized event-based visual-inertial odometry for a large field of view with a rotated binary DART descriptor},\n  author = {Yufan Zhang and Ze Wang and Hao Shi and Zhonghua Yi and Haoyu Huang and Yaozu Ye and Kaiwei Wang},\n  year = {2024},\n  journal = {Applied Optics},\n  volume = {63},\n  number = {34},\n  pages = {8869–8877},\n  doi = {10.1364/AO.539209},\n}"
         },
         {
           "key": "pub2024_006",
-          "type": "misc",
-          "title": "LF-PGVIO: A Visual-Inertial-Odometry Framework for Large Field-of-View Cameras using Points and Geodesic Segments.",
+          "type": "article",
+          "title": "LF-PGVIO: A Visual-Inertial-Odometry Framework for Large Field-of-View Cameras using Points and Geodesic Segments",
           "year": 2024,
           "authors": [
             {
-              "name": "Wang Z",
+              "name": "Ze Wang",
               "owner": false
             },
             {
-              "name": "Yang K",
+              "name": "Kailun Yang",
               "owner": false
             },
             {
-              "name": "Shi H",
+              "name": "Hao Shi",
               "owner": false
             },
             {
-              "name": "Zhang Y",
+              "name": "Yufan Zhang",
               "owner": false
             },
             {
-              "name": "Xu Z",
+              "name": "Zhijie Xu",
               "owner": false
             },
             {
-              "name": "Gao F",
+              "name": "Fei Gao",
               "owner": false
             },
             {
-              "name": "Wang K",
+              "name": "Kaiwei Wang",
               "owner": true
             }
           ],
-          "venue": "IEEE Transactions on Intelligent Vehicles. 2024 Mar 18.",
+          "venue": "IEEE Transactions on Intelligent Vehicles, 10(4), 2454–2467 (2025) · 2024-03-18 在线发表",
           "award": "",
           "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1109/TIV.2024.3376829"
+            },
             {
               "label": "IEEEXplore",
               "url": "https://ieeexplore.ieee.org/abstract/document/10472100"
@@ -1744,7 +3251,88 @@
               "url": "https://arxiv.org/pdf/2306.06663"
             }
           ],
-          "bibtex": "@misc{pub2024_006,\n  title = {LF-PGVIO: A Visual-Inertial-Odometry Framework for Large Field-of-View Cameras using Points and Geodesic Segments.},\n  author = {Wang Z and Yang K and Shi H and Zhang Y and Xu Z and Gao F and Wang K},\n  year = {2024},\n  venue = {IEEE Transactions on Intelligent Vehicles. 2024 Mar 18.},\n  links = {IEEEXplore::https://ieeexplore.ieee.org/abstract/document/10472100 || ArXiv::https://arxiv.org/pdf/2306.06663},\n}"
+          "bibtex": "@article{pub2024_006,\n  title = {LF-PGVIO: A Visual-Inertial-Odometry Framework for Large Field-of-View Cameras using Points and Geodesic Segments},\n  author = {Ze Wang and Kailun Yang and Hao Shi and Yufan Zhang and Zhijie Xu and Fei Gao and Kaiwei Wang},\n  year = {2025},\n  online = {2024-03-18},\n  journal = {IEEE Transactions on Intelligent Vehicles},\n  volume = {10},\n  number = {4},\n  pages = {2454–2467},\n  doi = {10.1109/TIV.2024.3376829},\n  links = {IEEEXplore::https://ieeexplore.ieee.org/abstract/document/10472100 || ArXiv::https://arxiv.org/pdf/2306.06663},\n}"
+        },
+        {
+          "key": "he_microsaccade_2024",
+          "type": "article",
+          "title": "Microsaccade-inspired event camera for robotics",
+          "year": 2024,
+          "authors": [
+            {
+              "name": "Botao He",
+              "owner": false
+            },
+            {
+              "name": "Ze Wang",
+              "owner": false
+            },
+            {
+              "name": "Yuan Zhou",
+              "owner": false
+            },
+            {
+              "name": "Jingxi Chen",
+              "owner": false
+            },
+            {
+              "name": "Chahat Deep Singh",
+              "owner": false
+            },
+            {
+              "name": "Haojia Li",
+              "owner": false
+            },
+            {
+              "name": "Yuman Gao",
+              "owner": false
+            },
+            {
+              "name": "Shaojie Shen",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            },
+            {
+              "name": "Yanjun Cao",
+              "owner": false
+            },
+            {
+              "name": "Chao Xu",
+              "owner": false
+            },
+            {
+              "name": "Yiannis Aloimonos",
+              "owner": false
+            },
+            {
+              "name": "Fei Gao",
+              "owner": false
+            },
+            {
+              "name": "Cornelia Fermüller",
+              "owner": false
+            }
+          ],
+          "venue": "Science Robotics, 9(90), eadj8124",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1126/scirobotics.adj8124"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2405.17769"
+            },
+            {
+              "label": "Website",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/38809998/"
+            }
+          ],
+          "bibtex": "@article{he_microsaccade_2024,\n  title = {Microsaccade-inspired event camera for robotics},\n  author = {Botao He and Ze Wang and Yuan Zhou and Jingxi Chen and Chahat Deep Singh and Haojia Li and Yuman Gao and Shaojie Shen and Kaiwei Wang and Yanjun Cao and Chao Xu and Yiannis Aloimonos and Fei Gao and Cornelia Fermüller},\n  year = {2024},\n  journal = {Science Robotics},\n  volume = {9},\n  number = {90},\n  pages = {eadj8124},\n  doi = {10.1126/scirobotics.adj8124},\n  url = {https://pubmed.ncbi.nlm.nih.gov/38809998/},\n  eprint = {2405.17769},\n  archiveprefix = {arXiv},\n}"
         },
         {
           "key": "pub2024_007",
@@ -1846,38 +3434,46 @@
         },
         {
           "key": "pub2024_009",
-          "type": "misc",
-          "title": "Beyond the Field-of-View: Enhancing Scene Visibility and Perception with Clip-Recurrent Transformer.",
+          "type": "article",
+          "title": "Beyond the Field-of-View: Enhancing Scene Visibility and Perception with Clip-Recurrent Transformer",
           "year": 2024,
           "authors": [
             {
-              "name": "Shi H",
+              "name": "Hao Shi",
               "owner": false
             },
             {
-              "name": "Jiang Q",
+              "name": "Qi Jiang",
               "owner": false
             },
             {
-              "name": "Yang K",
+              "name": "Kailun Yang",
               "owner": false
             },
             {
-              "name": "Yin X",
+              "name": "Xiaoting Yin",
               "owner": false
             },
             {
-              "name": "Ni H",
+              "name": "Ze Wang",
               "owner": false
             },
             {
-              "name": "Wang K",
+              "name": "Kaiwei Wang",
               "owner": true
             }
           ],
-          "venue": "IEEE Transactions on Intelligent Vehicles. 2024 Jun 24.",
+          "venue": "IEEE Transactions on Intelligent Vehicles, 10(2), 775–793 (2025) · 2024-06-24 在线发表",
           "award": "",
           "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1109/TIV.2024.3418497"
+            },
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2211.11293"
+            },
             {
               "label": "IEEEXplore",
               "url": "https://ieeexplore.ieee.org/abstract/document/10570336"
@@ -1887,7 +3483,7 @@
               "url": "https://www.researchgate.net/profile/Kailun-Yang/publication/381683668_Beyond_the_Field-of-View_Enhancing_Scene_Visibility_and_Perception_with_Clip-Recurrent_Transformer/links/667b6c0b1846ca33b851c0f3/Beyond-the-Field-of-View-Enhancing-Scene-Visibility-and-Perception-with-Clip-Recurrent-Transformer.pdf"
             }
           ],
-          "bibtex": "@misc{pub2024_009,\n  title = {Beyond the Field-of-View: Enhancing Scene Visibility and Perception with Clip-Recurrent Transformer.},\n  author = {Shi H and Jiang Q and Yang K and Yin X and Ni H and Wang K},\n  year = {2024},\n  venue = {IEEE Transactions on Intelligent Vehicles. 2024 Jun 24.},\n  links = {IEEEXplore::https://ieeexplore.ieee.org/abstract/document/10570336 || ResearchGate::https://www.researchgate.net/profile/Kailun-Yang/publication/381683668_Beyond_the_Field-of-View_Enhancing_Scene_Visibility_and_Perception_with_Clip-Recurrent_Transformer/links/667b6c0b1846ca33b851c0f3/Beyond-the-Field-of-View-Enhancing-Scene-Visibility-and-Perception-with-Clip-Recurrent-Transformer.pdf},\n}"
+          "bibtex": "@article{pub2024_009,\n  title = {Beyond the Field-of-View: Enhancing Scene Visibility and Perception with Clip-Recurrent Transformer},\n  author = {Hao Shi and Qi Jiang and Kailun Yang and Xiaoting Yin and Ze Wang and Kaiwei Wang},\n  year = {2025},\n  online = {2024-06-24},\n  eprint = {2211.11293},\n  archiveprefix = {arXiv},\n  journal = {IEEE Transactions on Intelligent Vehicles},\n  volume = {10},\n  number = {2},\n  pages = {775–793},\n  doi = {10.1109/TIV.2024.3418497},\n  links = {IEEEXplore::https://ieeexplore.ieee.org/abstract/document/10570336 || ResearchGate::https://www.researchgate.net/profile/Kailun-Yang/publication/381683668_Beyond_the_Field-of-View_Enhancing_Scene_Visibility_and_Perception_with_Clip-Recurrent_Transformer/links/667b6c0b1846ca33b851c0f3/Beyond-the-Field-of-View-Enhancing-Scene-Visibility-and-Perception-with-Clip-Recurrent-Transformer.pdf},\n}"
         },
         {
           "key": "pub2024_010",
@@ -3047,35 +4643,40 @@
         },
         {
           "key": "pub2021_005",
-          "type": "misc",
-          "title": "Seeing through events: Real-time moving object sonification for visually impaired people using event-based camera.",
+          "type": "article",
+          "title": "Seeing through events: Real-time moving object sonification for visually impaired people using event-based camera",
           "year": 2021,
           "authors": [
             {
-              "name": "Ji Z",
+              "name": "Zihao Ji",
               "owner": false
             },
             {
-              "name": "Hu W",
+              "name": "Weijian Hu",
               "owner": false
             },
             {
-              "name": "Wang Z",
+              "name": "Ze Wang",
               "owner": false
             },
             {
-              "name": "Yang K",
+              "name": "Kailun Yang",
               "owner": false
             },
             {
-              "name": "Wang K",
+              "name": "Kaiwei Wang",
               "owner": true
             }
           ],
-          "venue": "Sensors, 21(10), p. 3558, 2021.",
+          "venue": "Sensors, 21(10), 3558",
           "award": "",
-          "links": [],
-          "bibtex": "@misc{pub2021_005,\n  title = {Seeing through events: Real-time moving object sonification for visually impaired people using event-based camera.},\n  author = {Ji Z and Hu W and Wang Z and Yang K and Wang K},\n  year = {2021},\n  venue = {Sensors, 21(10), p. 3558, 2021.},\n}"
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.3390/s21103558"
+            }
+          ],
+          "bibtex": "@article{pub2021_005,\n  title = {Seeing through events: Real-time moving object sonification for visually impaired people using event-based camera},\n  author = {Zihao Ji and Weijian Hu and Ze Wang and Kailun Yang and Kaiwei Wang},\n  year = {2021},\n  journal = {Sensors},\n  volume = {21},\n  number = {10},\n  pages = {3558},\n  doi = {10.3390/s21103558},\n}"
         },
         {
           "key": "pub2021_006",
@@ -3172,51 +4773,6 @@
           "bibtex": "@misc{pub2021_007,\n  title = {Feature-based characterization and extraction of ripple errors over the large square aperture.},\n  author = {Fei W and Zhao L and Bai J and Zhou X and Hou J and Yan H and Wang K},\n  year = {2021},\n  venue = {Optics Express, 29(6), pp. 8296-311, 2021.},\n  links = {OSA::https://opg.optica.org/oe/fulltext.cfm?uri=oe-29-6-8296&id=448760},\n}"
         },
         {
-          "key": "pub2021_008",
-          "type": "misc",
-          "title": "Hierarchical visual localization for visually impaired people using multimodal images.",
-          "year": 2021,
-          "authors": [
-            {
-              "name": "Cheng R",
-              "owner": false
-            },
-            {
-              "name": "Hu W",
-              "owner": false
-            },
-            {
-              "name": "Chen H",
-              "owner": false
-            },
-            {
-              "name": "Fang Y",
-              "owner": false
-            },
-            {
-              "name": "Wang K",
-              "owner": true
-            },
-            {
-              "name": "Xu Z",
-              "owner": false
-            },
-            {
-              "name": "Bai J",
-              "owner": false
-            }
-          ],
-          "venue": "Expert Systems with Applications. 165, p. 113743, 2021.",
-          "award": "",
-          "links": [
-            {
-              "label": "PDF",
-              "url": "https://pure.hud.ac.uk/ws/files/21313140/ESWA_D_20_01112R2_1_.pdf"
-            }
-          ],
-          "bibtex": "@misc{pub2021_008,\n  title = {Hierarchical visual localization for visually impaired people using multimodal images.},\n  author = {Cheng R and Hu W and Chen H and Fang Y and Wang K and Xu Z and Bai J},\n  year = {2021},\n  venue = {Expert Systems with Applications. 165, p. 113743, 2021.},\n  links = {PDF::https://pure.hud.ac.uk/ws/files/21313140/ESWA_D_20_01112R2_1_.pdf},\n}"
-        },
-        {
           "key": "pub2021_009",
           "type": "misc",
           "title": "Polarization-driven semantic segmentation via efficient attention-bridged fusion.",
@@ -3250,6 +4806,58 @@
     {
       "year": 2020,
       "items": [
+        {
+          "key": "pub2021_008",
+          "aliases": [
+            "pub2020_005"
+          ],
+          "type": "article",
+          "title": "Hierarchical visual localization for visually impaired people using multimodal images",
+          "year": 2020,
+          "authors": [
+            {
+              "name": "Ruiqi Cheng",
+              "owner": false
+            },
+            {
+              "name": "Weijian Hu",
+              "owner": false
+            },
+            {
+              "name": "Hao Chen",
+              "owner": false
+            },
+            {
+              "name": "Yicheng Fang",
+              "owner": false
+            },
+            {
+              "name": "Kaiwei Wang",
+              "owner": true
+            },
+            {
+              "name": "Zhijie Xu",
+              "owner": false
+            },
+            {
+              "name": "Jian Bai",
+              "owner": false
+            }
+          ],
+          "venue": "Expert Systems with Applications, 165, 113743 (2021) · 2020-07-25 在线发表",
+          "award": "",
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1016/j.eswa.2020.113743"
+            },
+            {
+              "label": "PDF",
+              "url": "https://pure.hud.ac.uk/ws/files/21313140/ESWA_D_20_01112R2_1_.pdf"
+            }
+          ],
+          "bibtex": "@article{pub2021_008,\n  title = {Hierarchical visual localization for visually impaired people using multimodal images},\n  author = {Ruiqi Cheng and Weijian Hu and Hao Chen and Yicheng Fang and Kaiwei Wang and Zhijie Xu and Jian Bai},\n  year = {2021},\n  online = {2020-07-25},\n  ids = {pub2020_005},\n  journal = {Expert Systems with Applications},\n  volume = {165},\n  pages = {113743},\n  doi = {10.1016/j.eswa.2020.113743},\n  links = {PDF::https://pure.hud.ac.uk/ws/files/21313140/ESWA_D_20_01112R2_1_.pdf},\n}"
+        },
         {
           "key": "pub2020_001",
           "type": "misc",
@@ -3407,46 +5015,6 @@
           "bibtex": "@misc{pub2020_004,\n  title = {A Panoramic Localizer Based on Coarse-to-Fine Descriptors for Navigation Assistance.},\n  author = {Y. Fang and K. Yang and R. Cheng and K. Wang},\n  year = {2020},\n  venue = {Sensors, 20(15), p. 4177, 2020.},\n  links = {PDF::https://www.mdpi.com/1424-8220/20/15/4177/pdf},\n}"
         },
         {
-          "key": "pub2020_005",
-          "type": "misc",
-          "title": "Hierarchical Visual Localization for Visually Impaired People Using Multimodal Images.",
-          "year": 2020,
-          "authors": [
-            {
-              "name": "R. Cheng",
-              "owner": false
-            },
-            {
-              "name": "W. Hu",
-              "owner": false
-            },
-            {
-              "name": "H. Chen",
-              "owner": false
-            },
-            {
-              "name": "Y. Fang",
-              "owner": false
-            },
-            {
-              "name": "K. Wang",
-              "owner": true
-            },
-            {
-              "name": "Z. Xu",
-              "owner": false
-            },
-            {
-              "name": "J. Bai",
-              "owner": false
-            }
-          ],
-          "venue": "Expert Systems with Applications, p. 113743, 2020.",
-          "award": "",
-          "links": [],
-          "bibtex": "@misc{pub2020_005,\n  title = {Hierarchical Visual Localization for Visually Impaired People Using Multimodal Images.},\n  author = {R. Cheng and W. Hu and H. Chen and Y. Fang and K. Wang and Z. Xu and J. Bai},\n  year = {2020},\n  venue = {Expert Systems with Applications, p. 113743, 2020.},\n}"
-        },
-        {
           "key": "pub2020_006",
           "type": "misc",
           "title": "Unifying Visual Localization and Scene Recognition for People with Visual Impairment.",
@@ -3481,31 +5049,36 @@
         },
         {
           "key": "pub2020_007",
-          "type": "misc",
-          "title": "In Defense of Multi-Source Omni-Supervised Efficient ConvNet for Robust Semantic Segmentation in Heterogeneous Unseen Domains.",
+          "type": "inproceedings",
+          "title": "In Defense of Multi-Source Omni-Supervised Efficient ConvNet for Robust Semantic Segmentation in Heterogeneous Unseen Domains",
           "year": 2020,
           "authors": [
             {
-              "name": "K. Yang",
+              "name": "Kailun Yang",
               "owner": false
             },
             {
-              "name": "X. Hu",
+              "name": "Xinxin Hu",
               "owner": false
             },
             {
-              "name": "K. Wang",
+              "name": "Kaiwei Wang",
               "owner": true
             },
             {
-              "name": "R. Stiefelhagen",
+              "name": "Rainer Stiefelhagen",
               "owner": false
             }
           ],
-          "venue": "In IEEE Intelligent Vehicles Symposium (IV2020), Virtual, October 2020.",
+          "venue": "IEEE Intelligent Vehicles Symposium (IV), 1386–1393",
           "award": "",
-          "links": [],
-          "bibtex": "@misc{pub2020_007,\n  title = {In Defense of Multi-Source Omni-Supervised Efficient ConvNet for Robust Semantic Segmentation in Heterogeneous Unseen Domains.},\n  author = {K. Yang and X. Hu and K. Wang and R. Stiefelhagen},\n  year = {2020},\n  venue = {In IEEE Intelligent Vehicles Symposium (IV2020), Virtual, October 2020.},\n}"
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1109/IV47402.2020.9304768"
+            }
+          ],
+          "bibtex": "@inproceedings{pub2020_007,\n  title = {In Defense of Multi-Source Omni-Supervised Efficient ConvNet for Robust Semantic Segmentation in Heterogeneous Unseen Domains},\n  author = {Kailun Yang and Xinxin Hu and Kaiwei Wang and Rainer Stiefelhagen},\n  year = {2020},\n  booktitle = {IEEE Intelligent Vehicles Symposium (IV)},\n  pages = {1386–1393},\n  doi = {10.1109/IV47402.2020.9304768},\n}"
         },
         {
           "key": "pub2020_008",
@@ -3954,31 +5527,36 @@
         },
         {
           "key": "pub2019_008",
-          "type": "misc",
-          "title": "OpenMPR: Recognize places using multimodal data for people with visual impairments.",
+          "type": "article",
+          "title": "OpenMPR: Recognize places using multimodal data for people with visual impairments",
           "year": 2019,
           "authors": [
             {
-              "name": "R. Cheng",
+              "name": "Ruiqi Cheng",
               "owner": false
             },
             {
-              "name": "K. Wang",
+              "name": "Kaiwei Wang",
               "owner": true
             },
             {
-              "name": "J. Bai",
+              "name": "Jian Bai",
               "owner": false
             },
             {
-              "name": "Z. Xu",
+              "name": "Zhijie Xu",
               "owner": false
             }
           ],
-          "venue": "Measurement Science and Technology, 2019.",
+          "venue": "Measurement Science and Technology, 30(12), 124004",
           "award": "",
-          "links": [],
-          "bibtex": "@misc{pub2019_008,\n  title = {OpenMPR: Recognize places using multimodal data for people with visual impairments.},\n  author = {R. Cheng and K. Wang and J. Bai and Z. Xu},\n  year = {2019},\n  venue = {Measurement Science and Technology, 2019.},\n}"
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1088/1361-6501/ab2106"
+            }
+          ],
+          "bibtex": "@article{pub2019_008,\n  title = {OpenMPR: Recognize places using multimodal data for people with visual impairments},\n  author = {Ruiqi Cheng and Kaiwei Wang and Jian Bai and Zhijie Xu},\n  year = {2019},\n  journal = {Measurement Science and Technology},\n  volume = {30},\n  number = {12},\n  pages = {124004},\n  doi = {10.1088/1361-6501/ab2106},\n}"
         },
         {
           "key": "pub2019_009",
@@ -5195,26 +6773,31 @@
           "year": 2018,
           "authors": [
             {
-              "name": "H. Chen",
+              "name": "Hao Chen",
               "owner": false
             },
             {
-              "name": "K. Wang",
+              "name": "Kaiwei Wang",
               "owner": true
             },
             {
-              "name": "W. Hu",
+              "name": "Weijian Hu",
               "owner": false
             },
             {
-              "name": "L. Fei",
+              "name": "Lei Fei",
               "owner": false
             }
           ],
           "venue": "In SPIE Security ＋ Defence, Berlin, Germany, September 2018.",
           "award": "",
-          "links": [],
-          "bibtex": "@misc{pub2018_018,\n  title = {SORB: improving ORB feature matching using semantic segmentation.},\n  author = {H. Chen and K. Wang and W. Hu and L. Fei},\n  year = {2018},\n  venue = {In SPIE Security ＋ Defence, Berlin, Germany, September 2018.},\n}"
+          "links": [
+            {
+              "label": "Program",
+              "url": "https://spie.org/Documents/ConferencesExhibitions/ERS-ESD18-Final-lr.pdf#page=84"
+            }
+          ],
+          "bibtex": "@misc{pub2018_018,\n  title = {SORB: improving ORB feature matching using semantic segmentation.},\n  author = {Hao Chen and Kaiwei Wang and Weijian Hu and Lei Fei},\n  year = {2018},\n  venue = {In SPIE Security ＋ Defence, Berlin, Germany, September 2018.},\n  links = {Program::https://spie.org/Documents/ConferencesExhibitions/ERS-ESD18-Final-lr.pdf#page=84},\n}"
         },
         {
           "key": "pub2018_019",
@@ -5223,22 +6806,27 @@
           "year": 2018,
           "authors": [
             {
-              "name": "W. Hu",
+              "name": "Weijian Hu",
               "owner": false
             },
             {
-              "name": "K. Wang",
+              "name": "Kaiwei Wang",
               "owner": true
             },
             {
-              "name": "H. Chen",
+              "name": "Hao Chen",
               "owner": false
             }
           ],
           "venue": "In SPIE Security ＋ Defence, Berlin, Germany, September 2018.",
           "award": "",
-          "links": [],
-          "bibtex": "@misc{pub2018_019,\n  title = {A robust localization approach in relatively fixed environment using multisensor fusion.},\n  author = {W. Hu and K. Wang and H. Chen},\n  year = {2018},\n  venue = {In SPIE Security ＋ Defence, Berlin, Germany, September 2018.},\n}"
+          "links": [
+            {
+              "label": "Program",
+              "url": "https://spie.org/Documents/ConferencesExhibitions/ERS-ESD18-Final-lr.pdf#page=84"
+            }
+          ],
+          "bibtex": "@misc{pub2018_019,\n  title = {A robust localization approach in relatively fixed environment using multisensor fusion.},\n  author = {Weijian Hu and Kaiwei Wang and Hao Chen},\n  year = {2018},\n  venue = {In SPIE Security ＋ Defence, Berlin, Germany, September 2018.},\n  links = {Program::https://spie.org/Documents/ConferencesExhibitions/ERS-ESD18-Final-lr.pdf#page=84},\n}"
         },
         {
           "key": "pub2018_020",
@@ -5308,27 +6896,32 @@
         },
         {
           "key": "pub2018_022",
-          "type": "misc",
-          "title": "Intersection Navigation for People with Visual Impairment.",
+          "type": "inproceedings",
+          "title": "Intersection Navigation for People with Visual Impairment",
           "year": 2018,
           "authors": [
             {
-              "name": "R. Cheng",
+              "name": "Ruiqi Cheng",
               "owner": false
             },
             {
-              "name": "K. Wang",
+              "name": "Kaiwei Wang",
               "owner": true
             },
             {
-              "name": "S. Lin",
+              "name": "Shufei Lin",
               "owner": false
             }
           ],
-          "venue": "In International Conference on Computers Helping People with Special Needs (ICCHP2018), Linz, Austria, July 2018.",
+          "venue": "Computers Helping People with Special Needs (ICCHP), 78–85",
           "award": "",
-          "links": [],
-          "bibtex": "@misc{pub2018_022,\n  title = {Intersection Navigation for People with Visual Impairment.},\n  author = {R. Cheng and K. Wang and S. Lin},\n  year = {2018},\n  venue = {In International Conference on Computers Helping People with Special Needs (ICCHP2018), Linz, Austria, July 2018.},\n}"
+          "links": [
+            {
+              "label": "DOI",
+              "url": "https://doi.org/10.1007/978-3-319-94274-2_12"
+            }
+          ],
+          "bibtex": "@inproceedings{pub2018_022,\n  title = {Intersection Navigation for People with Visual Impairment},\n  author = {Ruiqi Cheng and Kaiwei Wang and Shufei Lin},\n  year = {2018},\n  booktitle = {Computers Helping People with Special Needs (ICCHP)},\n  pages = {78–85},\n  doi = {10.1007/978-3-319-94274-2_12},\n}"
         },
         {
           "key": "pub2018_023",
@@ -5845,5 +7438,5 @@
       ]
     }
   ],
-  "count": 139
+  "count": 155
 }

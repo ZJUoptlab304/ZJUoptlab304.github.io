@@ -1,0 +1,13 @@
+{% assign member = include.person %}
+<div class="member-card{% if member.graduated %} graduated-member{% endif %}" data-entry>
+  <div class="member-photo">{% include preview.html src=member.photo alt=member.name %}</div>
+  <div class="member-info">
+    <h3>{% if member.url != '' %}<a href="{{ member.url | escape }}" target="_blank" rel="noopener">{{ member.name }} ↗</a>{% else %}{{ member.name }}{% endif %}</h3>
+    {% if member.grade.zh != '' %}<span class="grade">{{ member.grade.zh }}</span>{% endif %}
+    {% for detail in member.details.zh %}
+      <div class="{{ detail.type }}">
+        {% if detail.type == 'email' and detail.text contains '@' %}<a href="mailto:{{ detail.text | escape }}">{{ detail.text | escape }}</a>{% else %}{{ detail.text | escape }}{% endif %}
+      </div>
+    {% endfor %}
+  </div>
+</div>
