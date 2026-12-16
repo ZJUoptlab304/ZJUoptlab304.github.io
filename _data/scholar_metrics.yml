@@ -1,0 +1,41 @@
+source: "OpenAlex"
+source_note: "数据来源：OpenAlex（ORCID 0000-0002-8272-3119）"
+updated_at: "2026年12月16日"
+author_id: "A5018263416"
+orcid: "0000-0002-8272-3119"
+openalex_url: "https://openalex.org/authors/A5018263416"
+scholar_url: "https://scholar.google.com/citations?user=B6xWNvgAAAAJ"
+
+total_citations: 6834
+h_index: 40
+i10_index: 141
+works_indexed: 300
+patents_count: "50+"
+recent_5yr_citations: 5267
+max_annual_citations: 1600
+
+citations_by_year:
+  - year: 2015
+    count: 40
+  - year: 2016
+    count: 54
+  - year: 2017
+    count: 78
+  - year: 2018
+    count: 172
+  - year: 2019
+    count: 285
+  - year: 2020
+    count: 341
+  - year: 2021
+    count: 489
+  - year: 2022
+    count: 614
+  - year: 2023
+    count: 745
+  - year: 2024
+    count: 989
+  - year: 2025
+    count: 1345
+  - year: 2026
+    count: 1574

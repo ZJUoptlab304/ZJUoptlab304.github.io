@@ -1,19 +1,53 @@
-<div class="timeline">
-  {% for event in site.data.lab_life.events %}
-    <section class="timeline-item" id="event-{{ event.date.zh | slugify: 'ascii' }}">
-      <div class="timeline-content">
-        <h2 class="timeline-date">{{ event.date.zh }}</h2>
-        <p class="timeline-description"><span class="celebration-emoji">{{ event.emoji }}</span>{{ event.description.zh }}</p>
-        {% for gallery in event.galleries %}
-          <div class="image-gallery {{ gallery.class }}">
-            {% for image in gallery.images %}
-              <a class="image-item" href="{{ image.src | relative_url }}" data-gallery aria-label="放大查看{{ image.alt.zh | escape }}">
-                {% include preview.html src=image.src alt=image.alt.zh %}
-              </a>
-            {% endfor %}
-          </div>
-        {% endfor %}
+<div class="lab-life-layout">
+  <div class="timeline">
+    {% for event in site.data.lab_life.events %}
+      {% assign event_id = event.date.zh | slugify: 'ascii' | prepend: 'event-' %}
+      <section class="timeline-item" id="{{ event_id }}" data-life-section="{{ event_id }}">
+        <div class="timeline-content">
+          <h2 class="timeline-date">{{ event.date.zh }}</h2>
+          <p class="timeline-description"><span class="celebration-emoji">{{ event.emoji }}</span>{{ event.description.zh }}</p>
+          {% for gallery in event.galleries %}
+            <div class="image-gallery {{ gallery.class }}">
+              {% for image in gallery.images %}
+                <a class="image-item" href="{{ image.src | relative_url }}" data-gallery aria-label="放大查看{{ image.alt.zh | escape }}">
+                  {% include preview.html src=image.src alt=image.alt.zh %}
+                </a>
+              {% endfor %}
+            </div>
+          {% endfor %}
+        </div>
+      </section>
+    {% endfor %}
+  </div>
+
+  <aside class="lab-life-toc" aria-label="课题组生活目录">
+    <div class="lab-life-toc__card">
+      <div class="lab-life-toc__head">
+        <div>
+          <h3 class="lab-life-toc__title">活动目录</h3>
+        </div>
+        <span class="lab-life-toc__count">{{ site.data.lab_life.events.size }} 条</span>
       </div>
-    </section>
-  {% endfor %}
+      <nav class="lab-life-toc__nav">
+        <ol class="lab-life-toc__list">
+          {% for event in site.data.lab_life.events %}
+            {% assign event_id = event.date.zh | slugify: 'ascii' | prepend: 'event-' %}
+            <li>
+              <a class="lab-life-toc__link{% if forloop.first %} is-active{% endif %}" href="#{{ event_id }}" data-toc-link="{{ event_id }}">
+                <span class="lab-life-toc__dot" aria-hidden="true"></span>
+                <span class="lab-life-toc__meta">
+                  <span class="lab-life-toc__date">{{ event.date.zh }}</span>
+                  <span class="lab-life-toc__summary">{{ event.summary.zh | default: event.description.zh | truncate: 16 }}</span>
+                </span>
+              </a>
+            </li>
+          {% endfor %}
+        </ol>
+      </nav>
+      <a class="lab-life-toc__top" href="#top" data-toc-top>
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 12.5V3.5"/><path d="M4.25 7.25 8 3.5l3.75 3.75"/></svg>
+        <span>返回顶部</span>
+      </a>
+    </div>
+  </aside>
 </div>

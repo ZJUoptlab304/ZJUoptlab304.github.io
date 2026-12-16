@@ -1,22 +1,20 @@
-{% include base_path %}
-
-{% if site.author.github or site.author.bitbucket or site.atom_feed.hide != true %}
-<div class="page__footer-follow">
-  <ul class="social-icons">
-    {% if site.data.ui-text[site.locale].follow_label %}
-      <li><strong>{{ site.data.ui-text[site.locale].follow_label }}</strong></li>
+<div class="lab-footer">
+  <div class="lab-footer__brand">
+    <p class="lab-footer__title">汪凯巍课题组</p>
+    <p class="lab-footer__meta">{{ site.author.employer }} · {{ site.author.location }}</p>
+    {% if site.author.email %}
+      <p class="lab-footer__contact">联系邮箱：<a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
     {% endif %}
-    {% if site.author.github %}
-      <li><a href="http://github.com/{{ site.author.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
-    {% endif %}
-    {% if site.author.bitbucket %}
-      <li><a href="http://bitbucket.org/{{ site.author.bitbucket }}"><i class="fab fa-bitbucket" aria-hidden="true"></i> Bitbucket</a></li>
-    {% endif %}
-    {% if site.atom_feed.hide != true %}
-    <li><a href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}"><i class="fa fa-fw fa-rss-square" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].feed_label | default: "Feed" }}</a></li>
-    {% endif %}
-  </ul>
+  </div>
+  <div class="lab-footer__aside">
+    <nav class="lab-footer__nav" aria-label="页脚导航">
+      <a href="{{ '/cv/' | relative_url }}">导师简介</a>
+      <a href="{{ '/team/' | relative_url }}">成员</a>
+      <a href="{{ '/publications/' | relative_url }}">论文</a>
+      <a href="{{ '/patent/' | relative_url }}">专利</a>
+      <a href="{{ '/open-source/' | relative_url }}">开源</a>
+      <a href="{{ '/team-life/' | relative_url }}">课题组生活</a>
+    </nav>
+    <p class="page__footer-copyright">&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}课题组 · 欢迎对自动化光学设计、事件相机与计算成像感兴趣的同学加入</p>
+  </div>
 </div>
-{% endif %}
-
-<div class="page__footer-copyright">&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}. 技术支持： <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>.</div>

@@ -1,0 +1,198 @@
+groups:
+  - year: 2019
+    items:
+      - type: 发明专利
+        title: 一种基于RGB-D传感器与超声波传感器融合的玻璃检测系统和方法
+        inventors: 黄志明、汪凯巍、李华兵、杨恺伦、许志杰
+        number: 201811436184.0
+      - type: 发明专利
+        title: 一种语义棒状像素的场景表示系统及方法
+        inventors: 王娟、杨恺伦、胡伟健、汪凯巍、许志杰
+        number: 201811436208.2
+
+  - year: 2018
+    items:
+      - type: 发明专利
+        title: 一种基于多模态数据进行视觉定位的盲人辅助眼镜
+        inventors: 程瑞琦、林书妃、杨恺伦、汪凯巍、于红雷
+        number: 201810534069.0
+      - type: 发明专利
+        title: 一种用于水面和水坑检测的盲人辅助眼镜
+        inventors: 杨恺伦、程瑞琦、汪凯巍
+        number: 201810532878.8
+      - type: 发明专利
+        title: 一种地形和目标检测方法
+        inventors: 杨恺伦、程瑞琦、汪凯巍
+        number: 201810534059.7
+      - type: 发明专利
+        title: 一种用于斑马线型人行横道检测的盲人辅助眼镜
+        inventors: 程瑞琦、杨恺伦、汪凯巍、于红雷
+        number: 201810534763.2
+      - type: 发明专利
+        title: 一种水面和水坑检测方法
+        inventors: 杨恺伦、程瑞琦、汪凯巍
+        number: 201810534064.8
+      - type: 发明专利
+        title: 一种单相机偏振信息预测方法
+        inventors: 杨恺伦、汪凯巍、程瑞琦
+        number: 201810534076.0
+      - type: 发明专利
+        title: 一种斑马线型人行横道检测方法
+        inventors: 程瑞琦、杨恺伦、汪凯巍、于红雷
+        number: 201810534765.1
+      - type: 发明专利
+        title: 一种实现地形和目标检测的盲人辅助眼镜
+        inventors: 杨恺伦、程瑞琦、汪凯巍
+        number: 201810571715.0
+      - type: 发明专利
+        title: 一种多模态数据的视觉定位方法
+        inventors: 程瑞琦、林书妃、杨恺伦、汪凯巍、于红雷
+        number: 201810534761.3
+      - type: 发明专利
+        title: 基于增强型双目相机与3D毫米波雷达的可穿戴避障方法及装置
+        inventors: 龙宁波、汪凯巍、程瑞琦、杨恺伦、胡伟健
+        number: 201810272405.9
+
+  - year: 2017
+    items:
+      - type: 发明专利
+        title: 一种障碍物和坡道检测系统及方法
+        inventors: 于红雷、杨恺伦、孙俊伟
+        number: 201710166957.7
+      - type: 发明专利
+        title: 一种基于RGB-D相机的视障人士纸币识别系统及识别方法
+        inventors: 于红雷、张豫、杨恺伦、汪凯巍
+        number: 201710062971.2
+      - type: 发明专利
+        title: 一种用于视障人士的人行道交通灯检测系统和方法
+        inventors: 于红雷、程瑞琦、杨恺伦、龙宁波、汪凯巍
+        number: 201710056650.1
+      - type: 发明专利
+        title: 一种基于RGB-D相机的视障人士纸币识别眼镜
+        inventors: 于红雷、张豫、杨恺伦、汪凯巍
+        number: 201710056582.9
+      - type: 发明专利
+        title: 一种用于躲避水面与障碍物的通路检测方法
+        inventors: 杨恺伦、黄昊宇、余致远、韩姗珊、周科洋、汪凯巍
+        number: 201710771679.8
+      - type: 发明专利
+        title: 一种用于躲避水面与障碍物的盲人辅助眼镜
+        inventors: 杨恺伦、黄昊宇、余致远、韩姗珊、周科洋、汪凯巍
+        number: 201710771692.3
+
+  - year: 2016
+    items:
+      - type: 发明专利
+        title: 一种基于RGB-D相机和人脸识别的视障人士辅助方法
+        inventors: 于红雷、赵向东、杨恺伦、胡伟健、汪凯巍
+        number: 201611140457.8
+      - type: 发明专利
+        title: 一种基于Wi-Fi和姿态角传感器的视障人士室内导航系统及方法
+        inventors: 于红雷、张豫、吴国伟、杨恺伦、汪凯巍
+        number: 201611139780.3
+      - type: 发明专利
+        title: 一种基于RGB-D相机的人脸识别辅助眼镜
+        inventors: 于红雷、赵向东、杨恺伦、胡伟健、汪凯巍
+        number: 201611139308.X
+      - type: 发明专利
+        title: 一种基于RGB-D相机和立体声的视障人士障碍物预警眼镜
+        inventors: 于红雷、胡伟健、孙俊伟
+        number: 201611051636.4
+      - type: 发明专利
+        title: 一种基于RGB-D相机和立体声的视障人士斑马线检测眼镜
+        inventors: 杨恺伦、程瑞琦、赵向东、于红雷
+        number: 201611049926.5
+      - type: 发明专利
+        title: 一种基于RGB-D相机和立体声的视障人士障碍物预警系统及方法
+        inventors: 于红雷、胡伟健、孙俊伟
+        number: 201611049463.2
+      - type: 发明专利
+        title: 一种基于RGB-D相机和立体声的视障人士楼梯检测眼镜
+        inventors: 于红雷、杨恺伦、林书妃、陈天雪、汪凯巍
+        number: 201611048783.6
+      - type: 发明专利
+        title: 一种基于RGB-D相机和立体声的视障人士通路预知眼镜
+        inventors: 于红雷、杨恺伦、陈浩、汪凯巍、其他发明人请求不公开姓名
+        number: 201611048384.X
+      - type: 发明专利
+        title: 一种基于RGB-D相机和立体声的视障人士楼梯检测系统及方法
+        inventors: 于红雷、杨恺伦、林书妃、陈天雪、汪凯巍
+        number: 201611048256.5
+      - type: 发明专利
+        title: 一种智能盲人辅助眼镜
+        inventors: 杨恺伦、汪凯巍、于红雷、胡伟健
+        number: 201610590755.0
+      - type: 发明专利
+        title: 一种智能盲人辅助系统
+        inventors: 于红雷、杨恺伦、吴国伟、孙庆峰
+        number: 201610584217.0
+      - type: 外观设计
+        title: 智能盲人辅助眼镜
+        inventors: 于红雷、杨恺伦、吴国伟、许宏阳
+        number: 201630348422.8
+      - type: 发明专利
+        title: 一种实时高精度在线纸币面值的识别方法
+        inventors: 徐晨、汪凯巍、林龙庆
+        number: 201610394999.1
+      - type: 发明专利
+        title: 一种基于双目相机的实时人体坐姿情况检查方法
+        inventors: 林龙庆、汪凯巍、杨恺伦
+        number: 201610394250.7
+      - type: 发明专利
+        title: 基于RGB-D相机的复杂环境下纸币检测和识别方法
+        inventors: 汪凯巍、张豫、杨恺伦
+        number: 201610260457.5
+      - type: 发明专利
+        title: 基于双目相机与毫米波雷达的可穿戴避障装置及避障方法
+        inventors: 龙宁波、汪凯巍、杨恺伦、胡伟健、赵向东
+        number: 201610212637.6
+      - type: 发明专利
+        title: 一种基于RGB-IR相机的声音编码交互系统
+        inventors: 杨恺伦、汪凯巍、程瑞琦、陈浩
+        number: 201610018944.0
+      - type: 发明专利
+        title: 一种基于RGB-IR相机的声音编码交互方法
+        inventors: 杨恺伦、汪凯巍、胡伟健、吴阳阳
+        number: 201610018446.6
+      - type: 发明专利
+        title: 一种基于RGB-D相机和立体声的视障人士斑马线检测系统及方法
+        inventors: 于红雷、杨恺伦、程瑞琦、赵向东、汪凯巍
+        number: 201611048097.9
+      - type: 发明专利
+        title: 一种基于RGB-D相机和立体声的视障人士通路预知系统和方法
+        inventors: 于红雷、杨恺伦、程瑞琦、陈浩、汪凯巍
+        number: 201611048370.8
+
+  - year: 2015
+    items:
+      - type: 实用新型
+        title: 一种盲人触觉图像实现的装置
+        inventors: 赵向东、汪凯巍
+        number: 201520343061.8
+      - type: 实用新型
+        title: 一种智能汽车倒车辅助系统
+        inventors: 杨恺伦、汪凯巍、王晨
+        number: 201520237257.9
+      - type: 发明专利
+        title: 一种盲人触觉图像实现的装置及方法
+        inventors: 汪凯巍、赵向东
+        number: 201510274145.5
+      - type: 发明专利
+        title: 基于RGB-D相机和姿态传感器的平面和障碍检测方法
+        inventors: 程瑞琦、汪凯巍、杨恺伦、祝训敏
+        number: 201510248949.8
+      - type: 发明专利
+        title: 一种智能汽车倒车辅助系统及辅助方法
+        inventors: 杨恺伦、汪凯巍、王晨
+        number: 201510186028.3
+
+  - year: 2014
+    items:
+      - type: 实用新型
+        title: 一种基于激光点阵标识的三维地形传感装置
+        inventors: 汪凯巍、张赛
+        number: 201420600999.9
+      - type: 发明专利
+        title: 基于激光点阵标识的三维地形传感方法
+        inventors: 汪凯巍、张赛
+        number: 201410548683.4

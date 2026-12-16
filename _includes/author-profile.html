@@ -8,12 +8,10 @@
 
   <div class="author__avatar">
     {% if author.avatar contains "://" %}
-    	<img src="{{ author.avatar }}" alt="{{ author.name }}">
-    {% elsif page.lab_view == "home" %}
+      <img src="{{ author.avatar }}" alt="{{ author.name }}">
+    {% else %}
       {% assign portrait = author.avatar | prepend: "/images/" %}
       {% include preview.html src=portrait alt=author.name class="author__avatar" loading="eager" %}
-    {% else %}
-    	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}">
     {% endif %}
   </div>
 
@@ -171,7 +169,7 @@
     </ul>
   </div>
 
-  {% if page.url == '/' %}
+  {% if page.url == '/' or page.url == '/cv/' %}
   <aside class="author-research" aria-labelledby="author-research-title">
     <h4 id="author-research-title">研究方向</h4>
     <ul>

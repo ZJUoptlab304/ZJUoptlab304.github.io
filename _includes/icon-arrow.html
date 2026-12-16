@@ -1,0 +1,15 @@
+{% assign dir = include.dir | default: "right" %}
+{% assign variant = include.variant | default: "inline" %}
+<span class="ui-arrow ui-arrow--{{ dir }} ui-arrow--{{ variant }}" aria-hidden="true">
+  {% if dir == "up-right" %}
+  <svg viewBox="0 0 16 16" fill="none">
+    <path class="ui-arrow__stem" d="M4.5 11.5 11.5 4.5"/>
+    <path class="ui-arrow__head" d="M6.25 4.5h5.25v5.25"/>
+  </svg>
+  {% else %}
+  <svg viewBox="0 0 16 16" fill="none">
+    <path class="ui-arrow__stem" d="M3 8h9.5"/>
+    <path class="ui-arrow__head" d="M8.75 4.25 12.5 8l-3.75 3.75"/>
+  </svg>
+  {% endif %}
+</span>

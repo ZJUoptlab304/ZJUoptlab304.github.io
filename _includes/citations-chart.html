@@ -1,0 +1,48 @@
+{% assign m = site.data.scholar_metrics %}
+{% if m and m.citations_by_year %}
+{% assign axis_max = m.max_annual_citations | default: 1600 %}
+{% assign peak_item = m.citations_by_year | last %}
+<div class="citations-panel" aria-labelledby="citations-chart-title">
+  <div class="citations-panel__header">
+    <div>
+      <h3 id="citations-chart-title" class="citations-panel__title">年度学术引用趋势（{{ m.citations_by_year.first.year }}—{{ peak_item.year }}）</h3>
+    </div>
+    <div class="citations-panel__badges">
+      <span class="citations-chip">近 5 年引用 <strong>{{ m.recent_5yr_citations }}</strong></span>
+      <span class="citations-chip citations-chip--accent">{{ peak_item.year }} 年 <strong>{{ peak_item.count }}</strong></span>
+    </div>
+  </div>
+
+  <div class="citations-chart" role="img" aria-label="2015年至2026年年度学术引用数柱状图，2026年达{{ peak_item.count }}次">
+    <div class="citations-chart__grid" aria-hidden="true">
+      <div class="citations-chart__line"><span>{{ axis_max }}</span></div>
+      <div class="citations-chart__line"><span>{{ axis_max | times: 3 | divided_by: 4 }}</span></div>
+      <div class="citations-chart__line"><span>{{ axis_max | divided_by: 2 }}</span></div>
+      <div class="citations-chart__line"><span>{{ axis_max | divided_by: 4 }}</span></div>
+      <div class="citations-chart__line citations-chart__line--base"><span>0</span></div>
+    </div>
+
+    <div class="citations-chart__bars">
+      {% for item in m.citations_by_year %}
+      {% assign pct = item.count | times: 100.0 | divided_by: axis_max %}
+      <div class="citations-bar{% if forloop.last %} citations-bar--latest{% endif %}" title="{{ item.year }} 年：{{ item.count }} 次引用">
+        <div class="citations-bar__track">
+          <div class="citations-bar__fill" style="height: {{ pct | round: 1 }}%;">
+            <span class="citations-bar__val">{{ item.count }}</span>
+          </div>
+        </div>
+        <span class="citations-bar__year">{{ item.year }}</span>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+
+  <div class="citations-panel__footer">
+    <span>{{ m.source_note }} · 更新于 {{ m.updated_at }}</span>
+    <div class="citations-panel__links">
+      {% if m.scholar_url %}<a class="ui-inline-link" href="{{ m.scholar_url }}" target="_blank" rel="noopener"><span>Google Scholar</span>{% include icon-arrow.html dir="up-right" variant="inline" %}</a>{% endif %}
+      {% if m.openalex_url %}<a class="ui-inline-link" href="{{ m.openalex_url }}" target="_blank" rel="noopener"><span>OpenAlex</span>{% include icon-arrow.html dir="up-right" variant="inline" %}</a>{% endif %}
+    </div>
+  </div>
+</div>
+{% endif %}

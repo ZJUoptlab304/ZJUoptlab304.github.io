@@ -2,7 +2,7 @@
 <div class="member-card{% if member.graduated %} graduated-member{% endif %}" data-entry>
   <div class="member-photo">{% include preview.html src=member.photo alt=member.name %}</div>
   <div class="member-info">
-    <h3>{% if member.url != '' %}<a href="{{ member.url | escape }}" target="_blank" rel="noopener">{{ member.name }} ↗</a>{% else %}{{ member.name }}{% endif %}</h3>
+    <h3>{% if member.url != '' %}<a class="member-name-link" href="{{ member.url | escape }}" target="_blank" rel="noopener"><span>{{ member.name }}</span><span class="member-ext">{% include icon-arrow.html dir="up-right" variant="inline" %}</span></a>{% else %}{{ member.name }}{% endif %}</h3>
     {% if member.grade.zh != '' %}<span class="grade">{{ member.grade.zh }}</span>{% endif %}
     {% for detail in member.details.zh %}
       <div class="{{ detail.type }}">
