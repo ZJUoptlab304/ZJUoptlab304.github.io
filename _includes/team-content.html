@@ -1,7 +1,14 @@
 {% assign team = site.data.team %}
 <div class="directory team-directory" data-directory data-unit="位成员">
+  <div class="team-ambient" aria-hidden="true"></div>
   <div class="directory-tools" hidden>
-    <input type="search" aria-label="搜索成员" placeholder="搜索姓名、研究方向或去向" autocomplete="off">
+    <div class="directory-tools__search">
+      <svg class="directory-tools__search-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <circle cx="7.2" cy="7.2" r="4.6"/>
+        <path d="m10.8 10.8 2.8 2.8"/>
+      </svg>
+      <input type="search" aria-label="搜索成员" placeholder="搜索姓名、研究方向或去向" autocomplete="off">
+    </div>
     <span class="directory-count" role="status"></span>
     <button type="button" data-reset hidden>重置</button>
     <div class="directory-tabs" role="group" aria-label="成员分类">
@@ -12,13 +19,22 @@
     </div>
   </div>
   {% for group in team.groups %}
-    <section data-group="{{ forloop.index }}">
-      <h2 class="subsection-title">{{ group.title.zh }}</h2>
+    <section class="team-group" data-group="{{ forloop.index }}">
+      <div class="team-group__head">
+        <h2 class="subsection-title">{{ group.title.zh }}</h2>
+        <span class="team-group__count" data-group-count>{{ group.members.size }}</span>
+      </div>
       {% if group.alumni %}
         {% assign cohorts = group.members | group_by_exp: 'person', "person.grade.zh | split: '级' | first" | sort: 'name' | reverse %}
         {% for cohort in cohorts %}
           <details class="cohort">
-            <summary>{{ cohort.name }}级 <span data-count>{{ cohort.items.size }}</span></summary>
+            <summary>
+              <span class="cohort__title">{{ cohort.name }}级</span>
+              <span class="cohort__meta">
+                <span data-count>{{ cohort.items.size }}</span>
+                <svg class="cohort__chevron" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4.5 6.2 3.5 3.6 3.5-3.6"/></svg>
+              </span>
+            </summary>
             <div class="member-grid">
               {% for person in cohort.items %}{% include member-card.html person=person %}{% endfor %}
             </div>

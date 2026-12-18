@@ -44,7 +44,7 @@
     for (const group of groups) {
       const matches = group.querySelectorAll('[data-entry]:not([hidden])').length;
       group.hidden = !matches;
-      const badge = group.querySelector(':scope > .patent-year__head [data-count]');
+      const badge = group.querySelector(':scope > .patent-year__head [data-count], :scope > .team-group__head [data-group-count]');
       if (badge) badge.textContent = matches;
     }
     for (const choice of choices) choice.setAttribute('aria-pressed', String(choice.dataset.choice === selected));

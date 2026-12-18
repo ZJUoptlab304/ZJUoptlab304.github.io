@@ -1,13 +1,89 @@
 {% assign member = include.person %}
-<div class="member-card{% if member.graduated %} graduated-member{% endif %}" data-entry>
-  <div class="member-photo">{% include preview.html src=member.photo alt=member.name %}</div>
+{% assign has_url = false %}
+{% if member.url and member.url != '' %}{% assign has_url = true %}{% endif %}
+{% assign has_research = false %}
+{% for detail in member.details.zh %}
+  {% if detail.type == 'research' %}
+    {% unless detail.text contains '毕业去向：' %}
+      {% assign has_research = true %}
+    {% endunless %}
+  {% endif %}
+{% endfor %}
+<article class="member-card{% if member.graduated %} graduated-member{% endif %}{% if has_url %} has-homepage{% endif %}" data-entry>
   <div class="member-info">
-    <h3>{% if member.url != '' %}<a class="member-name-link" href="{{ member.url | escape }}" target="_blank" rel="noopener"><span>{{ member.name }}</span><span class="member-ext">{% include icon-arrow.html dir="up-right" variant="inline" %}</span></a>{% else %}{{ member.name }}{% endif %}</h3>
-    {% if member.grade.zh != '' %}<span class="grade">{{ member.grade.zh }}</span>{% endif %}
-    {% for detail in member.details.zh %}
-      <div class="{{ detail.type }}">
-        {% if detail.type == 'email' and detail.text contains '@' %}<a href="mailto:{{ detail.text | escape }}">{{ detail.text | escape }}</a>{% else %}{{ detail.text | escape }}{% endif %}
+    <div class="member-card__head">
+      <div class="member-photo">
+        {% if has_url %}<a class="member-photo__link" href="{{ member.url | escape }}" target="_blank" rel="noopener" tabindex="-1">{% endif %}
+        {% include preview.html src=member.photo alt=member.name %}
+        {% if has_url %}</a>{% endif %}
       </div>
-    {% endfor %}
+      <div class="member-card__identity">
+        <div class="member-card__name-row">
+          <h3>
+            {% if has_url %}
+              <a class="member-name-link" href="{{ member.url | escape }}" target="_blank" rel="noopener">{{ member.name }}</a>
+            {% else %}
+              {{ member.name }}
+            {% endif %}
+          </h3>
+          {% if has_url %}
+            <a class="member-homepage-pill" href="{{ member.url | escape }}" target="_blank" rel="noopener" aria-label="{{ member.name }}的个人主页">
+              <svg class="member-homepage-pill__globe" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <circle cx="8" cy="8" r="5.6"/>
+                <path d="M2.6 8h10.8M8 2.4c1.6 1.5 2.4 3.35 2.4 5.6S9.6 12.1 8 13.6C6.4 12.1 5.6 10.25 5.6 8S6.4 3.9 8 2.4Z"/>
+              </svg>
+              <span>主页</span>
+              {% include icon-arrow.html dir="up-right" variant="inline" %}
+            </a>
+          {% endif %}
+        </div>
+        <div class="member-card__badges">
+          {% if member.grade.zh != '' %}<span class="grade">{{ member.grade.zh }}</span>{% endif %}
+          {% for detail in member.details.zh %}
+            {% if detail.type == 'email' %}
+              {% unless detail.text contains '@' %}
+                <span class="member-affiliation" title="毕业去向">
+                  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13.5V4.5a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v9M10 7h2a1 1 0 0 1 1 1v5.5M2 13.5h12M5.5 6h2M5.5 8.5h2M5.5 11h2"/></svg>
+                  <span>{{ detail.text | escape }}</span>
+                </span>
+              {% endunless %}
+            {% elsif detail.type == 'research' and detail.text contains '毕业去向：' %}
+              {% assign dest = detail.text | split: '毕业去向：' | last %}
+              <span class="member-affiliation" title="毕业去向">
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 13.5V4.5a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v9M10 7h2a1 1 0 0 1 1 1v5.5M2 13.5h12M5.5 6h2M5.5 8.5h2M5.5 11h2"/></svg>
+                <span>{{ dest | escape }}</span>
+              </span>
+            {% endif %}
+          {% endfor %}
+        </div>
+        {% for detail in member.details.zh %}
+          {% if detail.type == 'email' and detail.text contains '@' %}
+            <div class="email">
+              <svg class="member-meta-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="3.5" width="12" height="9" rx="1.6"/><path d="m2.6 4.4 5.4 4.1 5.4-4.1"/></svg>
+              <a href="mailto:{{ detail.text | escape }}" title="{{ detail.text | escape }}">{{ detail.text | escape }}</a>
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+    {% if has_research %}
+      <div class="member-card__body">
+        {% for detail in member.details.zh %}
+          {% if detail.type == 'research' %}
+            {% unless detail.text contains '毕业去向：' %}
+              <div class="research">
+                {% if detail.text contains '：' %}
+                  {% assign parts = detail.text | split: '：' %}
+                  <span class="research__label">{{ parts[0] | escape }}</span>
+                  <span class="research__text">{{ detail.text | remove_first: parts[0] | remove_first: '：' | escape }}</span>
+                {% else %}
+                  <span class="research__text">{{ detail.text | escape }}</span>
+                {% endif %}
+              </div>
+            {% endunless %}
+          {% endif %}
+        {% endfor %}
+      </div>
+    {% endif %}
   </div>
-</div>
+</article>
